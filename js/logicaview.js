@@ -18,7 +18,7 @@ const LOG_TXT = {
   argTitulo: "Is dit argument geldig?", premisas: "Premissen (gescheiden door puntkomma’s)", conclusion: "Conclusie",
   comprobar: "Controleren", premisa: "Premisse {n}",
   valido: "Geldig: in alle rijen waarin de premissen waar zijn, is de conclusie dat ook.",
-  noValido: "Niet geldig: er is minstens één rij met ware premissen en een onware conclusie (rood gemarkeerd). Het is een tegenvoorbeeld.",
+  noValido: "Niet geldig: er is minstens één rij met ware premissen en een onware conclusie (gemarkeerd met ✗). Het is een tegenvoorbeeld.",
   filasPremisas: "De gemarkeerde rijen zijn die waarin alle premissen waar zijn.",
   mp: "Modus ponens", mt: "Modus tollens", ac: "Bevestiging van de consequens (drogreden)", sd: "Disjunctief syllogisme", sh: "Hypothetisch syllogisme",
   demorgan: "Wet van De Morgan", tercero: "Wet van de uitgesloten derde", nocontra: "Tegenstrijdigheid",

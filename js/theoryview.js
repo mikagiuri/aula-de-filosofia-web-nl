@@ -6,12 +6,12 @@ let theorySubject = "all";
 let theoryBlock = "all";
 let theoryShowAnexos = false;   /* (12-10, rediseño) las exploraciones salen ocultas por defecto */
 
-const THEORY_SUBJECTS = { fil: "Filosofie 1e", hf: "Geschiedenis van de filosofie", ipc: "Kritisch denken", fil4: "Filosofía 4.º ESO", mat: "Wiskunde I", bio: "Biologie" };   // (01-11) mat y bio: Refuerzos   // (25-10) fil4: solo web local
+const THEORY_SUBJECTS = { fil: "Filosofie 1e", hf: "Geschiedenis van de filosofie", ipc: "Kritisch denken", fil4: "Filosofía 4.º ESO", mat: "Wiskunde I", bio: "Biologie", psi: "Psicología 2.º" };   // (05-12) psi: Psicología, solo web local   // (01-11) mat y bio: Refuerzos   // (25-10) fil4: solo web local
 const THEORY_EPOCAS = { ant: "Oudheid", med: "Middeleeuws", mod: "Moderne tijd", ilu: "Verlichting", con: "Hedendaags" };
 
 function renderTheoryFilter(){
   const box = document.getElementById("theoryfilter");
-  const subjBtns = ["all", "fil", "hf", "ipc"].concat(["fil4", "mat", "bio"].filter(s => Object.values(THEORY).some(t => t && t.subject === s))).map(s =>   /* (25-10) fil4 (4.º ESO) solo existe en la web local; (01-11) mat y bio, en la maestra y en Refuerzos */
+  const subjBtns = ["all", "fil", "hf", "ipc"].concat(["psi", "fil4", "mat", "bio"].filter(s => Object.values(THEORY).some(t => t && t.subject === s))).map(s =>   /* (25-10) fil4 (4.º ESO) solo existe en la web local; (01-11) mat y bio, en la maestra y en Refuerzos */
     '<button class="fbtn" data-subj="' + s + '" aria-pressed="' + (s === theorySubject) + '">' +
     (s === "all" ? "Alle" : THEORY_SUBJECTS[s]) + '</button>'
   ).join("");
@@ -195,6 +195,19 @@ function theoryShowPart(body, i, scroll){
   document.querySelectorAll("#toc [data-thpart]").forEach(a => a.classList.toggle("on", !theoryWhole && +a.dataset.thpart === theoryPart));
   if (scroll) body.scrollIntoView({ block: "start" });
 }
+/* (13-11, 3b-0074 T1) «← Anterior», «Siguiente →» y el índice cambian de apartado sin recargar: ahora cada apartado deja
+   también su dirección (#teoria/<tema>%2F<n>, la misma que el «§» y la portada) y su entrada en el historial, para que
+   «atrás» vuelva al apartado anterior y no a la portada, y la dirección se pueda copiar. pushState no dispara hashchange
+   (no se repinta nada); al volver con «atrás» sí, y el enrutado abre ese apartado. Las páginas de un apartado troceado
+   (HF, «(2/3)») no tienen número propio: no apuntan nada. */
+function theoryApuntaApartado(body){
+  if (theoryWhole || typeof activeViewId === "function" && activeViewId() !== "teoria") return;
+  const part = body.querySelectorAll(".th-part")[theoryPart], h = part && part.querySelector("h2[data-sec]");
+  if (!h) return;
+  const dir = "#teoria/" + encodeURIComponent(theoryKey + "/" + h.dataset.sec);
+  if (location.hash === dir) return;
+  try { history.pushState(null, "", dir); } catch (e){}
+}
 
 function theorySplitParts(body, html, trocear){
   const tmp = document.createElement("div");
@@ -234,8 +247,8 @@ function theorySplitParts(body, html, trocear){
     body.appendChild(sec);
   });
   body.insertAdjacentHTML("beforeend", navHtml);
-  body.querySelectorAll("[data-thprev]").forEach(b => b.addEventListener("click", () => theoryShowPart(body, theoryPart - 1, true)));
-  body.querySelectorAll("[data-thnext]").forEach(b => b.addEventListener("click", () => theoryShowPart(body, theoryPart + 1, true)));
+  body.querySelectorAll("[data-thprev]").forEach(b => b.addEventListener("click", () => { theoryShowPart(body, theoryPart - 1, true); theoryApuntaApartado(body); }));
+  body.querySelectorAll("[data-thnext]").forEach(b => b.addEventListener("click", () => { theoryShowPart(body, theoryPart + 1, true); theoryApuntaApartado(body); }));
   body.querySelectorAll("[data-thwhole]").forEach(b => b.addEventListener("click", () => { theoryWhole = !theoryWhole; theoryShowPart(body, theoryPart, true); }));
 }
 
@@ -353,8 +366,12 @@ function loadTheory(k){
     theoryPendiente = _arg;
     cargarTextos("theory", k).then(() => {
       const p = theoryPendiente; if (p == null) return;
+      /* (13-11, 3b-0072) si lo que llega es el texto de otro tema (p. ej. el tema por defecto, pedido al abrir «Teoría»
+         desde la portada justo antes que el apartado tocado), el pendiente se deja para la carga de su propio tema: antes se
+         borraba aquí y, al llegar después el texto del tema pedido, ya no había nada que abrir (solo salía la cabecera) */
+      if (!textosListos("theory", theorySecArg(p).k)) return;   // sin red se queda el título (no se reintenta en bucle)
       theoryPendiente = null;
-      if (textosListos("theory", theorySecArg(p).k)) loadTheory(p);   // sin red se queda el título (no se reintenta en bucle)
+      loadTheory(p);
     });
     return;
   }
@@ -383,6 +400,7 @@ function loadTheory(k){
       if (theoryWhole) return;
       ev.preventDefault();
       theoryShowPart(body, +a.dataset.thpart, true);
+      theoryApuntaApartado(body);
     }));
     theoryShowPart(body, theoryPart, false);
     if (_sec){ const h = body.querySelector('h2[data-sec="' + _sec + '"]'), parts = [...body.querySelectorAll(".th-part")], pi = h ? parts.indexOf(h.closest(".th-part")) : -1;
@@ -400,6 +418,7 @@ function loadTheory(k){
   if (window.langFragGrc) window.langFragGrc(body);   // DUA D0.6: el griego del tema se marca con lang="grc" para el lector de pantalla
   if (window.DiccEnLinea) window.DiccEnLinea.marcar(body, t.subject, () => window.Itinerario.temaOf("teoria", k, t));   // DUA D1.3 (P3): el Diccionario dentro del texto
   if (window.Itinerario && window.Itinerario.marcarOtraWeb) window.Itinerario.marcarOtraWeb(body);   // (02-11, P-118) «… (en la web de 2.º)»
+  if (typeof lugaresEn === "function") lugaresEn(body);   // (15-11) el mapa «Los lugares de…» que lleve el tema (lugaresview.js), al final: así el Diccionario no marca nada dentro de él
 }
 
 renderTheoryFilter();

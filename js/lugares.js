@@ -1,0 +1,1569 @@
+// Generado por web_i18n/i18n_rebuild.js (nl) a partir de web/js/lugares.js. No editar a mano: editar la memoria tm/nl.json y regenerar.
+const LUGARES = {
+ "nietzsche": {
+  "titulo": "De plaatsen van Nietzsche",
+  "intro": "Nietzsche werd geboren en stierf in het midden van Duitsland, maar hij dacht onderweg. Nadat hij zijn leerstoel in Bazel had opgegeven, leefde hij tien jaar zonder vaste woonplaats, op zoek naar het klimaat dat zijn gezondheid verdroeg: de zomers in de Alpen en de winters aan de Middellandse Zee.",
+  "nota": "De lijn verbindt de haltes in volgorde van aankomst. Tussen 1881 en 1888 was er niet één route: elk jaar reisde hij heen en weer tussen de Alpen en de kust.",
+  "notaFronteras": "De grenzen zijn die van 1880. Toen Nietzsche werd geboren, bestonden het Duitse Keizerrijk (1871) en het Koninkrijk Italië (1861) nog niet: Röcken en Naumburg hoorden bij het koninkrijk Pruisen, en Leipzig bij het koninkrijk Saksen.",
+  "marco": [
+   4.4,
+   42.95,
+   14.3,
+   52.05
+  ],
+  "fronteras": 1880,
+  "detalle": {
+   "marco": [
+    10.95,
+    50.78,
+    12.75,
+    51.52
+   ],
+   "en": [
+    0.585,
+    0.2
+   ],
+   "ancho": 0.4,
+   "internos": true
+  },
+  "rotulos": [
+   {
+    "t": "Duitse Keizerrijk",
+    "tipo": "pais",
+    "lon": 8.35,
+    "lat": 50
+   },
+   {
+    "t": "Frankrijk",
+    "tipo": "pais",
+    "lon": 5.6,
+    "lat": 47.35
+   },
+   {
+    "t": "Zwitserland",
+    "tipo": "pais",
+    "lon": 8.1,
+    "lat": 46.82
+   },
+   {
+    "t": "Koninkrijk Italië",
+    "tipo": "pais",
+    "lon": 10.9,
+    "lat": 44.95
+   },
+   {
+    "t": "Oostenrijk-Hongarije",
+    "tipo": "pais",
+    "lon": 12.45,
+    "lat": 47.2
+   },
+   {
+    "t": "België",
+    "tipo": "pais",
+    "lon": 5.1,
+    "lat": 50.55
+   },
+   {
+    "t": "Nederland",
+    "tipo": "pais",
+    "lon": 5.3,
+    "lat": 51.75
+   },
+   {
+    "t": "Luxemburg",
+    "tipo": "menor",
+    "lon": 6.1,
+    "lat": 49.75
+   },
+   {
+    "t": "Pruisen",
+    "tipo": "interno",
+    "lon": 11.45,
+    "lat": 51.4,
+    "det": true
+   },
+   {
+    "t": "Saksen",
+    "tipo": "interno",
+    "lon": 12.5,
+    "lat": 51.05,
+    "det": true
+   },
+   {
+    "t": "Thüringse hertogdommen",
+    "tipo": "interno",
+    "lon": 12,
+    "lat": 50.93,
+    "det": true
+   },
+   {
+    "t": "Ligurische Zee",
+    "tipo": "mar",
+    "lon": 8.75,
+    "lat": 43.55
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Röcken",
+    "fechas": "1844-1850",
+    "lon": 12.131,
+    "lat": 51.241,
+    "det": true,
+    "t": "Hij wordt op 15 oktober 1844 geboren in de pastorie: zijn vader is de lutherse dominee van het dorp. Zijn vader sterft in 1849 en het jaar daarop verhuist het gezin naar Naumburg. In Röcken ligt hij begraven."
+   },
+   {
+    "lugar": "Naumburg en Pforta",
+    "fechas": "1850-1864",
+    "lon": 11.81,
+    "lat": 51.152,
+    "det": true,
+    "t": "Kinderjaren in Naumburg, bij zijn moeder en zijn zus. Van 1858 tot 1864 zit hij intern op de school van Pforta, een paar kilometer verderop, waar hij een grondige opleiding in de klassieke talen krijgt. Na zijn instorting zal zijn moeder hem van 1890 tot 1897 in Naumburg verzorgen."
+   },
+   {
+    "lugar": "Bonn",
+    "fechas": "1864-1865",
+    "lon": 7.1,
+    "lat": 50.735,
+    "t": "Hij begint aan de universiteit met theologie en klassieke filologie; al snel geeft hij de theologie op. Na een jaar volgt hij zijn hoogleraar Friedrich Ritschl naar Leipzig."
+   },
+   {
+    "lugar": "Leipzig",
+    "fechas": "1865-1869",
+    "lon": 12.375,
+    "lat": 51.34,
+    "det": true,
+    "t": "Hij studeert klassieke filologie bij Ritschl. In 1865 ontdekt hij in een antiquariaat <em>De wereld als wil en voorstelling</em> van Schopenhauer, en in november 1868 leert hij Richard Wagner kennen."
+   },
+   {
+    "lugar": "Bazel",
+    "fechas": "1869-1879",
+    "lon": 7.588,
+    "lat": 47.558,
+    "t": "Op zijn 24e, nog voordat hij gepromoveerd is, wordt hij benoemd tot hoogleraar klassieke filologie aan de universiteit. Hij schrijft <em>De geboorte van de tragedie</em> (1872) en <em>Menselijk, al te menselijk</em> (1878). In 1879 geeft hij zijn leerstoel op wegens ziekte en begint zijn zwervende bestaan."
+   },
+   {
+    "lugar": "Genua",
+    "fechas": "winters van 1880 tot 1883",
+    "lon": 8.934,
+    "lat": 44.407,
+    "t": "Zijn eerste winterverblijf aan de Middellandse Zee. Hier voltooit hij <em>Morgenrood</em> (1881) en schrijft hij <em>De vrolijke wetenschap</em> (1882); in het nabijgelegen Rapallo schrijft hij in januari 1883 het eerste deel van <em>Aldus sprak Zarathoestra</em>."
+   },
+   {
+    "lugar": "Sils-Maria",
+    "fechas": "zomers van 1881 en van 1883 tot 1888",
+    "lon": 9.764,
+    "lat": 46.429,
+    "t": "Zeven zomers in het Boven-Engadin, op 1800 meter hoogte. In augustus 1881, tijdens een wandeling langs het meer van Silvaplana, komt de gedachte van de eeuwige wederkeer bij hem op. Hier schrijft hij het tweede deel van <em>Aldus sprak Zarathoestra</em> (1883) en <em>De genealogie van de moraal</em> (1887)."
+   },
+   {
+    "lugar": "Nice",
+    "fechas": "winters van 1883 tot 1888",
+    "lon": 7.266,
+    "lat": 43.703,
+    "t": "Vijf winters achter elkaar aan de Côte d'Azur. Hier voltooit hij het derde deel van <em>Aldus sprak Zarathoestra</em> (1884) en werkt hij aan <em>Voorbij goed en kwaad</em> (1886)."
+   },
+   {
+    "lugar": "Turijn",
+    "fechas": "1888-1889",
+    "lon": 7.687,
+    "lat": 45.07,
+    "t": "Hier brengt hij de lente en de herfst van 1888 door, zijn laatste werkjaar: hij schrijft <em>Het geval Wagner</em> en <em>Ecce homo</em> en voltooit <em>De Antichrist</em>. In de eerste dagen van januari 1889 stort hij geestelijk in; hij zal er niet meer van herstellen."
+   },
+   {
+    "lugar": "Weimar",
+    "fechas": "1897-1900",
+    "lon": 11.329,
+    "lat": 50.979,
+    "det": true,
+    "t": "Na de instorting wordt hij opgenomen in een kliniek in Bazel en daarna in die van Jena (1889-1890); vervolgens woont hij in Naumburg, verzorgd door zijn moeder. Na haar dood brengt zijn zus Elisabeth hem in 1897 naar Weimar, naar de zetel van het Nietzsche-Archief. Hij sterft op 25 augustus 1900."
+   }
+  ]
+ },
+ "marx": {
+  "titulo": "De plaatsen van Marx",
+  "intro": "Marx werd als Pruis geboren en stierf staatloos. Censuur en uitwijzingen brachten hem van Pruisen naar Parijs, van Parijs naar Brussel en, na de revolutie van 1848, naar Londen, waar hij de tweede helft van zijn leven in ballingschap doorbracht.",
+  "nota": "De lijn volgt de volgorde van de reis. Naar Keulen en naar Parijs keerde hij terug: in 1848 ging hij van Brussel naar Keulen, na enkele weken in Parijs, en in 1849 van Keulen naar Parijs en vandaar naar Londen.",
+  "notaFronteras": "De grenzen zijn die van 1849. Duitsland bestond niet als staat: er was een Duitse Bond, een verbond van een veertigtal soevereine staten onder leiding van Oostenrijk en Pruisen. Trier, Bonn en Keulen hoorden sinds 1815 bij het koninkrijk Pruisen, waarvan het grondgebied in tweeën was gedeeld. De overige Duitse staten (Hannover, Saksen, Beieren, Württemberg…) hebben hier één kleur en zijn door stippellijnen gescheiden.",
+  "marco": [
+   -1.1,
+   47.9,
+   15.6,
+   54.5
+  ],
+  "fronteras": 1849,
+  "internos": true,
+  "detalle": {
+   "marco": [
+    6.4,
+    50.58,
+    7.3,
+    51.08
+   ],
+   "en": [
+    0.21,
+    0.03
+   ],
+   "ancho": 0.17
+  },
+  "ruta": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   4,
+   5,
+   7
+  ],
+  "rotulos": [
+   {
+    "t": "Koninkrijk Pruisen",
+    "tipo": "pais",
+    "lon": 12.3,
+    "lat": 53.15,
+    "partir": true
+   },
+   {
+    "t": "Pruisen",
+    "tipo": "pais",
+    "lon": 8,
+    "lat": 51.75
+   },
+   {
+    "t": "Frankrijk",
+    "tipo": "pais",
+    "lon": 4.6,
+    "lat": 48.5
+   },
+   {
+    "t": "Verenigd Koninkrijk",
+    "tipo": "pais",
+    "lon": 0.35,
+    "lat": 52.75,
+    "partir": true
+   },
+   {
+    "t": "België",
+    "tipo": "pais",
+    "lon": 4.6,
+    "lat": 50.4
+   },
+   {
+    "t": "Nederland",
+    "tipo": "pais",
+    "lon": 5.65,
+    "lat": 52.4,
+    "partir": true
+   },
+   {
+    "t": "Luxemburg",
+    "tipo": "menor",
+    "lon": 5.6,
+    "lat": 49.26
+   },
+   {
+    "t": "Keizerrijk Oostenrijk",
+    "tipo": "pais",
+    "lon": 13.9,
+    "lat": 49.6,
+    "partir": true
+   },
+   {
+    "t": "Hannover",
+    "tipo": "interno",
+    "lon": 9.5,
+    "lat": 52.8
+   },
+   {
+    "t": "Saksen",
+    "tipo": "interno",
+    "lon": 13.2,
+    "lat": 51
+   },
+   {
+    "t": "Beieren",
+    "tipo": "interno",
+    "lon": 11.5,
+    "lat": 49
+   },
+   {
+    "t": "Württemberg",
+    "tipo": "interno",
+    "lon": 9.2,
+    "lat": 48.5
+   },
+   {
+    "t": "Noordzee",
+    "tipo": "mar",
+    "lon": 6.7,
+    "lat": 54.1
+   },
+   {
+    "t": "Het Kanaal",
+    "tipo": "mar",
+    "lon": 0.1,
+    "lat": 50.45,
+    "partir": true
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Trier",
+    "fechas": "1818-1835",
+    "lon": 6.641,
+    "lat": 49.757,
+    "t": "Hij wordt geboren op 5 mei 1818, als zoon van een advocaat van Joodse afkomst die zich tot het protestantisme had bekeerd. Tot 1835 gaat hij naar het gymnasium van de stad. Hier leert hij Jenny von Westphalen kennen, met wie hij in 1843 zal trouwen."
+   },
+   {
+    "lugar": "Bonn",
+    "fechas": "1835-1836",
+    "lon": 7.099,
+    "lat": 50.734,
+    "det": true,
+    "t": "Hij begint aan de universiteit met rechten. Het wordt een jaar van studentenleven meer dan van studie, en zijn vader stuurt hem naar Berlijn om daar zijn studie voort te zetten."
+   },
+   {
+    "lugar": "Berlijn",
+    "fechas": "1836-1841",
+    "lon": 13.405,
+    "lat": 52.52,
+    "t": "Hij ruilt rechten in voor filosofie en sluit zich aan bij de jonghegelianen. In 1841 promoveert hij op een proefschrift over Democritus en Epicurus: hij dient het in bij de Universiteit van Jena, zonder er zelf heen te gaan."
+   },
+   {
+    "lugar": "Keulen",
+    "fechas": "1842-1843 en 1848-1849",
+    "lon": 6.958,
+    "lat": 50.938,
+    "det": true,
+    "t": "Hij leidt de <em>Rheinische Zeitung</em>, een liberaal dagblad dat de Pruisische regering in 1843 verbiedt. Met de revolutie van 1848 keert hij terug en richt hij de <em>Neue Rheinische Zeitung</em> op; in mei 1849 wordt hij uit Pruisen gezet, en het laatste nummer verschijnt in rode inkt gedrukt."
+   },
+   {
+    "lugar": "Parijs",
+    "fechas": "1843-1845 en 1849",
+    "lon": 2.352,
+    "lat": 48.857,
+    "t": "Pas getrouwd komt hij hier aan om met Arnold Ruge een tijdschrift uit te geven. Hij schrijft de <em>Economisch-filosofische manuscripten</em> (1844) en in datzelfde jaar begint zijn vriendschap met Friedrich Engels. Frankrijk wijst hem in 1845 uit, op verzoek van Pruisen; in 1849 keert hij er enkele maanden terug, op weg naar Londen."
+   },
+   {
+    "lugar": "Brussel",
+    "fechas": "1845-1848",
+    "lon": 4.352,
+    "lat": 50.847,
+    "t": "Hier schrijft hij de <em>Stellingen over Feuerbach</em> (1845) en, samen met Engels, <em>De Duitse ideologie</em> en <em>Het communistisch manifest</em>, dat in februari 1848 in Londen verschijnt. Enkele dagen later breekt in Parijs de revolutie uit, en België wijst hem uit."
+   },
+   {
+    "lugar": "Londen",
+    "fechas": "1849-1883",
+    "lon": -0.128,
+    "lat": 51.507,
+    "t": "Zijn definitieve ballingschap: meer dan dertig jaar, waarvan vele in armoede en met financiële steun van Engels. Hij bestudeert economie in de bibliotheek van het British Museum en publiceert het eerste boek van <em>Het kapitaal</em> (1867). Hij sterft op 14 maart 1883 en ligt begraven op de begraafplaats Highgate."
+   }
+  ]
+ },
+ "descartes": {
+  "titulo": "De plaatsen van Descartes",
+  "intro": "Descartes werd in Frankrijk geboren, maar schreef bijna zijn hele werk in de Verenigde Provinciën, de Nederlandse republiek waar hij twintig jaar woonde, op zoek naar rust en vrijheid om te denken. Daarvoor had hij als soldaat en als reiziger half Europa doorkruist; ten slotte nam hij de uitnodiging van koningin Christina van Zweden aan en stierf hij in Stockholm, enkele maanden na zijn aankomst.",
+  "nota": "De lijn verbindt de haltes in volgorde van aankomst en vereenvoudigt sterk. Tussen 1620 en 1625 reisde Descartes zonder vaste woonplaats door Duitsland, Frankrijk en Italië, en in de Verenigde Provinciën verhuisde hij vaak (Franeker, Deventer, Utrecht, Santpoort…): hier zijn maar drie van zijn woonplaatsen aangegeven. De jaren op het college en de precieze plaats van de nacht van de dromen zijn niet met zekerheid bekend.",
+  "notaFronteras": "De grenzen zijn die van 1648, het jaar van de Vrede van Westfalen. Duitsland bestond niet als staat: het Heilige Roomse Rijk was een lappendeken van meer dan driehonderd vorstendommen, bisdommen en vrije steden; hier heeft het één kleur, met enkele van zijn grootste staten gescheiden door stippellijnen. Holland was het belangrijkste gewest van een republiek, de Verenigde Provinciën; de Zuidelijke Nederlanden, Franche-Comté en Milaan (alle drie in dezelfde kleur) behoorden toe aan de koning van Spanje. Frankrijk was kleiner dan nu: Lotharingen, Straatsburg en Artesië hoorden er nog niet bij.",
+  "marco": [
+   -4.8,
+   45.35,
+   20.8,
+   60.7
+  ],
+  "fronteras": 1648,
+  "lagoMin": 5,
+  "internos": true,
+  "detalle": {
+   "marco": [
+    3.75,
+    51.2,
+    6.5,
+    52.95
+   ],
+   "en": [
+    0.03,
+    0.02
+   ],
+   "ancho": 0.39,
+   "internos": true
+  },
+  "rotulos": [
+   {
+    "t": "Koninkrijk Frankrijk",
+    "tipo": "pais",
+    "lon": 2.9,
+    "lat": 47.6,
+    "partir": true
+   },
+   {
+    "t": "Heilige Roomse Rijk",
+    "tipo": "pais",
+    "lon": 10.6,
+    "lat": 51.9,
+    "partir": true
+   },
+   {
+    "t": "Engeland",
+    "tipo": "pais",
+    "lon": -1.4,
+    "lat": 52.4
+   },
+   {
+    "t": "Spaanse Nederlanden",
+    "tipo": "menor",
+    "lon": 4.3,
+    "lat": 50.6,
+    "partir": true
+   },
+   {
+    "t": "Franche-Comté",
+    "tipo": "menor",
+    "lon": 5.8,
+    "lat": 47.3,
+    "partir": true
+   },
+   {
+    "t": "Zwitsers Eedgenootschap",
+    "tipo": "menor",
+    "lon": 8.8,
+    "lat": 46.85,
+    "partir": true
+   },
+   {
+    "t": "Savoye",
+    "tipo": "menor",
+    "lon": 6.85,
+    "lat": 45.85
+   },
+   {
+    "t": "Milaan",
+    "tipo": "menor",
+    "lon": 9,
+    "lat": 45.75
+   },
+   {
+    "t": "Venetië",
+    "tipo": "menor",
+    "lon": 11.9,
+    "lat": 45.85
+   },
+   {
+    "t": "Denemarken-Noorwegen",
+    "tipo": "pais",
+    "lon": 9,
+    "lat": 57.85,
+    "partir": true
+   },
+   {
+    "t": "Zweden",
+    "tipo": "pais",
+    "lon": 14.7,
+    "lat": 58
+   },
+   {
+    "t": "Polen-Litouwen",
+    "tipo": "pais",
+    "lon": 17.6,
+    "lat": 52.6,
+    "partir": true
+   },
+   {
+    "t": "Koninkrijk Hongarije",
+    "tipo": "menor",
+    "lon": 18.05,
+    "lat": 48.5,
+    "partir": true
+   },
+   {
+    "t": "Ottomaanse Rijk",
+    "tipo": "menor",
+    "lon": 18.1,
+    "lat": 46.65,
+    "partir": true
+   },
+   {
+    "t": "Beieren",
+    "tipo": "interno",
+    "lon": 12.3,
+    "lat": 48.05
+   },
+   {
+    "t": "Saksen",
+    "tipo": "interno",
+    "lon": 13.5,
+    "lat": 50.95
+   },
+   {
+    "t": "Brandenburg",
+    "tipo": "interno",
+    "lon": 13.2,
+    "lat": 52.5
+   },
+   {
+    "t": "Pommeren",
+    "tipo": "interno",
+    "lon": 15.6,
+    "lat": 53.75
+   },
+   {
+    "t": "Bohemen",
+    "tipo": "interno",
+    "lon": 14.8,
+    "lat": 49.8
+   },
+   {
+    "t": "Oostenrijk",
+    "tipo": "interno",
+    "lon": 14.6,
+    "lat": 47.5
+   },
+   {
+    "t": "Lotharingen",
+    "tipo": "interno",
+    "lon": 6.2,
+    "lat": 48.75
+   },
+   {
+    "t": "Noordzee",
+    "tipo": "mar",
+    "lon": 2.9,
+    "lat": 53.55
+   },
+   {
+    "t": "Oostzee",
+    "tipo": "mar",
+    "lon": 17.6,
+    "lat": 55.7
+   },
+   {
+    "t": "Het Kanaal",
+    "tipo": "mar",
+    "lon": -1.6,
+    "lat": 50,
+    "partir": true
+   },
+   {
+    "t": "Verenigde Provinciën",
+    "tipo": "pais",
+    "lon": 5.75,
+    "lat": 52.2,
+    "partir": true,
+    "det": true
+   },
+   {
+    "t": "Holland",
+    "tipo": "interno",
+    "lon": 4.75,
+    "lat": 51.95,
+    "det": true
+   },
+   {
+    "t": "Zuiderzee",
+    "tipo": "mar",
+    "lon": 5.42,
+    "lat": 52.57,
+    "det": true
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "La Haye en Touraine",
+    "fechas": "1596",
+    "lon": 0.7,
+    "lat": 46.972,
+    "t": "Hij wordt geboren op 31 maart 1596, in een familie van lage adel: zijn vader is raadsheer in het Parlement van Bretagne. Zijn moeder sterft het jaar daarop en hij wordt opgevoed door zijn grootmoeder. Het dorp heet nu Descartes, naar hem."
+   },
+   {
+    "lugar": "La Flèche",
+    "fechas": "1607-1615",
+    "lon": -0.075,
+    "lat": 47.699,
+    "t": "Hij studeert ongeveer acht jaar aan het jezuïetencollege, gesticht door Hendrik IV en een van de beroemdste van Europa. Van wat hij er leert, overtuigt alleen de wiskunde hem, ‘vanwege de zekerheid en de evidentie van haar redeneringen’. In 1616 studeert hij af in de rechten aan de universiteit van Poitiers."
+   },
+   {
+    "lugar": "Breda",
+    "fechas": "1618-1619",
+    "lon": 4.776,
+    "lat": 51.589,
+    "det": true,
+    "t": "Hij neemt als vrijwilliger dienst in het protestantse leger van Maurits van Nassau. In november 1618 ontmoet hij de Nederlandse geleerde Isaac Beeckman, die zijn belangstelling wekt voor de toepassing van de wiskunde op de natuurkunde; voor hem schrijft hij zijn eerste werk, het <em>Compendium musicae</em>."
+   },
+   {
+    "lugar": "Neuburg an der Donau",
+    "fechas": "winter van 1619-1620",
+    "lon": 11.181,
+    "lat": 48.737,
+    "t": "Aan het begin van de Dertigjarige Oorlog dient hij in het katholieke leger van de hertog van Beieren en brengt hij de winter door in een kamer die door een kachel wordt verwarmd. In de nacht van 10 op 11 november 1619 heeft hij drie dromen, die hij opvat als de oproep om een nieuwe wetenschap te stichten, met één enkele methode. De traditie plaatst het tafereel hier, in Neuburg; anderen bij Ulm."
+   },
+   {
+    "lugar": "Parijs",
+    "fechas": "1625-1628",
+    "lon": 2.352,
+    "lat": 48.857,
+    "t": "Na enkele jaren reizen, het laatst door Italië, vestigt hij zich in Parijs. Hij gaat om met pater Mersenne, die zijn correspondent en zijn schakel met de geleerden van Europa zal worden, en werkt aan optica en wiskunde. Hij schrijft, zonder ze te voltooien, de <em>Regels voor de leiding van het verstand</em>, en besluit zich terug te trekken in een land waar hij in rust kan denken."
+   },
+   {
+    "lugar": "Amsterdam",
+    "fechas": "1629-1635",
+    "lon": 4.893,
+    "lat": 52.373,
+    "det": true,
+    "t": "Eind 1628 verhuist hij naar de Verenigde Provinciën, waar hij twintig jaar zal wonen. Na enkele maanden in Franeker woont hij vooral in Amsterdam: hij bestudeert de anatomie en schrijft <em>De wereld</em>, een natuurkundige verhandeling die de beweging van de aarde verdedigt. In 1633, als hij hoort dat Galilei in Rome is veroordeeld, ziet hij af van publicatie."
+   },
+   {
+    "lugar": "Leiden",
+    "fechas": "1636-1637 en 1640-1643",
+    "lon": 4.497,
+    "lat": 52.16,
+    "det": true,
+    "t": "Hier wordt in 1637, in het Frans en zonder naam van de auteur, het <em>Vertoog over de methode</em> gedrukt, met drie wetenschappelijke essays: de <em>Dioptriek</em>, de <em>Meteoren</em> en de <em>Meetkunde</em>. Hij keert in 1640 terug en ziet vanuit het nabijgelegen kasteel Endegeest de <em>Metafysische meditaties</em> (1641) in Parijs verschijnen. Het zijn ook de jaren van zijn twist met Voetius, theoloog in Utrecht, die hem van atheïsme beschuldigt."
+   },
+   {
+    "lugar": "Egmond",
+    "fechas": "1643-1649",
+    "lon": 4.654,
+    "lat": 52.61,
+    "det": true,
+    "t": "Zijn rustigste jaren, in twee dorpen aan de Hollandse kust. Hij publiceert <em>De principes van de filosofie</em> (1644), opgedragen aan prinses Elisabeth van Bohemen; uit de brieven die hij met haar wisselt, ontstaat <em>De passies van de ziel</em> (1649). Van hieruit maakt hij drie reizen naar Frankrijk."
+   },
+   {
+    "lugar": "Stockholm",
+    "fechas": "1649-1650",
+    "lon": 18.069,
+    "lat": 59.329,
+    "t": "Hij komt in oktober 1649 aan, uitgenodigd door koningin Christina van Zweden, die haar filosofielessen om vijf uur 's ochtends wil krijgen, midden in de winter. Na enkele maanden krijgt hij een longontsteking en hij sterft op 11 februari 1650. Zijn stoffelijke resten werden jaren later naar Parijs overgebracht."
+   }
+  ]
+ },
+ "platon": {
+  "titulo": "De plaatsen van Plato",
+  "intro": "Plato is zijn hele leven Athener gebleven, maar hij verliet zijn stad om te leren en om te proberen de filosofie in het bestuur te brengen. Na de dood van Socrates zocht hij zijn toevlucht in het naburige Megara; rond zijn veertigste reisde hij naar Zuid-Italië en naar Sicilië, waar hij op latere leeftijd nog twee keer terugkeerde, in de hoop een tiran op te voeden. Zijn wereld was geen land: ze bestond uit honderden onafhankelijke Griekse steden, verspreid langs de kusten van de Middellandse Zee, van Sicilië tot Klein-Azië.",
+  "nota": "De lijn volgt de eerste reis: de route van de twee andere bezoeken aan Syracuse, heen en terug vanuit Athene, is niet getekend. Bijna alle jaartallen zijn bij benadering. Het verblijf in Megara en de verkoop als slaaf op Aegina worden verteld door veel latere biografen, zoals Diogenes Laërtius; de reizen naar Sicilië door de ‘Zevende Brief’, waarvan de echtheid wordt betwist. Dezelfde biografen spreken van reizen naar Cyrene en Egypte, die twijfelachtig zijn en niet zijn getekend.",
+  "notaFronteras": "De kaart laat zien wie waar de baas was rond 387 v.Chr., het jaar van de Koningsvrede. De kleur van de Griekse poleis is geen staat: het waren honderden onafhankelijke steden, naargelang het moment elkaars bondgenoten of vijanden (Athene, Sparta, Thebe, Korinthe…). Ionië en de andere Griekse steden van Klein-Azië stonden toen onder de Perzische koning. Sicilië was verdeeld tussen Carthago en Syracuse, waarvan de tiran, Dionysius I, ook de punt van Italië beheerste; Macedonië was nog een klein koninkrijk. De stippen zijn Griekse steden op het grondgebied van andere volken. In de oudheid waren er geen getrokken grenzen: de grenzen zijn slechts een indicatie.",
+  "marco": [
+   11.2,
+   33.6,
+   30,
+   42.4
+  ],
+  "fronteras": -387,
+  "detalle": {
+   "marco": [
+    22.92,
+    37.52,
+    24.02,
+    38.2
+   ],
+   "en": [
+    0.25,
+    0.648
+   ],
+   "ancho": 0.26
+  },
+  "ruta": [
+   1,
+   2,
+   1,
+   3,
+   4,
+   5,
+   1
+  ],
+  "rotulos": [
+   {
+    "t": "Perzische Rijk",
+    "tipo": "pais",
+    "lon": 28.4,
+    "lat": 39.05,
+    "partir": true
+   },
+   {
+    "t": "Griekse poleis",
+    "tipo": "pais",
+    "lon": 22.5,
+    "lat": 39.5,
+    "partir": true
+   },
+   {
+    "t": "Macedonië",
+    "tipo": "menor",
+    "lon": 22.2,
+    "lat": 40.72
+   },
+   {
+    "t": "Carthago",
+    "tipo": "menor",
+    "lon": 12.7,
+    "lat": 37.95
+   },
+   {
+    "t": "Syracuse",
+    "tipo": "menor",
+    "lon": 14.2,
+    "lat": 37.6
+   },
+   {
+    "t": "Italische volken",
+    "tipo": "pueblo",
+    "lon": 15.3,
+    "lat": 41.2
+   },
+   {
+    "t": "Illyriërs",
+    "tipo": "pueblo",
+    "lon": 20.2,
+    "lat": 41.75
+   },
+   {
+    "t": "Epirus",
+    "tipo": "pueblo",
+    "lon": 20.35,
+    "lat": 40
+   },
+   {
+    "t": "Thraciërs",
+    "tipo": "pueblo",
+    "lon": 25.6,
+    "lat": 41.75
+   },
+   {
+    "t": "Egeïsche Zee",
+    "tipo": "mar",
+    "lon": 25.05,
+    "lat": 38.85
+   },
+   {
+    "t": "Ionische Zee",
+    "tipo": "mar",
+    "lon": 18.6,
+    "lat": 38.75
+   },
+   {
+    "t": "Tyrreense Zee",
+    "tipo": "mar",
+    "lon": 13.2,
+    "lat": 39.9
+   },
+   {
+    "t": "Saronische Golf",
+    "tipo": "mar",
+    "lon": 23.81,
+    "lat": 37.7,
+    "det": true,
+    "partir": true
+   },
+   {
+    "t": "Attica",
+    "tipo": "interno",
+    "lon": 23.88,
+    "lat": 38.12,
+    "det": true
+   }
+  ],
+  "ciudades": [
+   [
+    14.25,
+    40.84
+   ],
+   [
+    15.15,
+    40.16
+   ],
+   [
+    16.49,
+    39.72
+   ],
+   [
+    17.12,
+    39.08
+   ],
+   [
+    19.45,
+    41.32
+   ],
+   [
+    19.47,
+    40.72
+   ],
+   [
+    20.98,
+    39.16
+   ],
+   [
+    23.85,
+    40.82
+   ],
+   [
+    24.97,
+    40.95
+   ],
+   [
+    25.52,
+    40.88
+   ],
+   [
+    26.08,
+    40.72
+   ],
+   [
+    26.4,
+    40.28
+   ],
+   [
+    27.95,
+    40.97
+   ],
+   [
+    28.98,
+    41.01
+   ],
+   [
+    26.69,
+    40.35
+   ],
+   [
+    27.88,
+    40.39
+   ],
+   [
+    26.75,
+    38.67
+   ],
+   [
+    26.77,
+    38.36
+   ],
+   [
+    27.34,
+    37.94
+   ],
+   [
+    27.28,
+    37.53
+   ],
+   [
+    27.42,
+    37.04
+   ]
+  ],
+  "leyenda": [
+   {
+    "t": "Griekse poleis (onafhankelijke steden)",
+    "tono": 4
+   },
+   {
+    "t": "Perzische Rijk",
+    "tono": 2
+   },
+   {
+    "t": "Koninkrijk Macedonië",
+    "tono": 8
+   },
+   {
+    "t": "Carthago",
+    "tono": 9
+   },
+   {
+    "t": "Syracuse (Dionysius I)",
+    "tono": 1
+   },
+   {
+    "t": "Andere volken",
+    "tono": 0
+   },
+   {
+    "t": "Griekse stad op andermans grondgebied",
+    "ciudad": true
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Athene",
+    "fechas": "ca. 427-347 v.Chr.",
+    "lon": 23.727,
+    "lat": 37.984,
+    "det": true,
+    "t": "Hij wordt rond 427 v.Chr. geboren, in een aristocratische familie en midden in de Peloponnesische Oorlog. Rond zijn twintigste wordt hij leerling van Socrates, wiens terdoodveroordeling in 399 hem van de politiek afkeert. Rond 387, terug uit Sicilië, sticht hij de Academie in een tuin buiten de stad: daar geeft hij veertig jaar les, heeft hij Aristoteles als leerling en schrijft hij dialogen als het <em>Symposium</em>, de <em>Phaedo</em>, de <em>Staat</em> en de <em>Phaedrus</em>. Hij sterft in 347 v.Chr."
+   },
+   {
+    "lugar": "Megara",
+    "fechas": "399 v.Chr.",
+    "lon": 23.344,
+    "lat": 37.996,
+    "det": true,
+    "t": "Na de dood van Socrates trekken Plato en andere leerlingen zich een tijd terug in het huis van Euclides van Megara, die ook een leerling van Socrates was geweest. Megara lag op een dag lopen, maar het was een andere polis, en stond aan de kant van Sparta in de oorlog die Athene net had verloren. Terug in zijn stad schrijft hij zijn eerste dialogen, zoals de <em>Apologie van Socrates</em> en de <em>Crito</em>."
+   },
+   {
+    "lugar": "Tarente",
+    "fechas": "ca. 388 v.Chr.",
+    "lon": 17.24,
+    "lat": 40.47,
+    "t": "Rond zijn veertigste reist hij naar Magna Graecia, het zuiden van Italië met zijn vele Griekse steden, om de pythagoreeërs te leren kennen. In Tarente, een door Spartanen gestichte kolonie, raakt hij bevriend met Archytas, een pythagorese wiskundige en politicus die de stad later zal besturen. Van hen leert hij in de wiskunde de weg te zien naar wat niet verandert, en hij deelt hun geloof in de onsterfelijkheid van de ziel."
+   },
+   {
+    "lugar": "Syracuse",
+    "fechas": "ca. 388, 367 en 361 v.Chr.",
+    "lon": 15.29,
+    "lat": 37.07,
+    "t": "Drie reizen en drie mislukkingen. Tijdens de eerste leert hij het hof van de tiran Dionysius I kennen en wint hij de jonge Dion, de zwager van de tiran, voor de filosofie. Na de dood van de tiran roept Dion hem in 367 om Dionysius II tot filosoof-koning op te voeden; maar de nieuwe tiran verbant Dion en houdt Plato vast, die in 361 nog eens terugkeert, zonder meer succes, en dankzij Archytas weet weg te komen. Dat vertelt de <em>Zevende Brief</em>, die aan Plato wordt toegeschreven."
+   },
+   {
+    "lugar": "Aegina",
+    "fechas": "ca. 387 v.Chr.",
+    "lon": 23.428,
+    "lat": 37.747,
+    "det": true,
+    "t": "Volgens de overlevering leverde Dionysius I, geërgerd door zijn openhartigheid, hem uit aan een Spartaanse gezant, die hem naar Aegina bracht om hem als slaaf te verkopen. Het eiland, in het zicht van Athene, was toen zijn vijand en diende als basis voor de Spartaanse vloot. Anniceris van Cyrene kocht hem en liet hem vrij, en Plato kon naar huis terugkeren. Het is niet zeker dat het zo is gebeurd."
+   }
+  ]
+ },
+ "aristoteles": {
+  "titulo": "De plaatsen van Aristoteles",
+  "intro": "Aristoteles was geen Athener: hij werd geboren in Stageira, een kleine Griekse stad in het noorden, naast het koninkrijk Macedonië, en in Athene leefde hij altijd als vreemdeling. Hij bracht twintig jaar door in de Academie van Plato en nog eens twaalf jaar op reis, langs de kust van Klein-Azië, op het eiland Lesbos en aan het Macedonische hof, voordat hij naar Athene terugkeerde om zijn eigen school te stichten, het Lyceum. Zijn leven valt samen met de opkomst van Macedonië, waarvan de koningen, Philippus II en zijn zoon Alexander, uiteindelijk over heel Griekenland heersten.",
+  "nota": "De jaartallen zijn de gebruikelijke; die van Assos, Mytilene en het Macedonische hof zijn bij benadering. Nummer 5 staat bij Mieza: dat de lessen daar werden gegeven, vertelt Plutarchus, meer dan vier eeuwen later. De terugkeer naar Stageira rond 340 v.Chr. en de herbouw van de stad op zijn verzoek zijn overlevering: de lijn loopt erlangs, maar zeker is het niet.",
+  "notaFronteras": "De kaart laat zien wie waar de baas was rond 335 v.Chr., het jaar waarin Aristoteles het Lyceum sticht. Philippus II had van Macedonië de eerste macht van Griekenland gemaakt: hij versloeg Athene en Thebe bij Chaeronea (338 v.Chr.) en verenigde de poleis in de Korinthische Bond. De strepen betekenen hegemonie: die steden behielden hun wetten en hun bestuur, maar waren verplicht de Macedonische koning te volgen in de oorlog en in de buitenlandse politiek; Thebe kwam in opstand en Alexander verwoestte de stad nog datzelfde jaar. Sparta trad niet toe tot de Bond, en van de eilanden dicht bij Azië is niet bekend dat ze dat deden. De Thraciërs, door Philippus verslagen, betaalden schatting aan Macedonië. Klein-Azië, met zijn Griekse steden, stond nog steeds onder het Perzische Rijk: het jaar daarop stak Alexander de zeestraat over en viel het binnen. De stippen zijn Griekse steden op het grondgebied van andere volken. In de oudheid waren er geen getrokken grenzen: de grenzen zijn slechts een indicatie.",
+  "marco": [
+   20.6,
+   36,
+   28.6,
+   41.7
+  ],
+  "fronteras": -335,
+  "ruta": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   1,
+   2,
+   6
+  ],
+  "curvas": {
+   "1>2": -0.24,
+   "4>5": -0.1,
+   "5>1": -0.12
+  },
+  "rotulos": [
+   {
+    "t": "Koninkrijk Macedonië",
+    "tipo": "pais",
+    "lon": 22.95,
+    "lat": 41,
+    "partir": true
+   },
+   {
+    "t": "Perzische Rijk",
+    "tipo": "pais",
+    "lon": 28,
+    "lat": 39.2,
+    "partir": true
+   },
+   {
+    "t": "Korinthische Bond",
+    "tipo": "pais",
+    "lon": 22,
+    "lat": 39.45,
+    "partir": true
+   },
+   {
+    "t": "Sparta",
+    "tipo": "menor",
+    "lon": 22.5,
+    "lat": 36.95
+   },
+   {
+    "t": "Thraciërs",
+    "tipo": "pueblo",
+    "lon": 26.2,
+    "lat": 41.42
+   },
+   {
+    "t": "Epirus",
+    "tipo": "pueblo",
+    "lon": 20.98,
+    "lat": 39.72
+   },
+   {
+    "t": "Paeoniërs",
+    "tipo": "pueblo",
+    "lon": 21.95,
+    "lat": 41.5
+   },
+   {
+    "t": "Egeïsche Zee",
+    "tipo": "mar",
+    "lon": 25,
+    "lat": 38.2
+   },
+   {
+    "t": "Ionische Zee",
+    "tipo": "mar",
+    "lon": 21.05,
+    "lat": 37.05,
+    "partir": true
+   }
+  ],
+  "ciudades": [
+   [
+    20.98,
+    39.16
+   ],
+   [
+    24.97,
+    40.95
+   ],
+   [
+    25.52,
+    40.88
+   ],
+   [
+    26.08,
+    40.72
+   ],
+   [
+    26.4,
+    40.28
+   ],
+   [
+    27.95,
+    40.97
+   ],
+   [
+    26.69,
+    40.35
+   ],
+   [
+    27.88,
+    40.39
+   ],
+   [
+    26.92,
+    39.09
+   ],
+   [
+    26.75,
+    38.67
+   ],
+   [
+    26.77,
+    38.36
+   ],
+   [
+    27.34,
+    37.94
+   ],
+   [
+    27.28,
+    37.53
+   ],
+   [
+    27.42,
+    37.04
+   ]
+  ],
+  "leyenda": [
+   {
+    "t": "Koninkrijk Macedonië",
+    "tono": 8
+   },
+   {
+    "t": "Poleis van de Korinthische Bond (Macedonische hegemonie)",
+    "tono": 4,
+    "trama": 8
+   },
+   {
+    "t": "Griekse poleis buiten de Bond",
+    "tono": 4
+   },
+   {
+    "t": "Perzische Rijk",
+    "tono": 2
+   },
+   {
+    "t": "Thraciërs, onderworpen aan Macedonië",
+    "tono": 0,
+    "trama": 8
+   },
+   {
+    "t": "Andere volken",
+    "tono": 0
+   },
+   {
+    "t": "Griekse stad op andermans grondgebied",
+    "ciudad": true
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Stageira",
+    "fechas": "384-367 en ca. 340-335 v.Chr.",
+    "lon": 23.795,
+    "lat": 40.592,
+    "t": "Hij wordt in 384 v.Chr. geboren in deze kleine stad op Chalkidiki, gesticht door kolonisten van het eiland Andros. Zijn vader, Nicomachus, was arts van Amyntas III, koning van Macedonië en grootvader van Alexander: daar komen zijn banden met het hof vandaan. Philippus II maakte de stad in 348 met de grond gelijk; volgens de overlevering herbouwde hij haar op verzoek van Aristoteles, die hier opnieuw zou hebben gewoond voordat hij naar Athene terugkeerde."
+   },
+   {
+    "lugar": "Athene",
+    "fechas": "367-347 en 335-323 v.Chr.",
+    "lon": 23.727,
+    "lat": 37.984,
+    "t": "Hij komt op zijn zeventiende om te studeren aan de Academie van Plato en blijft er twintig jaar, tot de dood van de meester. Hij keert terug in 335, wanneer Griekenland al onder Macedonisch gezag staat, en sticht zijn school in het Lyceum, een gymnasium aan de rand van de stad; de leden werden ‘peripatetici’ genoemd, waarschijnlijk naar de overdekte wandelgangen van die plek. Uit zijn lessen komen de werken voort die we nog hebben, zoals de <em>Metafysica</em>, de <em>Ethica Nicomachea</em>, de <em>Politiek</em> en <em>Over de ziel</em>. Als vreemdeling mocht hij in Athene geen eigen huis of grond bezitten."
+   },
+   {
+    "lugar": "Assos",
+    "fechas": "347-345 v.Chr.",
+    "lon": 26.337,
+    "lat": 39.49,
+    "t": "Na de dood van Plato komt de Academie in handen van diens neef Speusippus en vertrekt Aristoteles naar Assos, aan de kust van Klein-Azië. Hij wordt ontvangen door Hermias, heer van Atarneus en Assos, die banden had gehad met de Academie en onder de Perzische koning vrijwel op eigen gezag regeerde. Hier brengt hij een kleine groep filosofen bijeen en trouwt hij met Pythias, de nicht of geadopteerde dochter van Hermias."
+   },
+   {
+    "lugar": "Mytilene (Lesbos)",
+    "fechas": "345-343 v.Chr.",
+    "lon": 26.555,
+    "lat": 39.105,
+    "t": "Hij steekt over naar het eiland Lesbos, het geboorteland van Theophrastus, die zijn medewerker wordt en zijn opvolger aan het hoofd van het Lyceum. Hier bestudeert hij dieren van dichtbij, vooral zeedieren: veel waarnemingen in de <em>Historia animalium</em> komen van deze kusten en van de lagune van Pyrrha. Daarom wordt hij beschouwd als de grondlegger van de biologie."
+   },
+   {
+    "lugar": "Pella en Mieza",
+    "fechas": "ca. 343-340 v.Chr.",
+    "lon": 22.05,
+    "lat": 40.64,
+    "t": "Philippus II roept hem naar het Macedonische hof, in Pella, om zijn zoon Alexander op te voeden, die dertien jaar is. Volgens Plutarchus werden de lessen gegeven in Mieza, een afgelegen plek op een dertigtal kilometer van de hoofdstad. Ze duren ongeveer drie jaar: in 340 begint Alexander te regeren bij afwezigheid van zijn vader. Wat hij hem heeft geleerd, weten we vrijwel niet."
+   },
+   {
+    "lugar": "Chalkis (Euboea)",
+    "fechas": "323-322 v.Chr.",
+    "lon": 23.595,
+    "lat": 38.463,
+    "t": "Wanneer Alexander in 323 sterft, komt Athene in opstand tegen Macedonië, en Aristoteles, een vriend van de Macedoniërs, wordt beschuldigd van goddeloosheid. Hij laat het Lyceum na aan Theophrastus en trekt zich terug in Chalkis, op het eiland Euboea, waar de familie van zijn moeder een huis had. Daar sterft hij het jaar daarop aan een ziekte, tweeënzestig jaar oud."
+   }
+  ]
+ },
+ "presocraticos": {
+  "titulo": "De plaatsen van de presocratici",
+  "intro": "De Griekse filosofie ontstond niet in Athene, maar in de steden aan de rand: eerst in Ionië, aan de kust van Klein-Azië, en daarna in Groot-Griekenland, Zuid-Italië en Sicilië, waar veel Ioniërs op de vlucht voor de Perzen terechtkwamen. Het waren havens en kolonies, open voor handel en voor andere culturen. De kaart volgt de presocratici van stad tot stad, ongeveer in de volgorde waarin ze opkwamen.",
+  "nota": "Elk nummer is een stad: de stad waar een denker geboren is of waar hij les gaf. De jaartallen zijn bij benadering, en veel van wat we over hun leven weten, komt van veel latere biografen, zoals Diogenes Laërtius.",
+  "notaFronteras": "De kaart tekent geen grenzen: tussen de 6e en de 5e eeuw v.Chr. bestond de Griekse wereld uit honderden onafhankelijke steden, verspreid langs de kusten van de Middellandse Zee, en vanaf 546 v.Chr. stonden de Ionische steden onder de Perzische koning. Alleen de streken worden genoemd.",
+  "marco": [
+   11.6,
+   33.4,
+   29.6,
+   42.3
+  ],
+  "sinRuta": true,
+  "sinFronteras": true,
+  "detalle": {
+   "marco": [
+    26.2,
+    37.35,
+    27.75,
+    38.55
+   ],
+   "en": [
+    0.25,
+    0.52
+   ],
+   "ancho": 0.3
+  },
+  "zonas": [
+   {
+    "tipo": "h",
+    "poly": [
+     [
+      26.15,
+      38.85
+     ],
+     [
+      27.15,
+      38.85
+     ],
+     [
+      27.75,
+      38.55
+     ],
+     [
+      28,
+      38.1
+     ],
+     [
+      27.95,
+      37.6
+     ],
+     [
+      27.6,
+      37.3
+     ],
+     [
+      27.1,
+      37.28
+     ],
+     [
+      26.5,
+      37.55
+     ],
+     [
+      25.8,
+      38.1
+     ],
+     [
+      25.8,
+      38.65
+     ]
+    ]
+   },
+   {
+    "tipo": "d",
+    "poly": [
+     [
+      14.75,
+      40.72
+     ],
+     [
+      15.6,
+      40.95
+     ],
+     [
+      16.6,
+      40.85
+     ],
+     [
+      17.5,
+      40.75
+     ],
+     [
+      18.7,
+      40.45
+     ],
+     [
+      18.7,
+      39.6
+     ],
+     [
+      17.6,
+      37.7
+     ],
+     [
+      15.66,
+      37.7
+     ],
+     [
+      15.66,
+      38.32
+     ],
+     [
+      15.4,
+      38.9
+     ],
+     [
+      15.25,
+      39.55
+     ],
+     [
+      14.55,
+      39.95
+     ]
+    ]
+   },
+   {
+    "tipo": "d",
+    "poly": [
+     [
+      13.1,
+      38.4
+     ],
+     [
+      15.75,
+      38.4
+     ],
+     [
+      15.75,
+      36.5
+     ],
+     [
+      12.9,
+      36.9
+     ]
+    ]
+   }
+  ],
+  "grupos": [
+   {
+    "t": "Milesiërs",
+    "paradas": [
+     1
+    ],
+    "d": "Thales, Anaximander en Anaximenes, uit Milete, zoeken de <em>archè</em>, het beginsel waaruit alles bestaat."
+   },
+   {
+    "t": "Pythagoreeërs",
+    "paradas": [
+     2,
+     4
+    ],
+    "viajes": [
+     {
+      "de": 2,
+      "a": 4
+     }
+    ],
+    "d": "Pythagoras wordt geboren op Samos en sticht zijn gemeenschap in Kroton; zijn volgelingen, zoals Philolaos, zien in de getallen de sleutel tot het heelal."
+   },
+   {
+    "t": "Heraclitus",
+    "paradas": [
+     5
+    ],
+    "d": "Heraclitus van Efeze had geen school: alles verandert, maar volgens een wet, de <em>logos</em>."
+   },
+   {
+    "t": "Eleaten",
+    "paradas": [
+     3,
+     6,
+     2
+    ],
+    "viajes": [
+     {
+      "de": 3,
+      "a": [
+       15.08,
+       37.5
+      ]
+     },
+     {
+      "de": [
+       15.08,
+       37.5
+      ],
+      "a": 6,
+      "dudoso": true
+     }
+    ],
+    "d": "Parmenides en Zeno, uit Elea, en Melissos, uit Samos: het zijn kan niet veranderen en de zintuigen bedriegen ons. De overlevering maakt Xenophanes van Kolophon tot hun voorloper."
+   },
+   {
+    "t": "Pluralisten",
+    "paradas": [
+     7,
+     8,
+     9
+    ],
+    "viajes": [
+     {
+      "de": 7,
+      "a": 9
+     }
+    ],
+    "d": "Empedocles, uit Akragas, en Anaxagoras, uit Klazomenai, die in Athene les gaf: alles bestaat uit vele elementen die zich vermengen en weer scheiden."
+   },
+   {
+    "t": "Atomisten",
+    "paradas": [
+     10
+    ],
+    "viajes": [
+     {
+      "de": 1,
+      "a": 10,
+      "dudoso": true
+     },
+     {
+      "de": 6,
+      "a": 10,
+      "dudoso": true,
+      "comba": -0.12
+     }
+    ],
+    "d": "Leucippus en Democritus, in Abdera: alles bestaat uit atomen die in het lege bewegen."
+   }
+  ],
+  "rotulos": [
+   {
+    "t": "Groot-Griekenland",
+    "tipo": "region",
+    "lon": 16.55,
+    "lat": 40.55,
+    "partir": true
+   },
+   {
+    "t": "Sicilië",
+    "tipo": "region",
+    "lon": 14.35,
+    "lat": 37.85
+   },
+   {
+    "t": "Griekenland",
+    "tipo": "region",
+    "lon": 21.9,
+    "lat": 39.45
+   },
+   {
+    "t": "Thracië",
+    "tipo": "region",
+    "lon": 25.6,
+    "lat": 41.55
+   },
+   {
+    "t": "Klein-Azië",
+    "tipo": "region",
+    "lon": 28.9,
+    "lat": 39.35,
+    "partir": true
+   },
+   {
+    "t": "Egeïsche Zee",
+    "tipo": "mar",
+    "lon": 25,
+    "lat": 38.95
+   },
+   {
+    "t": "Ionische Zee",
+    "tipo": "mar",
+    "lon": 19,
+    "lat": 38.95
+   },
+   {
+    "t": "Tyrreense Zee",
+    "tipo": "mar",
+    "lon": 13.2,
+    "lat": 39.9
+   },
+   {
+    "t": "Ionië",
+    "tipo": "region",
+    "lon": 27.45,
+    "lat": 38.3,
+    "det": true
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Milete",
+    "anio": -585,
+    "fechas": "6e eeuw v.Chr.",
+    "lon": 27.28,
+    "lat": 37.53,
+    "det": true,
+    "biografia": [
+     "tales",
+     "anaximandro",
+     "anaximenes"
+    ],
+    "t": "De rijkste stad van Ionië, een haven die openstond naar Egypte, Fenicië en Babylon. Hier beginnen de Griekse filosofie en wetenschap, met drie denkers die zoeken naar de <em>archè</em>, het beginsel van alle dingen: Thales (het water), Anaximander (het <em>apeiron</em>, het onbegrensde) en Anaximenes (de lucht). De Perzen verwoestten Milete in 494 v.Chr. Nu liggen de ruïnes zo’n acht kilometer van zee: het slib van de rivier de Meander heeft de baai dichtgeslibd."
+   },
+   {
+    "lugar": "Samos",
+    "anio": -570,
+    "anioGrupo": {
+     "3": -440
+    },
+    "fechas": "ca. 570-530 v.Chr. en 5e eeuw v.Chr.",
+    "lon": 26.94,
+    "lat": 37.69,
+    "det": true,
+    "biografia": [
+     "pitagoras",
+     "meliso"
+    ],
+    "t": "Op dit eiland, tegenover Milete, wordt rond 570 v.Chr. Pythagoras geboren. Rond 530 vertrekt hij naar Italië, naar verluidt op de vlucht voor de tiran Polykrates. In de eeuw daarna komt Melissos uit Samos, een volgeling van Parmenides, die bovendien de vloot van het eiland tegen Athene aanvoerde."
+   },
+   {
+    "lugar": "Kolophon",
+    "anio": -546,
+    "fechas": "ca. 570-546 v.Chr.",
+    "lon": 27.14,
+    "lat": 38.12,
+    "det": true,
+    "biografia": [
+     "jenofanes"
+    ],
+    "t": "Vaderland van Xenophanes. Als de Perzen in 546 v.Chr. Ionië veroveren, vertrekt hij op zijn vijfentwintigste en reist hij de rest van zijn lange leven langs de Griekse steden, vooral op Sicilië, waar hij zijn verzen voordraagt. Daarin spot hij met goden in mensengedaante: als ossen konden schilderen, zouden ze goden schilderen die eruitzien als ossen."
+   },
+   {
+    "lugar": "Kroton",
+    "anio": -530,
+    "fechas": "vanaf ca. 530 v.Chr.",
+    "lon": 17.12,
+    "lat": 39.08,
+    "biografia": [
+     "pitagoras",
+     "filolao"
+    ],
+    "t": "In deze kolonie in Zuid-Italië sticht Pythagoras een leefgemeenschap, met regels over eten en zwijgen, die de getallen bestudeert als sleutel tot het heelal en zelfs de stad gaat besturen. Een opstand maakt een einde aan haar macht, en Pythagoras sterft in het naburige Metapontum. Ook Philolaos (5e eeuw v.Chr.), de eerste pythagoreeër die een boek schreef, kwam uit Kroton."
+   },
+   {
+    "lugar": "Efeze",
+    "anio": -500,
+    "fechas": "ca. 540-480 v.Chr.",
+    "lon": 27.34,
+    "lat": 37.94,
+    "det": true,
+    "biografia": [
+     "heraclito"
+    ],
+    "t": "Heraclitus, uit een adellijke familie, leeft hier ver van de politiek en van de mensen. Hij zegt dat alles verandert, zoals een rivier waarin je niet twee keer kunt baden, maar dat de verandering een wet volgt, de <em>logos</em>. Hij werd “de Duistere” genoemd vanwege zijn stijl, en volgens de overlevering legde hij zijn boek neer in de tempel van Artemis."
+   },
+   {
+    "lugar": "Elea",
+    "anio": -480,
+    "fechas": "5e eeuw v.Chr.",
+    "lon": 15.15,
+    "lat": 40.16,
+    "biografia": [
+     "parmenides",
+     "zenon_elea"
+    ],
+    "t": "Kolonie die rond 540 v.Chr. in Zuid-Italië werd gesticht door Ioniërs uit Phocaea die voor de Perzen vluchtten. Hier schrijft Parmenides een gedicht over het zijn: wat is, is, en kan niet veranderen of ophouden te zijn; de zintuigen bedriegen ons. Volgens de overlevering gaf hij de stad haar wetten. Zijn leerling Zeno verdedigt hem met paradoxen zoals die van Achilles en de schildpad."
+   },
+   {
+    "lugar": "Klazomenai",
+    "anio": -500,
+    "fechas": "ca. 500 v.Chr.",
+    "lon": 26.77,
+    "lat": 38.36,
+    "det": true,
+    "biografia": [
+     "anaxagoras"
+    ],
+    "t": "Ionische stad waar Anaxagoras geboren wordt, in een rijke familie. Naar verluidt liet hij zijn bezittingen aan zijn familie na om zich aan de studie van de natuur te wijden. Volgens hem zit alles in alles, vermengd in piepkleine deeltjes, en brengt een verstand, de <em>nous</em>, orde aan."
+   },
+   {
+    "lugar": "Akragas (Agrigento)",
+    "anio": -465,
+    "fechas": "ca. 495-435 v.Chr.",
+    "lon": 13.58,
+    "lat": 37.31,
+    "biografia": [
+     "empedocles"
+    ],
+    "t": "Rijke Griekse stad in het zuiden van Sicilië. Empedocles, uit een adellijke familie, verdedigt hier de democratie en weigert volgens de overlevering koning te worden. Hij leert dat alles bestaat uit vier wortels (aarde, water, lucht en vuur), die de Liefde verenigt en de Haat scheidt. De legende zegt dat hij stierf door zich in de Etna te storten."
+   },
+   {
+    "lugar": "Athene",
+    "anio": -455,
+    "fechas": "ca. 460-430 v.Chr.",
+    "lon": 23.73,
+    "lat": 37.98,
+    "biografia": [
+     "anaxagoras"
+    ],
+    "t": "Anaxagoras brengt de filosofie van Ionië naar Athene, waar hij zo’n dertig jaar woont en bevriend is met Pericles. Hij wordt beschuldigd van goddeloosheid omdat hij zegt dat de zon een gloeiende steen is, en vertrekt naar Lampsakos, waar hij rond 428 v.Chr. sterft. Volgens Plato bezochten Parmenides en Zeno Athene rond 450; Democritus vertelde daarentegen dat hij er was geweest en dat niemand hem kende."
+   },
+   {
+    "lugar": "Abdera",
+    "anio": -430,
+    "fechas": "5e eeuw v.Chr.",
+    "lon": 24.98,
+    "lat": 40.94,
+    "biografia": [
+     "leucipo",
+     "democrito"
+    ],
+    "t": "Ionische kolonie aan de kust van Thracië. Hier onderwijst Democritus (ca. 460-370 v.Chr.): alles bestaat uit atomen, ondeelbare deeltjes die in het lege bewegen. Het idee leerde hij van Leucippus, over wie heel weinig bekend is; de overlevering plaatst hem in Abdera, al laten anderen hem uit Milete of Elea komen. Ook de sofist Protagoras kwam uit Abdera."
+   }
+  ]
+ }
+};
