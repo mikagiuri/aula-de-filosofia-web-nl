@@ -1565,5 +1565,389 @@ const LUGARES = {
     "t": "Ionische kolonie aan de kust van Thracië. Hier onderwijst Democritus (ca. 460-370 v.Chr.): alles bestaat uit atomen, ondeelbare deeltjes die in het lege bewegen. Het idee leerde hij van Leucippus, over wie heel weinig bekend is; de overlevering plaatst hem in Abdera, al laten anderen hem uit Milete of Elea komen. Ook de sofist Protagoras kwam uit Abdera."
    }
   ]
+ },
+ "agustin": {
+  "titulo": "De plaatsen van Augustinus",
+  "intro": "Augustinus was zijn hele leven een Afrikaan: hij werd geboren en stierf in Numidië, in het huidige Algerije, en van zijn vijfenzeventig jaar bracht hij er maar vijf buiten Afrika door. Hij studeerde en doceerde retorica in Carthago, stak de zee over om carrière te maken in Rome en in Milaan, de stad waar de keizer toen woonde, en daar bekeerde hij zich tot het christendom. Hij keerde terug naar zijn geboortestreek om een teruggetrokken leven te leiden en werd uiteindelijk, bijna veertig jaar lang, bisschop van een stad aan de kust, Hippo. Zijn wereld was het Romeinse Rijk in zijn laatste periode: sinds kort christelijk, verdeeld tussen twee keizers en aan zijn grenzen steeds meer bedreigd.",
+  "nota": "Bijna alles wat we over zijn eerste drieëndertig jaar weten, vertelt hij zelf in de ‘Belijdenissen’, die geen jaartallen geven: die van zijn kindertijd en jeugd zijn later berekend en zijn bij benadering. De lijn verbindt de plaatsen in de volgorde van de reis. Nummer 4 ligt in Rome, maar geldt ook voor Ostia, de haven van Rome, op ongeveer vijfentwintig kilometer; nummer 5, in Milaan, geldt ook voor Cassiciacum, een landgoed in de omgeving waarvan niet zeker is waar het lag (meestal plaatst men het in Cassago Brianza, ten noorden van de stad).",
+  "notaFronteras": "De kaart laat zien wie waar regeerde rond het jaar 400, toen Augustinus de ‘Belijdenissen’ voltooide. Toen keizer Theodosius in 395 stierf, werd het Romeinse Rijk verdeeld tussen zijn twee zonen: Honorius in het Westen, met het hof in Milaan, en Arcadius in het Oosten, met het hof in Constantinopel. Rechtens bleef het één Rijk, maar de twee helften werden nooit meer verenigd. Alle plaatsen van Augustinus liggen in de westelijke helft, de Latijnstalige. De grenzen waren geen lijnen: in Afrika hield het Rijk op waar de woestijn begint, in een strook forten; de grenzen op de kaart zijn bij benadering.",
+  "marco": [
+   1.6,
+   32.7,
+   22.4,
+   46.9
+  ],
+  "fronteras": 400,
+  "detalle": {
+   "marco": [
+    7.2,
+    35.66,
+    8.5,
+    37.12
+   ],
+   "en": [
+    0.7,
+    0.62
+   ],
+   "ancho": 0.28
+  },
+  "ruta": [
+   1,
+   2,
+   1,
+   3,
+   1,
+   3,
+   4,
+   5,
+   4,
+   3,
+   1,
+   6
+  ],
+  "rotulos": [
+   {
+    "t": "West-Romeinse Rijk",
+    "tipo": "pais",
+    "lon": 5.4,
+    "lat": 44.9,
+    "partir": true
+   },
+   {
+    "t": "Oost-Romeinse Rijk",
+    "tipo": "pais",
+    "lon": 20.25,
+    "lat": 41.3,
+    "partir": true
+   },
+   {
+    "t": "Italië",
+    "tipo": "interno",
+    "lon": 13.6,
+    "lat": 42.75
+   },
+   {
+    "t": "Mauretanië",
+    "tipo": "interno",
+    "lon": 3.7,
+    "lat": 36.2
+   },
+   {
+    "t": "Tripolitanië",
+    "tipo": "interno",
+    "lon": 12.5,
+    "lat": 33.25
+   },
+   {
+    "t": "Numidië",
+    "tipo": "interno",
+    "lon": 7.5,
+    "lat": 36.55,
+    "det": true
+   },
+   {
+    "t": "Africa Proconsularis",
+    "tipo": "interno",
+    "lon": 9.6,
+    "lat": 35.5,
+    "partir": true
+   },
+   {
+    "t": "Gaetuliërs",
+    "tipo": "pueblo",
+    "lon": 3.55,
+    "lat": 33.95
+   },
+   {
+    "t": "Sarmaten",
+    "tipo": "pueblo",
+    "lon": 20.6,
+    "lat": 46.35
+   },
+   {
+    "t": "Middellandse Zee",
+    "tipo": "mar",
+    "lon": 6,
+    "lat": 39.3,
+    "partir": true
+   },
+   {
+    "t": "Tyrreense Zee",
+    "tipo": "mar",
+    "lon": 13.6,
+    "lat": 39.75,
+    "partir": true
+   },
+   {
+    "t": "Adriatische Zee",
+    "tipo": "mar",
+    "lon": 15.9,
+    "lat": 42.9,
+    "partir": true
+   },
+   {
+    "t": "Ionische Zee",
+    "tipo": "mar",
+    "lon": 18.75,
+    "lat": 39.15,
+    "partir": true
+   }
+  ],
+  "leyenda": [
+   {
+    "t": "West-Romeinse Rijk (keizer Honorius)",
+    "tono": 1
+   },
+   {
+    "t": "Oost-Romeinse Rijk (keizer Arcadius)",
+    "tono": 5
+   },
+   {
+    "t": "Volken buiten het Rijk",
+    "tono": 0
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Thagaste",
+    "fechas": "354-ca. 365, 369-370, ca. 374-376 en 388-391",
+    "lon": 7.951,
+    "lat": 36.286,
+    "det": true,
+    "t": "Hij wordt op 13 november 354 geboren in dit stadje in het binnenland van Numidië, nu Souk Ahras (Algerije). Zijn vader, Patricius, is een bescheiden grondbezitter en heiden; zijn moeder, Monica, is christen. Hij komt er verschillende keren terug: een jaar zonder school, op zijn zestiende, terwijl zijn vader geld bijeenbrengt om hem naar Carthago te sturen (het jaar van de perendiefstal); als leraar grammatica, wanneer de dood van een vriend hem in verdriet stort; en in 388, inmiddels gedoopt, om drie jaar lang met zijn vrienden in gemeenschap te leven, gewijd aan studie en gebed, in het ouderlijk huis."
+   },
+   {
+    "lugar": "Madaura",
+    "fechas": "ca. 365-369",
+    "lon": 7.82,
+    "lat": 36.08,
+    "det": true,
+    "t": "Op een dertigtal kilometer van zijn huis ligt de stad van Apuleius, de schrijver van <em>De gouden ezel</em>, en ze heeft goede scholen. Hier studeert hij grammatica en Latijnse literatuur: vooral Vergilius, wiens <em>Aeneis</em> hem doet huilen om de dood van Dido. Het Grieks daarentegen krijgt hij er niet in, en hij zal het nooit vlot leren lezen."
+   },
+   {
+    "lugar": "Carthago",
+    "fechas": "370-ca. 374, 376-383 en 388",
+    "lon": 10.323,
+    "lat": 36.853,
+    "t": "De grote stad van Romeins Afrika, bij het huidige Tunis. Hij komt er op zijn zestiende om retorica te studeren. Hier gaat hij samenleven met de vrouw met wie hij vijftien jaar zal delen, en krijgt hij een zoon, Adeodatus; hij leest de <em>Hortensius</em> van Cicero, die in hem de liefde voor de wijsheid wekt, en wordt manicheeër, aanhanger van een godsdienst die het kwaad verklaarde als de strijd tussen twee beginselen, het licht en de duisternis. Hij keert terug als leraar retorica en, moe van de tuchteloosheid van de studenten en teleurgesteld in de manicheeërs, scheept hij zich buiten weten van zijn moeder in naar Rome."
+   },
+   {
+    "lugar": "Rome en Ostia",
+    "fechas": "383-384 en 387-388",
+    "lon": 12.49,
+    "lat": 41.89,
+    "t": "In Rome doceert hij een jaar retorica, tot hij ontdekt dat de studenten hier vertrekken zonder te betalen. Hij voelt zich aangetrokken tot het scepticisme van de academici: misschien kun je nergens zeker van zijn. Hij komt terug in 387, op weg naar Afrika. In Ostia, de haven van Rome, heeft hij, terwijl ze op een schip wachten, met zijn moeder het gesprek bij een venster dat boek IX van de <em>Belijdenissen</em> vertelt; Monica sterft daar enkele dagen later. Hij brengt nog bijna een jaar in Rome door, schrijvend."
+   },
+   {
+    "lugar": "Milaan en Cassiciacum",
+    "fechas": "384-387",
+    "lon": 9.19,
+    "lat": 45.464,
+    "t": "Hij krijgt de leerstoel retorica in Milaan, de stad waar de keizer verblijft. Hij luistert naar de preken van bisschop Ambrosius, die hem de Bijbel op een andere manier leert lezen, en ontdekt de neoplatonisten, die hem doen denken aan een God die geen lichaam is. In de zomer van 386 hoort hij in een tuin een kinderstem die ‘neem en lees’ zingt; hij slaat de brieven van Paulus open en bekeert zich. Hij geeft het onderwijs op en trekt zich met zijn moeder, zijn zoon en enkele vrienden terug op een landgoed in Cassiciacum, waar hij zijn eerste dialogen schrijft: <em>Tegen de academici</em>, <em>Het gelukkige leven</em>, de <em>Alleenspraken</em>. Ambrosius doopt hem in Milaan in de paasnacht van 387."
+   },
+   {
+    "lugar": "Hippo",
+    "fechas": "391-430",
+    "lon": 7.75,
+    "lat": 36.883,
+    "det": true,
+    "t": "Havenstad, nu Annaba (Algerije). Hij is er op bezoek wanneer de gelovigen hem bijna met dwang tot priester kiezen; rond 395 is hij bisschop, en dat blijft hij tot zijn dood. Hij preekt, spreekt recht, discussieert met manicheeërs, donatisten en pelagianen, en schrijft onvermoeibaar: de <em>Belijdenissen</em> (397-400), <em>De Drie-eenheid</em> en <em>De stad van God</em>, waaraan hij begint nadat de Goten Rome in 410 hebben geplunderd. Hij sterft op 28 augustus 430, vijfenzeventig jaar oud, terwijl de Vandalen de stad belegeren."
+   }
+  ]
+ },
+ "tomas": {
+  "titulo": "De plaatsen van Thomas van Aquino",
+  "intro": "Thomas van Aquino werd geboren in een kasteel in Zuid-Italië, bij Aquino, in een adellijke familie van het koninkrijk Sicilië, en hij stierf op een vijftigtal kilometer daarvandaan. Maar daartussen trok hij meermaals te voet door Europa: hij werd dominicaan, een nieuwe orde van bedelende predikers die niet in één klooster bleven maar gingen waarheen ze gestuurd werden. Hij studeerde en doceerde in Parijs, de grote universiteit van zijn tijd, in Keulen en in de Italiaanse steden waar het hof van de paus verbleef. Zijn wereld was die van de pas ontstane universiteiten, waar Aristoteles net vertaald was en men erover twistte hoe hij met het christelijk geloof te verenigen was.",
+  "nota": "De jaartallen zijn de gebruikelijke; die van vóór 1252 zijn bij benadering, en het is niet zeker waar hij de jaren 1259-1261 doorbracht (hier: in Napels). Nummer 1 ligt in Roccasecca, maar geldt ook voor de abdij van Monte Cassino, een vijftiental kilometer verderop. De lijn verbindt de plaatsen in de volgorde van de reizen, die hij te voet maakte, zoals zijn orde voorschreef; de korte verblijven in Anagni en Viterbo, bij het hof van de paus, en het huis in Bologna zijn niet getekend.",
+  "notaFronteras": "De kaart laat zien wie waar de baas was rond 1260. In de dertiende eeuw bestonden er geen staten met vastgelegde grenzen: er waren koninkrijken die uit heerlijkheden bestonden, en eenzelfde gebied kon van de ene koning zijn en gehoorzaamheid verschuldigd zijn aan een andere. Het Heilige Roomse Rijk zat al tien jaar zonder keizer, en in Noord-Italië hadden de steden het voor het zeggen. De paus was bovendien heer van de Kerkelijke Staat, in Midden-Italië, al was zijn hof bijna nooit in Rome. Het zuiden, met Napels, was het koninkrijk Sicilië: dat van Frederik II, daarna van zijn zoon Manfred en vanaf 1266 van Karel van Anjou, de broer van de Franse koning. Wat zonder kleur blijft (Castilië, Aragon, Hongarije, Venetië…) speelt geen rol in het leven van Thomas. De grenzen zijn bij benadering.",
+  "marco": [
+   -5.2,
+   36.5,
+   16.6,
+   52.3
+  ],
+  "fronteras": 1260,
+  "detalle": {
+   "marco": [
+    11.75,
+    40.4,
+    14.7,
+    43
+   ],
+   "en": [
+    0.015,
+    0.485
+   ],
+   "ancho": 0.365
+  },
+  "ruta": [
+   1,
+   2,
+   1,
+   3,
+   4,
+   3,
+   2,
+   5,
+   6,
+   3,
+   2,
+   7
+  ],
+  "rotulos": [
+   {
+    "t": "Koninkrijk Frankrijk",
+    "tipo": "pais",
+    "lon": 2.4,
+    "lat": 46.7,
+    "partir": true
+   },
+   {
+    "t": "Heilige Roomse Rijk",
+    "tipo": "pais",
+    "lon": 10.4,
+    "lat": 49.4,
+    "partir": true
+   },
+   {
+    "t": "Koninkrijk Sicilië",
+    "tipo": "pais",
+    "lon": 14.2,
+    "lat": 38.75,
+    "partir": true
+   },
+   {
+    "t": "Koninkrijk Engeland",
+    "tipo": "menor",
+    "lon": -2.2,
+    "lat": 51.55,
+    "partir": true
+   },
+   {
+    "t": "Aquitanië",
+    "tipo": "menor",
+    "lon": 0.25,
+    "lat": 45
+   },
+   {
+    "t": "Kerkelijke Staat",
+    "tipo": "pais",
+    "lon": 12.75,
+    "lat": 42.35,
+    "det": true,
+    "partir": true
+   },
+   {
+    "t": "Koninkrijk Sicilië",
+    "tipo": "pais",
+    "lon": 14,
+    "lat": 42.2,
+    "det": true,
+    "partir": true
+   },
+   {
+    "t": "Tyrreense Zee",
+    "tipo": "mar",
+    "lon": 12.4,
+    "lat": 40.95,
+    "det": true
+   },
+   {
+    "t": "Middellandse Zee",
+    "tipo": "mar",
+    "lon": 6.3,
+    "lat": 40.3,
+    "partir": true
+   },
+   {
+    "t": "Adriatische Zee",
+    "tipo": "mar",
+    "lon": 15.2,
+    "lat": 43.35,
+    "partir": true
+   }
+  ],
+  "leyenda": [
+   {
+    "t": "Heilige Roomse Rijk (zonder keizer van 1250 tot 1273)",
+    "tono": 1
+   },
+   {
+    "t": "Koninkrijk Frankrijk (Lodewijk IX)",
+    "tono": 4
+   },
+   {
+    "t": "Kerkelijke Staat",
+    "tono": 5
+   },
+   {
+    "t": "Koninkrijk Sicilië",
+    "tono": 9
+   },
+   {
+    "t": "Koning van Engeland: Engeland en het hertogdom Aquitanië",
+    "tono": 3
+   },
+   {
+    "t": "Andere koninkrijken en steden",
+    "tono": 0
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Roccasecca en Monte Cassino",
+    "fechas": "ca. 1225-1239 en 1244-1245",
+    "lon": 13.667,
+    "lat": 41.552,
+    "det": true,
+    "t": "Hij wordt rond 1225 geboren in het kasteel van Roccasecca, als jongste zoon van Landulf van Aquino, een edelman in dienst van keizer Frederik II. Als hij vijf is, brengen ze hem naar de nabijgelegen benedictijnenabdij van Monte Cassino, waar de familie hem ooit abt hoopt te zien worden. In 1244 keert hij onder dwang terug naar het kasteel: als hij dominicaan wordt, ontvoeren zijn broers hem onderweg en houden ze hem bijna een jaar opgesloten om hem van gedachten te doen veranderen. Dat doet hij niet, en ze laten hem gaan."
+   },
+   {
+    "lugar": "Napels",
+    "fechas": "1239-1244, ca. 1259-1261 en 1272-1274",
+    "lon": 14.268,
+    "lat": 40.852,
+    "det": true,
+    "t": "Hij studeert de vrije kunsten aan de universiteit die Frederik II in 1224 had gesticht, de eerste die door een koning en niet door de Kerk was opgericht. Hier leest hij voor het eerst Aristoteles en leert hij de dominicanen kennen, bij wie hij in 1244 intreedt, tegen de wil van zijn familie. Aan het eind van zijn leven komt hij terug om een studiehuis op te zetten en verder te werken aan de <em>Summa Theologiae</em>. Op 6 december 1273, na een mis, houdt hij op met schrijven: „Alles wat ik geschreven heb, lijkt mij stro”. De <em>Summa</em> blijft onvoltooid."
+   },
+   {
+    "lugar": "Parijs",
+    "fechas": "1245-1248, 1252-1259 en 1268-1272",
+    "lon": 2.352,
+    "lat": 48.857,
+    "t": "De belangrijkste universiteit van de christenheid. Hij komt er als student en heeft Albertus Magnus als leermeester. Hij keert terug als docent: hij becommentarieert de <em>Sententiën</em> van Petrus Lombardus, schrijft <em>Over het zijnde en het wezen</em> en wordt in 1256 magister in de theologie. Tijdens zijn derde verblijf discussieert hij op twee fronten: met de averroïsten, die Aristoteles lezen zonder zich om het geloof te bekommeren, en met de theologen die Aristoteles wantrouwen. Hier schrijft hij een groot deel van de <em>Summa Theologiae</em> en zijn commentaren op Aristoteles."
+   },
+   {
+    "lugar": "Keulen",
+    "fechas": "1248-1252",
+    "lon": 6.958,
+    "lat": 50.938,
+    "t": "Hij volgt Albertus Magnus, die hier het studiehuis van de Duitse dominicanen komt stichten. Vier jaar lang is hij zijn assistent, en hier wordt hij tot priester gewijd. Hij was groot en zwijgzaam, en zijn medestudenten noemden hem „de stomme os”; volgens de overlevering antwoordde Albertus dat het geloei van die os in de hele wereld te horen zou zijn."
+   },
+   {
+    "lugar": "Orvieto",
+    "fechas": "1261-1265",
+    "lon": 12.11,
+    "lat": 42.718,
+    "det": true,
+    "t": "Hij doceert in het dominicanenklooster van deze stad, waar dan het hof van paus Urbanus IV verblijft. Hij voltooit de <em>Summa contra Gentiles</em>, bedoeld om het geloof met redenen uit te leggen aan wie het niet deelt, en stelt in opdracht van de paus de <em>Catena aurea</em> samen, een commentaar op de evangeliën uit teksten van de kerkvaders."
+   },
+   {
+    "lugar": "Rome",
+    "fechas": "1265-1268",
+    "lon": 12.48,
+    "lat": 41.885,
+    "det": true,
+    "t": "De orde draagt hem op een studiehuis te openen in het klooster van Santa Sabina, op de Aventijn. Ontevreden over de leerboeken voor beginners begint hij in 1266 aan zijn eigen overzichtswerk: de <em>Summa Theologiae</em>, waarin de vijf wegen staan om het bestaan van God te bewijzen."
+   },
+   {
+    "lugar": "Fossanova",
+    "fechas": "1274",
+    "lon": 13.196,
+    "lat": 41.438,
+    "det": true,
+    "t": "De paus roept hem naar het concilie van Lyon. Hij vertrekt midden in de winter uit Napels, al ziek, en na enkele dagen kan hij niet verder. Ze brengen hem naar de cisterciënzerabdij van Fossanova, waar hij op 7 maart 1274 sterft, ongeveer negenenveertig jaar oud. Drie jaar later veroordeelt de bisschop van Parijs 219 stellingen, waarvan sommige van hem waren; in 1323 verklaart de Kerk hem heilig."
+   }
+  ]
  }
 };
