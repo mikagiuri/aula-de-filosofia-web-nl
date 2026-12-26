@@ -104,7 +104,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofie 1e jaar Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofie 1e jaar Bachillerato"
  },
  "fil-t2": {
   "subject": "fil",
@@ -205,7 +205,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofie 1e jaar Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofie 1e jaar Bachillerato"
  },
  "fil-t3": {
   "subject": "fil",
@@ -306,7 +306,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofie 1e jaar Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofie 1e jaar Bachillerato"
  },
  "fil-posverdad": {
   "subject": "fil",
@@ -391,7 +391,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofie 1e jaar Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofie 1e jaar Bachillerato"
  },
  "fil-ramas": {
   "subject": "fil",
@@ -479,7 +479,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofie 1e jaar Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofie 1e jaar Bachillerato"
  },
  "fil-mito-logos": {
   "subject": "fil",
@@ -566,7 +566,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofie 1e jaar Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofie 1e jaar Bachillerato"
  },
  "fil-natur-cultura": {
   "subject": "fil",
@@ -645,7 +645,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofie 1e jaar Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofie 1e jaar Bachillerato"
  },
  "fil-cuerpo-mente": {
   "subject": "fil",
@@ -736,7 +736,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofie 1e jaar Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofie 1e jaar Bachillerato"
  },
  "fil-t4": {
   "subject": "fil",
@@ -864,7 +864,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofie 1e jaar Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofie 1e jaar Bachillerato"
  },
  "fil-t5": {
   "subject": "fil",
@@ -997,7 +997,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofie 1e jaar Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofie 1e jaar Bachillerato"
  },
  "fil-t6": {
   "subject": "fil",
@@ -1125,7 +1125,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofie 1e jaar Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofie 1e jaar Bachillerato"
  },
  "fil-t7": {
   "subject": "fil",
@@ -1266,7 +1266,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofie 1e jaar Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofie 1e jaar Bachillerato"
  },
  "fil-metafisica": {
   "subject": "fil",
@@ -1394,7 +1394,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofie 1e jaar Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofie 1e jaar Bachillerato"
  },
  "fil-conocer": {
   "subject": "fil",
@@ -1478,9 +1478,9 @@ const INFOGRAFIAS = {
     "type": "quote",
     "label": "De synthese van Kant",
     "big": "Zonder zintuigen, leeg; zonder rede, blind",
-    "text": "Kant verenigde beide bronnen: kennis heeft de <b>zintuiglijke gegevens</b> en de <b>vormen van de rede</b> nodig. “Begrippen zonder aanschouwingen zijn leeg; aanschouwingen zonder begrippen zijn blind.”"
+    "text": "Kant verenigde beide bronnen: kennis heeft de <b>zintuiglijke gegevens</b> en de <b>vormen van de rede</b> nodig. “Gedachten zonder inhoud zijn leeg; aanschouwingen zonder begrippen zijn blind.”"
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofie 1e jaar Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofie 1e jaar Bachillerato"
  }
 };

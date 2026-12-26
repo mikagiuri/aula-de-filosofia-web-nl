@@ -9667,7 +9667,7 @@ const QUIZZES = {
     "fb": "Het eerste principe van Rawls is dat van de vrijheden: een systeem van gelijke basisvrijheden dat verenigbaar is met de vrijheid van iedereen."
    },
    {
-    "q": "In de Griekse indeling heeft elke juiste regeringsvorm zijn corrupte tegenhanger. Degene die bij de democratie hoort is...",
+    "q": "In leerboeken heet de ontaarde vorm van Aristoteles’ republiek (politeia) meestal...",
     "o": [
      "de tirannie",
      "de oligarchie",
@@ -9675,7 +9675,7 @@ const QUIZZES = {
      "de aristocratie"
     ],
     "a": 2,
-    "fb": "De Grieken koppelden elke juiste regeringsvorm aan zijn ontaarding: bij de democratie (regering van velen) hoort de demagogie."
+    "fb": "Leerboeken noemen haar demagogie; Aristoteles noemt haar “democratie”: de regering van velen die alleen het belang van de armen nastreeft."
    },
    {
     "q": "Volgens de theorie is een ideologie...",
