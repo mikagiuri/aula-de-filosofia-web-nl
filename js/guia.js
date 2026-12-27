@@ -23,7 +23,7 @@ const GUIA = {
   },
   {
    "type": "p",
-   "x": "<strong>Je hoeft je niet te registreren</strong> en niets te installeren, en de website is in vijf talen beschikbaar: Spaans, Baskisch, Frans, Engels en Arabisch. <strong>Je voortgang wordt in je browser opgeslagen</strong>: de kaarten die je al kent, je beste score op de quizzen en het laatste thema dat je hebt gelezen. Het wordt op geen enkele server opgeslagen en niemand anders ziet het."
+   "x": "<strong>Je hoeft je niet te registreren</strong> en niets te installeren, en de website is in vijf talen beschikbaar: Spaans, Baskisch, Frans, Engels en Arabisch. <strong>Je voortgang wordt in je browser opgeslagen</strong>: de kaarten die je al kent en je beste score op de quizzen. Het wordt op geen enkele server opgeslagen en niemand anders ziet het."
   },
   {
    "type": "warn",
@@ -60,10 +60,6 @@ const GUIA = {
    "type": "p",
    "x": "De thema's zijn gegroepeerd in <strong>blokken</strong> per tijdperk (“Blok 1 · Oudheid”, “Blok 2 · Middeleeuwen”… tot en met de Hedendaagse tijd), elk met zijn eigen kleur en, tussen haakjes, hoeveel thema's het bevat. Klik op de kop van een blok om het uit te klappen en je ziet de thema's; klik er nogmaals op om het weer in te klappen. Thema's 1 en 2, de inleiding op het vak, staan aan het einde, in de groep <strong>Inleiding</strong>, in het grijs. De kleur van elk tijdperk gaat met je mee door de hele website: in de filters, de kaarten en de quizzen.",
    "solo": "hf"
-  },
-  {
-   "type": "p",
-   "x": "Als je de website al eerder hebt gebruikt, verschijnt bovenaan <strong>Verdergaan waar je was gebleven</strong>, met het laatste dat je hebt geopend."
   },
   {
    "type": "p",

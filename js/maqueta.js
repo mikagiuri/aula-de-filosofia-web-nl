@@ -1005,6 +1005,16 @@ const MAQUETA = {
   "id": "B-MED-VIAS-01",
   "pie": "De tijdlijn geeft de vijf wegen en hun voorgeschiedenis weer en preciseert de a posteriori-zin van de thomistische argumenten."
  },
+ "hf-fe-razon-256": {
+  "tipo": "esquema",
+  "id": "B2-REL-02",
+  "pie": "De vier stappen van de kennis, van het particuliere ding naar het begrip en terug."
+ },
+ "hf-fe-razon-57": {
+  "tipo": "esquema",
+  "id": "B2-REL-01",
+  "pie": "Geloof en rede, God, mens, kennis en wet: het denken van Thomas in één schema."
+ },
  "hf-fe-razon-62": {
   "tipo": "img",
   "src": "media/galeria/avicena_medikuenprintzea.jpg",

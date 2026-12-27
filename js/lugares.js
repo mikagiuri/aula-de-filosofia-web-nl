@@ -329,7 +329,7 @@ const LUGARES = {
     "fechas": "1836-1841",
     "lon": 13.405,
     "lat": 52.52,
-    "t": "Hij ruilt rechten in voor filosofie en sluit zich aan bij de jonghegelianen. In 1841 promoveert hij op een proefschrift over Democritus en Epicurus: hij dient het in bij de Universiteit van Jena, zonder er zelf heen te gaan."
+    "t": "Hij ruilt rechten in voor filosofie en sluit zich aan bij de jonghegelianen. In 1841 promoveert hij op een proefschrift over Democritus en Epicurus: hij dient het in bij de Universiteit van Jena, zonder er zelf heen te gaan. Wat hem aantrekt, is dat het atoom bij Epicurus kan afwijken van zijn baan: een materialisme dat ruimte laat voor de vrijheid."
    },
    {
     "lugar": "Keulen",
@@ -337,7 +337,7 @@ const LUGARES = {
     "lon": 6.958,
     "lat": 50.938,
     "det": true,
-    "t": "Hij leidt de <em>Rheinische Zeitung</em>, een liberaal dagblad dat de Pruisische regering in 1843 verbiedt. Met de revolutie van 1848 keert hij terug en richt hij de <em>Neue Rheinische Zeitung</em> op; in mei 1849 wordt hij uit Pruisen gezet, en het laatste nummer verschijnt in rode inkt gedrukt."
+    "t": "Hij leidt de <em>Rijnlandse Krant</em> (<em>Rheinische Zeitung</em>), een liberaal dagblad dat de Pruisische regering in 1843 verbiedt. Hij schrijft er over de armen die gestraft worden omdat ze hout sprokkelen en over de wijnboeren aan de Moezel: zijn eerste kennismaking met economische conflicten. Met de revolutie van 1848 keert hij terug en richt hij de <em>Neue Rheinische Zeitung</em> op; in mei 1849 wordt hij uit Pruisen gezet, en het laatste nummer verschijnt in rode inkt gedrukt."
    },
    {
     "lugar": "Parijs",
@@ -1947,6 +1947,881 @@ const LUGARES = {
     "lat": 41.438,
     "det": true,
     "t": "De paus roept hem naar het concilie van Lyon. Hij vertrekt midden in de winter uit Napels, al ziek, en na enkele dagen kan hij niet verder. Ze brengen hem naar de cisterciënzerabdij van Fossanova, waar hij op 7 maart 1274 sterft, ongeveer negenenveertig jaar oud. Drie jaar later veroordeelt de bisschop van Parijs 219 stellingen, waarvan sommige van hem waren; in 1323 verklaart de Kerk hem heilig."
+   }
+  ]
+ },
+ "medievales": {
+  "titulo": "De plaatsen van de middeleeuwse filosofie",
+  "intro": "De middeleeuwse filosofie begon aan de Afrikaanse kust van de Middellandse Zee en eindigde aan de universiteiten van Noord-Europa. Daartussen trok ze langs kloosters, kathedralen en de steden van al-Andalus. De kaart volgt die verschuiving, min of meer in chronologische volgorde.",
+  "nota": "Elk nummer is een stad waar een denker lesgaf, schreef of een ambt bekleedde; dat is niet altijd zijn of haar geboorteplaats. Bijna allemaal reisden ze veel. De jaartallen zijn bij benadering.",
+  "notaFronteras": "De kaart tekent geen grenzen, omdat ze meer dan duizend jaar samenbrengt: in die tijd viel het West-Romeinse Rijk, ontstond al-Andalus en vormden zich de christelijke koninkrijken. Alleen de streken worden genoemd.",
+  "marco": [
+   -9.8,
+   35.6,
+   16.2,
+   53.6
+  ],
+  "sinRuta": true,
+  "sinFronteras": true,
+  "grupos": [
+   {
+    "t": "Patristiek en antieke erfenis",
+    "paradas": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "d": "De kerkvaders discussiëren over wat ze met de Griekse filosofie aan moeten; Boëthius en Isidorus redden een deel van de antieke kennis wanneer het West-Romeinse Rijk al gevallen is."
+   },
+   {
+    "t": "Al-Andalus",
+    "paradas": [
+     6,
+     9
+    ],
+    "d": "Islamitische en joodse filosofen die in het Arabisch schrijven en Aristoteles beter kennen dan het Latijnse Europa van hun tijd."
+   },
+   {
+    "t": "Vroege scholastiek",
+    "paradas": [
+     5,
+     7
+    ],
+    "d": "Het geloof zoekt redenen: Anselmus in het klooster en in de kathedraal, Abaelardus in de scholen van Parijs."
+   },
+   {
+    "t": "Bloeitijd van de scholastiek",
+    "paradas": [
+     7,
+     10
+    ],
+    "d": "In de 13e eeuw, met de opkomst van de universiteiten, discussiëren Albertus Magnus, Thomas van Aquino en Bonaventura over hoeveel Aristoteles er in het christendom past."
+   },
+   {
+    "t": "Crisis van de scholastiek",
+    "paradas": [
+     12,
+     13
+    ],
+    "d": "Vanuit Oxford scheiden Duns Scotus en Ockham steeds meer wat je door de rede weet van wat je door het geloof gelooft."
+   },
+   {
+    "t": "Buiten de universiteit",
+    "paradas": [
+     8,
+     11
+    ],
+    "d": "Een abdis en een leek die geen beroepsmagisters waren en langs eigen wegen dachten."
+   }
+  ],
+  "rotulos": [
+   {
+    "t": "Al-Andalus",
+    "tipo": "region",
+    "lon": -3.2,
+    "lat": 38.75
+   },
+   {
+    "t": "Noord-Afrika",
+    "tipo": "region",
+    "lon": 3.6,
+    "lat": 36.1
+   },
+   {
+    "t": "Italië",
+    "tipo": "region",
+    "lon": 11.4,
+    "lat": 43.6
+   },
+   {
+    "t": "Frankrijk",
+    "tipo": "region",
+    "lon": 2.3,
+    "lat": 46.6
+   },
+   {
+    "t": "Engeland",
+    "tipo": "region",
+    "lon": -1.4,
+    "lat": 52.9
+   },
+   {
+    "t": "Duitsland",
+    "tipo": "region",
+    "lon": 11,
+    "lat": 51.6
+   },
+   {
+    "t": "Atlantische Oceaan",
+    "tipo": "mar",
+    "lon": -7,
+    "lat": 46.5,
+    "partir": true
+   },
+   {
+    "t": "Middellandse Zee",
+    "tipo": "mar",
+    "lon": 6.3,
+    "lat": 39.3,
+    "partir": true
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Carthago",
+    "anio": 200,
+    "fechas": "ca. 200",
+    "lon": 10.32,
+    "lat": 36.85,
+    "biografia": [
+     "tertuliano"
+    ],
+    "t": "Tertullianus, de eerste grote christelijke schrijver in het Latijn, verdedigt hier het geloof tegen de beschuldigingen van de heidenen en wantrouwt de filosofie: wat heeft Athene met Jeruzalem te maken?"
+   },
+   {
+    "lugar": "Hippo",
+    "anio": 400,
+    "fechas": "ca. 391-430",
+    "lon": 7.76,
+    "lat": 36.9,
+    "biografia": [
+     "agustin"
+    ],
+    "t": "Augustinus, priester en daarna bisschop van deze kuststad, schrijft de <em>Belijdenissen</em> en <em>De stad van God</em>. Anders dan Tertullianus maakt hij gebruik van de platonisten om het geloof te begrijpen. Hij sterft in 430, met de Vandalen voor de poorten."
+   },
+   {
+    "lugar": "Rome",
+    "anio": 510,
+    "fechas": "ca. 480-524",
+    "lon": 12.48,
+    "lat": 41.9,
+    "biografia": [
+     "boecio"
+    ],
+    "t": "Boëthius, uit een voorname Romeinse familie, vertaalt de logica van Aristoteles in het Latijn. Eeuwenlang zal West-Europa logica leren uit zijn boeken. Hij valt in ongenade bij de Ostrogotische koning Theodorik en schrijft in gevangenschap <em>De vertroosting van de filosofie</em>."
+   },
+   {
+    "lugar": "Sevilla",
+    "anio": 620,
+    "fechas": "ca. 600-636",
+    "lon": -5.99,
+    "lat": 37.39,
+    "biografia": [
+     "isidoro"
+    ],
+    "t": "Bisschop Isidorus verzamelt in de <em>Etymologieën</em> wat er over is van de antieke kennis, geordend per woord. Het was een van de meest gekopieerde encyclopedieën van de middeleeuwen."
+   },
+   {
+    "lugar": "Canterbury",
+    "anio": 1093,
+    "fechas": "1093-1109",
+    "lon": 1.08,
+    "lat": 51.28,
+    "biografia": [
+     "anselmo"
+    ],
+    "t": "Anselmus, geboren in Aosta, is hier vanaf 1093 aartsbisschop. Eerder, in de Normandische abdij van Bec, had hij het <em>Proslogion</em> geschreven, met het ontologisch argument: je hoeft alleen maar goed te bedenken wat God is om te weten dat hij bestaat."
+   },
+   {
+    "lugar": "Zaragoza",
+    "anio": 1110,
+    "fechas": "ca. 1085-1118",
+    "lon": -0.88,
+    "lat": 41.65,
+    "biografia": [
+     "avempace"
+    ],
+    "t": "Geboortestad van Avempace (Ibn Bajja), de eerste grote aristotelicus van al-Andalus. In <em>Het bestuur van de eenzame</em> vraagt hij zich af hoe de wijze goed kan leven in een onrechtvaardige stad. Wanneer Alfons I in 1118 Zaragoza verovert, vertrekt hij naar het zuiden."
+   },
+   {
+    "lugar": "Parijs",
+    "anio": 1120,
+    "anioGrupo": {
+     "3": 1257
+    },
+    "fechas": "12e en 13e eeuw",
+    "lon": 2.35,
+    "lat": 48.86,
+    "biografia": [
+     "abelardo",
+     "eloisa",
+     "tomas",
+     "buenaventura"
+    ],
+    "t": "Rond 1115 trekt Abaelardus volle zalen met zijn lessen logica en discussieert hij over de universalia; Heloïse, zijn leerlinge, is zijn beste gesprekspartner. Een eeuw later heeft de stad een universiteit, en in 1257 worden Thomas van Aquino en Bonaventura tegelijk als magister erkend."
+   },
+   {
+    "lugar": "Bingen",
+    "anio": 1150,
+    "fechas": "ca. 1150-1179",
+    "lon": 7.9,
+    "lat": 49.97,
+    "biografia": [
+     "hildegarda"
+    ],
+    "t": "Vlak bij deze stad aan de Rijn, in Rupertsberg, sticht Hildegard haar eigen klooster. Ze schrijft over haar visioenen, over planten en ziekten, en componeert muziek. Ze preekt in het openbaar, iets uitzonderlijks voor een vrouw van haar tijd."
+   },
+   {
+    "lugar": "Córdoba",
+    "anio": 1170,
+    "fechas": "12e eeuw",
+    "lon": -4.78,
+    "lat": 37.89,
+    "biografia": [
+     "averroes",
+     "maimonides"
+    ],
+    "t": "Hier worden, met twaalf jaar verschil, Averroes (1126) en Maimonides (1138) geboren, allebei arts en rechtsgeleerde. Averroes becommentarieert bijna heel Aristoteles en stelt dat de waarheid de waarheid niet kan tegenspreken. De joodse familie van Maimonides moet vluchten voor de Almohaden: zijn <em>Gids der verdoolden</em> wordt in Egypte geschreven."
+   },
+   {
+    "lugar": "Keulen",
+    "anio": 1250,
+    "fechas": "vanaf 1248",
+    "lon": 6.96,
+    "lat": 50.94,
+    "biografia": [
+     "alberto_magno"
+    ],
+    "t": "Albertus Magnus organiseert hier het studiehuis van de dominicanen en behandelt de hele Aristoteles, ook de dieren en de planten. Een van zijn leerlingen is Thomas van Aquino. In Keulen sterft in 1308 Duns Scotus."
+   },
+   {
+    "lugar": "Palma",
+    "anio": 1290,
+    "fechas": "ca. 1232-1316",
+    "lon": 2.65,
+    "lat": 39.57,
+    "biografia": [
+     "llull"
+    ],
+    "t": "Ramon Llull, een Mallorcaanse edelman, leert Arabisch om moslims met redenen te overtuigen en bedenkt de <em>Ars</em>, een soort papieren machine die begrippen combineert met cirkels en figuren. Hij schrijft filosofie in het Catalaans, niet alleen in het Latijn."
+   },
+   {
+    "lugar": "Oxford",
+    "anio": 1300,
+    "fechas": "13e en 14e eeuw",
+    "lon": -1.26,
+    "lat": 51.75,
+    "biografia": [
+     "duns_escoto",
+     "ockham",
+     "roger_bacon"
+    ],
+    "t": "De universiteit van de Engelse franciscanen. Roger Bacon vraagt om wiskunde en ervaring; Duns Scotus verdedigt dat elk individu uniek is; Ockham concludeert dat alleen individuen bestaan en dat de universalia tekens van onze geest zijn."
+   },
+   {
+    "lugar": "München",
+    "anio": 1330,
+    "fechas": "ca. 1330-1347",
+    "lon": 11.58,
+    "lat": 48.14,
+    "biografia": [
+     "ockham"
+    ],
+    "t": "Ockham, in conflict met paus Johannes XXII over de armoede van de franciscanen, vlucht in 1328 uit Avignon en zoekt bescherming aan het hof van keizer Lodewijk de Beier. Van hieruit schrijft hij tegen de politieke macht van de pausen."
+   }
+  ]
+ },
+ "modernos": {
+  "titulo": "De plaatsen van de moderne filosofie",
+  "intro": "Tussen de 15e en de 18e eeuw heeft de filosofie niet langer één enkele hoofdstad. Ze begint in de Italiaanse steden van de renaissance en gaat verder in Amsterdam, Londen, Parijs of Edinburgh; aan het eind spreekt ze Duits, in Koningsbergen en in Berlijn. Veel van deze auteurs waren geen hoogleraar: ze leefden van een beroep, van een mecenas of van hun boeken.",
+  "nota": "Elk nummer is een stad waar een denker woonde of schreef; dat is niet altijd zijn of haar geboorteplaats. De volledige route van Descartes staat in zijn fiche.",
+  "notaFronteras": "De kaart tekent geen grenzen, omdat ze vier eeuwen samenbrengt waarin die vaak veranderden. Duitsland en Italië waren nog geen staten: ze worden als streken genoemd.",
+  "marco": [
+   -9.8,
+   38.6,
+   24,
+   58.2
+  ],
+  "sinRuta": true,
+  "sinFronteras": true,
+  "grupos": [
+   {
+    "t": "Humanisme en renaissance",
+    "paradas": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "d": "Men keert terug naar de antieke teksten en stelt vragen over de waardigheid, de politiek en de gewoonten van de mens."
+   },
+   {
+    "t": "Rationalisme",
+    "paradas": [
+     6,
+     7,
+     8
+    ],
+    "d": "Descartes, Spinoza en Leibniz: de rede kan, als je haar goed gebruikt, het fundamentele kennen zonder op de ervaring te wachten."
+   },
+   {
+    "t": "Empirisme",
+    "paradas": [
+     3,
+     9,
+     10
+    ],
+    "d": "Locke, Berkeley en Hume: alles wat we weten begint bij de ervaring. Alle drie zijn ze op de Britse Eilanden geboren."
+   },
+   {
+    "t": "Verlichting",
+    "paradas": [
+     3,
+     6,
+     10,
+     11,
+     12
+    ],
+    "d": "Rede, kritiek en onderwijs voor iedereen. Maar er is niet één Verlichting: de Franse, de Schotse en de Duitse verschillen van elkaar."
+   },
+   {
+    "t": "Duits idealisme",
+    "paradas": [
+     13
+    ],
+    "d": "Na Kant vat Hegel de hele werkelijkheid op als een rationeel proces dat zich in de geschiedenis ontvouwt."
+   }
+  ],
+  "rotulos": [
+   {
+    "t": "Spanje",
+    "tipo": "region",
+    "lon": -3.4,
+    "lat": 40
+   },
+   {
+    "t": "Frankrijk",
+    "tipo": "region",
+    "lon": 2.9,
+    "lat": 46.7
+   },
+   {
+    "t": "Italië",
+    "tipo": "region",
+    "lon": 12.3,
+    "lat": 42.6
+   },
+   {
+    "t": "Engeland",
+    "tipo": "region",
+    "lon": -1.7,
+    "lat": 52.7
+   },
+   {
+    "t": "Schotland",
+    "tipo": "region",
+    "lon": -4.4,
+    "lat": 56.9
+   },
+   {
+    "t": "Ierland",
+    "tipo": "region",
+    "lon": -8.5,
+    "lat": 52.1
+   },
+   {
+    "t": "Duitsland",
+    "tipo": "region",
+    "lon": 11,
+    "lat": 50.3
+   },
+   {
+    "t": "Oost-Pruisen",
+    "tipo": "region",
+    "lon": 20.6,
+    "lat": 53.7,
+    "partir": true
+   },
+   {
+    "t": "Atlantische Oceaan",
+    "tipo": "mar",
+    "lon": -7.3,
+    "lat": 47.3,
+    "partir": true
+   },
+   {
+    "t": "Noordzee",
+    "tipo": "mar",
+    "lon": 3.2,
+    "lat": 55.6,
+    "partir": true
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Florence",
+    "anio": 1486,
+    "fechas": "15e en 16e eeuw",
+    "lon": 11.26,
+    "lat": 43.77,
+    "biografia": [
+     "pico",
+     "maquiavelo"
+    ],
+    "t": "Onder de Medici vertaalt Marsilio Ficino Plato in het Latijn en schrijft Pico della Mirandola zijn <em>Oratie over de waardigheid van de mens</em> (1486): de mens kan kiezen wat hij zal zijn. Machiavelli, secretaris van de Republiek, bestudeert de politiek zoals ze is, niet zoals ze zou moeten zijn."
+   },
+   {
+    "lugar": "Bazel",
+    "anio": 1516,
+    "fechas": "vanaf 1514, met onderbrekingen",
+    "lon": 7.59,
+    "lat": 47.56,
+    "biografia": [
+     "erasmo"
+    ],
+    "t": "Stad van drukkerijen. Erasmus van Rotterdam publiceert hier in 1516 het Nieuwe Testament in het Grieks, met zijn Latijnse vertaling, zodat men de bron leest en niet de kopieën. Hij sterft in 1536 in Bazel."
+   },
+   {
+    "lugar": "Londen",
+    "anio": 1516,
+    "anioGrupo": {
+     "2": 1690,
+     "3": 1792
+    },
+    "fechas": "16e-18e eeuw",
+    "lon": -0.13,
+    "lat": 51.51,
+    "biografia": [
+     "tomas_moro",
+     "hobbes",
+     "locke",
+     "wollstonecraft",
+     "bentham"
+    ],
+    "t": "Thomas More bedenkt <em>Utopia</em> (1516) en wordt onthoofd omdat hij niet voor de koning buigt. Hobbes en Locke geven twee tegengestelde antwoorden op de burgeroorlog: een macht zonder grenzen of een beperkte regering. In 1792 eist Mary Wollstonecraft voor vrouwen hetzelfde onderwijs, en Bentham meet wetten af aan het geluk dat ze voortbrengen."
+   },
+   {
+    "lugar": "Salamanca",
+    "anio": 1526,
+    "fechas": "1526-1546",
+    "lon": -5.66,
+    "lat": 40.97,
+    "biografia": [
+     "vitoria"
+    ],
+    "t": "Vanaf zijn leerstoel theologie vraagt Francisco de Vitoria met welk recht Spanje de gebieden in Amerika bezet, en hij verdedigt dat de bewoners er de rechtmatige eigenaars van waren. Daar begint de School van Salamanca."
+   },
+   {
+    "lugar": "Bordeaux en Montaigne",
+    "anio": 1580,
+    "fechas": "1533-1592",
+    "lon": -0.58,
+    "lat": 44.84,
+    "biografia": [
+     "montaigne"
+    ],
+    "t": "Michel de Montaigne, burgemeester van Bordeaux, trekt zich terug in de toren van zijn kasteel, zo’n vijftig kilometer verderop, en publiceert in 1580 de eerste <em>Essays</em>: hij bestudeert zichzelf om ieder ander te begrijpen."
+   },
+   {
+    "lugar": "Parijs",
+    "anio": 1650,
+    "anioGrupo": {
+     "3": 1751
+    },
+    "fechas": "17e en 18e eeuw",
+    "lon": 2.35,
+    "lat": 48.86,
+    "biografia": [
+     "pascal",
+     "voltaire",
+     "diderot"
+    ],
+    "t": "In de 17e eeuw is het de stad van de geleerden die per brief met Descartes discussiëren en van Pascal, die grenzen stelt aan de rede. In de 18e eeuw is het de hoofdstad van de Verlichting: Diderot en D’Alembert beginnen in 1751 met de publicatie van de <em>Encyclopédie</em>, en Voltaire drijft de spot met het fanatisme."
+   },
+   {
+    "lugar": "Amsterdam",
+    "anio": 1656,
+    "fechas": "17e eeuw",
+    "lon": 4.9,
+    "lat": 52.37,
+    "biografia": [
+     "spinoza"
+    ],
+    "t": "Een van de meest tolerante steden van Europa. Descartes woonde hier een paar jaar. Spinoza werd geboren in de joodse gemeenschap van de stad, die hem in 1656 verstootte; hij dacht verder in andere Hollandse steden, en zijn <em>Ethica</em> verscheen na zijn dood, in 1677."
+   },
+   {
+    "lugar": "Hannover",
+    "anio": 1690,
+    "fechas": "1676-1716",
+    "lon": 9.73,
+    "lat": 52.37,
+    "biografia": [
+     "leibniz"
+    ],
+    "t": "Leibniz werkt veertig jaar als bibliothecaris, historicus en raadgever van de hertogen. Intussen vindt hij tegelijk met Newton de infinitesimaalrekening uit, schrijft hij duizenden brieven en bedenkt hij een wereld die uit monaden bestaat."
+   },
+   {
+    "lugar": "Dublin",
+    "anio": 1710,
+    "fechas": "ca. 1700-1713",
+    "lon": -6.26,
+    "lat": 53.35,
+    "biografia": [
+     "berkeley"
+    ],
+    "t": "George Berkeley studeert en doceert aan Trinity College. Als hij een jaar of vijfentwintig is, publiceert hij zijn <em>Verhandeling over de beginselen van de menselijke kennis</em> (1710): voor de dingen is bestaan waargenomen worden."
+   },
+   {
+    "lugar": "Edinburgh",
+    "anio": 1748,
+    "fechas": "18e eeuw",
+    "lon": -3.19,
+    "lat": 55.95,
+    "biografia": [
+     "hume",
+     "smith"
+    ],
+    "t": "Hoofdstad van de Schotse Verlichting. Hume voert het empirisme door tot het einde: noch de oorzaak, noch het ik wordt waargenomen. De universiteit gaf hem geen leerstoel vanwege zijn ideeën over religie. Zijn vriend Adam Smith doceerde moraalfilosofie in het naburige Glasgow en stierf in Edinburgh."
+   },
+   {
+    "lugar": "Genève",
+    "anio": 1755,
+    "fechas": "18e eeuw",
+    "lon": 6.14,
+    "lat": 46.2,
+    "biografia": [
+     "rousseau"
+    ],
+    "t": "Rousseau, zoon van een horlogemaker, ondertekent trots als “burger van Genève” en draagt zijn <em>Vertoog over de oorsprong van de ongelijkheid</em> (1755) op aan de stad. In 1762 laat Genève <em>Het maatschappelijk verdrag</em> en de <em>Emile</em> verbranden. Vlakbij, in Ferney, woonde Voltaire."
+   },
+   {
+    "lugar": "Koningsbergen",
+    "anio": 1781,
+    "fechas": "1724-1804",
+    "lon": 20.51,
+    "lat": 54.71,
+    "biografia": [
+     "kant"
+    ],
+    "t": "Kant wordt geboren, doceert en sterft in deze havenstad aan de Oostzee, nu Kaliningrad (Rusland). Bijna zonder de stad te verlaten publiceert hij de <em>Kritiek van de zuivere rede</em> (1781) en beantwoordt hij de vraag “Wat is Verlichting?” (1784)."
+   },
+   {
+    "lugar": "Berlijn",
+    "anio": 1818,
+    "fechas": "1818-1831",
+    "lon": 13.4,
+    "lat": 52.52,
+    "biografia": [
+     "hegel"
+    ],
+    "t": "Hegel bekleedt vanaf 1818 de leerstoel aan de jonge Universiteit van Berlijn. Zijn colleges over de geschiedenis, de kunst en de religie zitten vol. Onder de jongeren die in deze stad over zijn erfenis zullen discussiëren, is een paar jaar later ook Marx."
+   }
+  ]
+ },
+ "contemporaneos": {
+  "titulo": "De plaatsen van de hedendaagse filosofie",
+  "intro": "Van 1840 tot de tweede helft van de 20e eeuw is de Europese filosofie verdeeld in stromingen die nauwelijks met elkaar praten. De kaart helpt om dat te zien: de logica en de taal in Jena, Wenen en Cambridge; het bestaan in Kopenhagen, Freiburg en Parijs; de kritiek op het kapitalisme in Londen, Berlijn, Turijn en Frankfurt.",
+  "nota": "Elk nummer is een stad waar een denker woonde of schreef; dat is niet altijd zijn of haar geboorteplaats. Het nazisme brak deze kaart in stukken: vanaf 1933 moesten veel van de hoofdrolspelers in ballingschap gaan. De volledige routes van Marx en van Nietzsche staan in hun fiches.",
+  "notaFronteras": "De kaart tekent geen grenzen, omdat die tussen 1840 en 1970 meermaals veranderden, vooral door de twee wereldoorlogen. De landen worden alleen genoemd om je te oriënteren.",
+  "marco": [
+   -9.8,
+   38.6,
+   20,
+   57.4
+  ],
+  "sinRuta": true,
+  "sinFronteras": true,
+  "detalle": {
+   "marco": [
+    -1,
+    50.95,
+    1.5,
+    52.65
+   ],
+   "en": [
+    0.02,
+    0.29
+   ],
+   "ancho": 0.2
+  },
+  "grupos": [
+   {
+    "t": "Marxisme en kritische theorie",
+    "paradas": [
+     2,
+     7,
+     10,
+     12
+    ],
+    "d": "Van <em>Het kapitaal</em> tot de Frankfurter Schule: de maatschappij begrijpen om haar te veranderen."
+   },
+   {
+    "t": "Fenomenologie en existentialisme",
+    "paradas": [
+     1,
+     11,
+     13,
+     8
+    ],
+    "d": "De ervaring beschrijven zoals ze beleefd wordt en je afvragen wat ieder mens met zijn vrijheid doet. Kierkegaard is de voorloper; Unamuno een verwante stem."
+   },
+   {
+    "t": "Vitalisme",
+    "paradas": [
+     4,
+     13,
+     9
+    ],
+    "d": "Nietzsche, Bergson en, op zijn eigen manier, Ortega: het leven past niet in vaste begrippen."
+   },
+   {
+    "t": "Logica en analytische filosofie",
+    "paradas": [
+     3,
+     5,
+     6
+    ],
+    "d": "Veel filosofische problemen ontstaan doordat we niet begrijpen hoe de taal werkt."
+   },
+   {
+    "t": "Psychoanalyse",
+    "paradas": [
+     5
+    ],
+    "d": "Freud: het ik is geen baas in eigen huis."
+   },
+   {
+    "t": "Spaanse filosofie",
+    "paradas": [
+     8,
+     9
+    ],
+    "d": "Unamuno, Ortega en Zambrano denken over het concrete leven na vanuit de filosofie en vanuit de literatuur."
+   }
+  ],
+  "rotulos": [
+   {
+    "t": "Spanje",
+    "tipo": "region",
+    "lon": -3,
+    "lat": 41.8
+   },
+   {
+    "t": "Frankrijk",
+    "tipo": "region",
+    "lon": 2.4,
+    "lat": 46.6
+   },
+   {
+    "t": "Italië",
+    "tipo": "region",
+    "lon": 11.6,
+    "lat": 43.6
+   },
+   {
+    "t": "Zwitserland",
+    "tipo": "region",
+    "lon": 7.7,
+    "lat": 46.75
+   },
+   {
+    "t": "Verenigd Koninkrijk",
+    "tipo": "region",
+    "lon": -2.1,
+    "lat": 53.4,
+    "partir": true
+   },
+   {
+    "t": "Duitsland",
+    "tipo": "region",
+    "lon": 9.7,
+    "lat": 52.3
+   },
+   {
+    "t": "Oostenrijk",
+    "tipo": "region",
+    "lon": 14.3,
+    "lat": 47.4
+   },
+   {
+    "t": "Denemarken",
+    "tipo": "region",
+    "lon": 9.3,
+    "lat": 56.1
+   },
+   {
+    "t": "Atlantische Oceaan",
+    "tipo": "mar",
+    "lon": -7,
+    "lat": 45.6,
+    "partir": true
+   },
+   {
+    "t": "Noordzee",
+    "tipo": "mar",
+    "lon": 3.6,
+    "lat": 55.3,
+    "partir": true
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Kopenhagen",
+    "anio": 1843,
+    "fechas": "1813-1855",
+    "lon": 12.57,
+    "lat": 55.68,
+    "biografia": [
+     "kierkegaard"
+    ],
+    "t": "Kierkegaard schrijft bijna zijn hele werk in deze stad, vaak onder pseudoniem. Tegen Hegel in herinnert hij eraan dat geen enkel systeem voor jou kiest. In 1843 publiceert hij <em>Vrees en beven</em>."
+   },
+   {
+    "lugar": "Londen",
+    "anio": 1867,
+    "fechas": "19e eeuw",
+    "lon": -0.13,
+    "lat": 51.51,
+    "det": true,
+    "biografia": [
+     "mill"
+    ],
+    "t": "In de hoofdstad van de industriële revolutie verdedigt John Stuart Mill de individuele vrijheid en het vrouwenkiesrecht. Marx, vanaf 1849 in ballingschap, werkt in de leeszaal van het British Museum aan <em>Het kapitaal</em> (1867). Hier vindt Freud in 1938 een toevlucht."
+   },
+   {
+    "lugar": "Jena",
+    "anio": 1879,
+    "fechas": "1874-1918",
+    "lon": 11.59,
+    "lat": 50.93,
+    "biografia": [
+     "frege"
+    ],
+    "t": "Gottlob Frege, een vrijwel onbekende hoogleraar wiskunde, publiceert het <em>Begriffsschrift</em> (1879) en legt daarmee de basis van de huidige logica. Jaren later zullen Russell en Wittgenstein hem lezen."
+   },
+   {
+    "lugar": "Sils-Maria",
+    "anio": 1883,
+    "fechas": "zomers van 1881 en van 1883 tot 1888",
+    "lon": 9.764,
+    "lat": 46.429,
+    "biografia": [
+     "nietzsche"
+    ],
+    "t": "Nietzsche, die zijn leerstoel in Bazel wegens ziekte heeft opgegeven, brengt de zomers door in dit dorp in de Zwitserse Alpen. Bij een meer in de buurt situeert hij zelf, in augustus 1881, de gedachte van de eeuwige terugkeer."
+   },
+   {
+    "lugar": "Wenen",
+    "anio": 1900,
+    "anioGrupo": {
+     "3": 1922
+    },
+    "fechas": "ca. 1900-1938",
+    "lon": 16.37,
+    "lat": 48.21,
+    "biografia": [
+     "freud",
+     "schlick",
+     "carnap"
+    ],
+    "t": "Freud publiceert <em>De droomduiding</em> (met het jaartal 1900). In de jaren twintig brengen Schlick en Carnap de Wiener Kreis bijeen, die een filosofie wil die even streng is als de wetenschap. Wittgenstein is hier geboren. Door het nazisme vertrekken ze bijna allemaal."
+   },
+   {
+    "lugar": "Cambridge",
+    "anio": 1911,
+    "fechas": "ca. 1900-1951",
+    "lon": 0.12,
+    "lat": 52.2,
+    "det": true,
+    "biografia": [
+     "russell",
+     "wittgenstein",
+     "moore"
+    ],
+    "t": "Russell en Moore brengen de analytische filosofie op gang. In 1911 komt Wittgenstein om bij Russell te studeren; in 1929 keert hij terug en corrigeert hij zijn eigen ideeën: de betekenis van een woord ligt in het gebruik ervan."
+   },
+   {
+    "lugar": "Berlijn",
+    "anio": 1907,
+    "fechas": "1898-1919",
+    "lon": 13.4,
+    "lat": 52.52,
+    "biografia": [
+     "luxemburgo",
+     "benjamin"
+    ],
+    "t": "Rosa Luxemburg doceert economie aan de school van haar partij, publiceert <em>De accumulatie van het kapitaal</em> (1913) en wordt in januari 1919 vermoord. Walter Benjamin, in de stad geboren, verlaat haar in 1933, op weg naar zijn ballingschap in Parijs."
+   },
+   {
+    "lugar": "Salamanca",
+    "anio": 1913,
+    "fechas": "1891-1936",
+    "lon": -5.66,
+    "lat": 40.97,
+    "biografia": [
+     "unamuno"
+    ],
+    "t": "Unamuno, afkomstig uit Bilbao, is hoogleraar Grieks en meermaals rector. Hier schrijft hij <em>Het tragische levensgevoel</em> (1913): we willen niet sterven en de rede zegt ons dat we zullen sterven."
+   },
+   {
+    "lugar": "Madrid",
+    "anio": 1914,
+    "fechas": "ca. 1910-1936",
+    "lon": -3.7,
+    "lat": 40.42,
+    "biografia": [
+     "ortega",
+     "zambrano"
+    ],
+    "t": "Ortega, hoogleraar metafysica vanaf 1910, publiceert de <em>Meditaciones del Quijote</em> (1914) en richt de <em>Revista de Occidente</em> (1923) op. María Zambrano is zijn leerlinge. Door de Burgeroorlog belanden ze allebei buiten Spanje; zij keert pas in 1984 terug."
+   },
+   {
+    "lugar": "Turijn",
+    "anio": 1919,
+    "fechas": "1911-1922",
+    "lon": 7.69,
+    "lat": 45.07,
+    "biografia": [
+     "gramsci"
+    ],
+    "t": "Tussen de fabrieken van deze stad richt Antonio Gramsci in 1919 het tijdschrift <em>L’Ordine Nuovo</em> op. Nadat het regime van Mussolini hem in 1926 heeft gearresteerd, denkt hij in de gevangenis na over de vraag waarom mensen de macht aanvaarden: de hegemonie."
+   },
+   {
+    "lugar": "Freiburg",
+    "anio": 1927,
+    "fechas": "vanaf 1916",
+    "lon": 7.85,
+    "lat": 48,
+    "biografia": [
+     "husserl",
+     "heidegger"
+    ],
+    "t": "Husserl, die uit Göttingen kwam, leert zijn studenten terug te keren “naar de zaken zelf”. Heidegger, zijn assistent, publiceert in 1927 <em>Zijn en tijd</em> en volgt hem op als hoogleraar. In 1933 is Heidegger rector en wordt hij lid van de nazipartij; Husserl, van joodse afkomst, wordt uit de universiteit geweerd."
+   },
+   {
+    "lugar": "Frankfurt",
+    "anio": 1931,
+    "fechas": "vanaf 1923",
+    "lon": 8.68,
+    "lat": 50.11,
+    "biografia": [
+     "horkheimer",
+     "adorno",
+     "marcuse",
+     "habermas"
+    ],
+    "t": "Zetel van het Instituut voor Sociaal Onderzoek, dat Horkheimer vanaf de jaren dertig leidt. Onder de nazi’s verhuist het naar New York; rond 1950 keert het terug, met Horkheimer en Adorno. Hun vraag: hoe kon de rede in barbarij eindigen? Habermas is de erfgenaam die op de dialoog vertrouwt."
+   },
+   {
+    "lugar": "Parijs",
+    "anio": 1943,
+    "anioGrupo": {
+     "2": 1907
+    },
+    "fechas": "20e eeuw",
+    "lon": 2.35,
+    "lat": 48.86,
+    "biografia": [
+     "sartre",
+     "beauvoir",
+     "camus",
+     "bergson",
+     "weil",
+     "foucault"
+    ],
+    "t": "Aan het begin van de eeuw zitten de zalen vol bij de colleges van Bergson over de geleefde tijd. In de bezette stad publiceert Sartre <em>Het zijn en het niets</em> (1943); in 1949 volgt Beauvoir met <em>De tweede sekse</em>. Camus, die uit Algerije komt, discussieert met hen. Later zal Foucault op een andere manier naar de macht kijken."
    }
   ]
  }

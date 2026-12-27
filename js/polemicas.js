@@ -1073,7 +1073,7 @@ const POLEMICAS = [
   },
   "fuerte_a": "Zonder te begrijpen hoe de productie werkt, is elke hervorming een lapmiddel: zolang sommigen de productiemiddelen bezitten en anderen alleen hun arbeid, zal de ruil ongelijk blijven. En zonder georganiseerde politieke macht zijn de arbeiders weerloos tegenover een staat die wél georganiseerd is.",
   "fuerte_b": "Bakoenin antwoordde dat elke dictatuur alleen maar zichzelf wil bestendigen en dat vrijheid alleen met vrijheid wordt gecreëerd. Als arbeidersleiders aan de macht komen, houden ze op arbeiders te zijn en gaan ze van bovenaf op het volk neerkijken.",
-  "desenlace": "Proudhon reageerde niet in het openbaar op Marx. Op het congres van Den Haag (september 1872) zette de Internationale Bakoenin en zijn medewerker Guillaume uit, en de organisatie splitste zich in een marxistische en een antiauthoritaire vleugel. De discussie tussen staatssocialisme en anarchisme ging door gedurende de hele 20e eeuw.",
+  "desenlace": "Proudhon reageerde niet in het openbaar op Marx. Op het congres van Den Haag (september 1872) zette de Internationale Bakoenin en zijn medewerker Guillaume uit de organisatie, die zich splitste in een marxistische en een antiautoritaire tak. De discussie tussen staatssocialisme en anarchisme ging de hele 20e eeuw door. Marx vatte zijn standpunt samen in een brief aan Friedrich Bolte (23 november 1871): de socialistische sekten hadden bestaansrecht zolang de arbeiders zich niet zelf konden organiseren; zodra ze dat wel kunnen, staan die sekten in de weg. Voor Bakoenin daarentegen was het juist een Algemene Raad die iedereen vanuit Londen aanstuurde, die in de weg stond.",
   "trucos": "Om Bakoenin uit te zetten werd, naast de beschuldiging dat hij een geheime genootschap binnen de Internationale leidde, een dreigbrief van Netsjajev gebruikt over een voorschot dat Bakoenin had ontvangen voor het vertalen van Het Kapitaal; volgens de historicus Paul Avrich wist Bakoenin niet dat die brief was verzonden. Bakoenin van zijn kant viel Marx aan met persoonlijke beledigingen, sommige antisemitisch, zoals in zijn brief aan de kameraden van de Jurafederatie (februari-maart 1872).",
   "fuentes": [
    {
@@ -1087,6 +1087,10 @@ const POLEMICAS = [
    {
     "t": "Marxists Internet Archive, Bakoenin, Statism and Anarchy (1873)",
     "url": "https://www.marxists.org/reference/archive/bakunin/works/1873/statism-anarchy.htm"
+   },
+   {
+    "t": "Marxists Internet Archive, Marx, brief aan Friedrich Bolte (23 november 1871)",
+    "url": "https://www.marxists.org/archive/marx/works/1871/letters/71_11_23.htm"
    }
   ]
  },
