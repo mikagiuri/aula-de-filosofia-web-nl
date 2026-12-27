@@ -693,7 +693,7 @@
   }
   /* (24-10) ampliación de 1.º (actividades_74): enlaces del final del tema a sus apartados nuevos */
   var AMPLIACION_FIL = {
-    "fil-t2": [["#teoria/fil-t2/4", "De emoties: het lichaam dat waardeert"], ["#teoria/fil-t2/3", "Van attitudes tot beleid: vijf modellen van samenleven"]],
+    "fil-t2": [["#teoria/fil-t2/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas", "De emoties: het lichaam dat waardeert"], ["#teoria/fil-t2/cultura-identidad-y-diversidad", "Van attitudes tot beleid: vijf modellen van samenleven"]],
     "fil-t3": [["#teoria/fil-t3/1", "Kunnen we vertrouwen op wat we waarnemen en ons herinneren?"], ["#teoria/fil-t3/5", "Post-truth, nader bekeken"], ["#teoria/fil-t3/7", "Wie heeft aan wetenschap kunnen doen: barrières met een datum"], ["#teoria/fil-t3/7", "Het Matilda-effect"]],
     "fil-metafisica": [["#teoria/fil-metafisica/5", "Kunstmatige intelligentie, onderwerp van filosofisch onderzoek"]],
     "fil-t4": [["#teoria/fil-t4/12", "Waarom we slecht redeneren: cognitieve biases"]],

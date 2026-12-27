@@ -38,7 +38,10 @@ const DICCIONARIO = [
   "et": "Van het Griekse λόγος (*lógos*), ‘woord, rede, betoog’ en ook ‘rekening, berekening’, van λέγειν (*légein*), ‘zeggen, verzamelen’. Daarvan komen *logica* en alle woorden op *-logie*.",
   "area": "Methode",
   "tema": "Filosofie · Thema 1",
-  "def": "In het Grieks ‘woord’ en ‘rede’. Het duidt de rationele verklaring aan, gebaseerd op natuurlijke oorzaken en argumenten, en open voor kritiek."
+  "def": "In het Grieks ‘woord’ en ‘rede’. Het duidt de rationele verklaring aan, gebaseerd op natuurlijke oorzaken en argumenten, en open voor kritiek.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -443,6 +446,558 @@ const DICCIONARIO = [
  },
  {
   "subject": "fil",
+  "t": "Vervreemding",
+  "id": "g-fil-alienacion",
+  "et": "In het Latijn *alienatio*, van *alienus*, “vreemd, van een ander”. Vertaalt het Duitse *Entfremdung*, van *fremd*, “vreemd”.",
+  "area": "Samenleving",
+  "tema": "Filosofie · Thema 2",
+  "def": "Volgens Marx is dit wat er gebeurt als wat we doen niet langer van onszelf is: de arbeider herkent zich niet in zijn werk en wordt ten slotte behandeld als koopwaar.",
+  "biografia": [
+   "marx"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Bourgeoisie",
+  "id": "g-fil-burguesia",
+  "et": "Van het Franse *bourg*, uit het laat-Latijnse *burgus*, “versterkte plaats, stad”: de bourgeois was de bewoner van de stad.",
+  "area": "Samenleving",
+  "tema": "Filosofie · Thema 2",
+  "def": "Volgens Marx de sociale klasse van de eigenaars van de fabrieken en de machines, die een loon betalen aan wie voor hen werkt.",
+  "biografia": [
+   "marx"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Plicht",
+  "id": "g-fil-deber",
+  "et": "In het Latijn *debere* (*de-* + *habere*, “hebben”): iets van een ander hebben gekregen en verplicht zijn het terug te geven.",
+  "area": "Ethiek",
+  "tema": "Filosofie · Thema 2",
+  "def": "Wat we moeten doen omdat het juist is, ook als we er geen zin in hebben. Voor Kant legt niet iemand van buiten ons de plicht op, maar onze eigen rede.",
+  "biografia": [
+   "kant"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Methodische twijfel",
+  "id": "g-fil-duda-metodica",
+  "et": "*Twijfel*, in het Latijn *dubitare*, “twijfelen, aarzelen”. *Methodisch*, van het Griekse μέθοδος (*méthodos*), “weg om iets te bereiken”, van ὁδός (*hodós*), “weg”.",
+  "area": "Methode",
+  "tema": "Filosofie · Thema 2",
+  "def": "Methode van Descartes: met opzet twijfelen aan alles waaraan je kunt twijfelen, tot je iets vindt waaraan je niet meer kunt twijfelen. Hij zoekt een zekere waarheid.",
+  "biografia": [
+   "descartes"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Existentialisme",
+  "id": "g-fil-existencialismo",
+  "et": "Van *existentie*, uit het Latijnse *exsistere* (*ex-* “buiten” + *sistere* “gaan staan”): “naar buiten komen, ontstaan”.",
+  "area": "Antropologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Filosofische stroming uit de 20e eeuw. Voor Sartre en Beauvoir wordt niemand geboren met een manier van zijn die al vastligt: ieder beslist wat hij is door te kiezen.",
+  "biografia": [
+   "sartre",
+   "beauvoir"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Homo viator",
+  "id": "g-fil-homo-viator",
+  "et": "Van het Latijnse *homo*, “mens”, en *viator*, “wandelaar, reiziger”, van *via*, “weg”.",
+  "area": "Religie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Christelijk idee van de mens als iemand die onderweg is: dit leven is een weg en een beproeving, en het doel ligt in het andere leven, bij God."
+ },
+ {
+  "subject": "fil",
+  "t": "Onbewuste",
+  "id": "g-fil-inconsciente",
+  "et": "In het Latijn *in-*, “niet”, en *conscius*, “die weet, die beseft”. Vertaalt het Duitse *das Unbewusste*, de term van Freud.",
+  "area": "Psychologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Volgens Freud het grootste deel van de geest: verlangens en herinneringen waarvan we niet weten dat we ze hebben, maar die invloed hebben op wat we denken, voelen en doen.",
+  "biografia": [
+   "freud"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Nihilisme",
+  "id": "g-fil-nihilismo",
+  "et": "Van het Latijnse *nihil*, “niets”.",
+  "area": "Ethiek",
+  "tema": "Filosofie · Thema 2",
+  "def": "Denken dat niets zin of waarde heeft. Volgens Nietzsche kan het komen wanneer men niet meer in God gelooft en de oude waarden wegvallen.",
+  "biografia": [
+   "nietzsche"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Proletariaat",
+  "id": "g-fil-proletariado",
+  "et": "Van het Latijnse *proletarius*, van *proles*, “nageslacht”: in Rome de arme burger die de staat alleen zijn kinderen te bieden had.",
+  "area": "Samenleving",
+  "tema": "Filosofie · Thema 2",
+  "def": "Volgens Marx de sociale klasse van wie geen fabrieken of machines bezit: om te leven moeten deze mensen hun arbeid verkopen in ruil voor een loon.",
+  "biografia": [
+   "marx"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Openbaring",
+  "id": "g-fil-revelacion",
+  "et": "In het Latijn *revelatio*, van *revelare*, “de sluier wegnemen” (*velum*, “sluier”). In het Grieks ἀποκάλυψις (*apokálypsis*), “onthulling”.",
+  "area": "Religie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Volgens de gelovigen van de religies met een God die alles schept: wat God aan de mensen bekend heeft gemaakt. Je neemt het aan door het geloof."
+ },
+ {
+  "subject": "fil",
+  "t": "Sociologie",
+  "id": "g-fil-sociologia",
+  "et": "Van het Latijnse *socius*, “metgezel”, en het Griekse λόγος (*lógos*), “studie”.",
+  "area": "Samenleving",
+  "tema": "Filosofie · Thema 2",
+  "def": "Wetenschap die de samenleving bestudeert: hoe ze georganiseerd is en hoe ze verandert. Comte, de grondlegger, wilde dat ze wetten zocht, zoals de natuurwetenschappen doen.",
+  "biografia": [
+   "comte"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Substantie",
+  "id": "g-fil-sustancia",
+  "et": "Van het Latijnse *substantia*, van *sub* “onder” + *stare* “staan”: “wat eronder staat”. De vorm is een kopie van het Griekse ὑπόστασις (*hypóstasis*); het werd ook gebruikt om οὐσία (*ousía*) te vertalen, het woord dat Aristoteles gebruikt.",
+  "area": "Metafysica",
+  "tema": "Filosofie · Thema 2",
+  "def": "Wat op zichzelf bestaat, zonder op iets anders te steunen. Voor Descartes zijn de geest en het lichaam twee substanties: elk kan zonder de andere bestaan."
+ },
+ {
+  "subject": "fil",
+  "t": "Variatie",
+  "id": "g-fil-variacion",
+  "et": "Van het Latijnse *variatio*, van *varius*, “gevarieerd, verschillend”.",
+  "area": "Wetenschap",
+  "tema": "Filosofie · Thema 2",
+  "def": "Verschillen tussen de individuen van een en dezelfde soort. Volgens Darwin helpen sommige om te overleven en kunnen ze op de jongen overgaan.",
+  "biografia": [
+   "darwin"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Ziel",
+  "id": "g-fil-alma",
+  "et": "In het Latijn *anima*, “adem, levensadem”. Vertaalt het Griekse ψυχή (*psykhé*), “ziel, geest”.",
+  "area": "Antropologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Voor Aristoteles wat leven geeft aan het lichaam; ze bestaat niet zonder het lichaam. Voor Plato en het christendom het deel van ons dat niet sterft. Voor Descartes de geest."
+ },
+ {
+  "subject": "fil",
+  "t": "Antropocentrisme",
+  "id": "g-fil-antropocentrismo",
+  "et": "Van het Griekse ἄνθρωπος (*ánthropos*), “mens”, en κέντρον (*kéntron*), “middelpunt”.",
+  "area": "Antropologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Manier van denken die de mens in het middelpunt zet. In de renaissance is God niet langer het middelpunt, ook al blijft men in hem geloven."
+ },
+ {
+  "subject": "fil",
+  "t": "Atheïsme",
+  "id": "g-fil-ateismo",
+  "et": "Van het Griekse ἄθεος (*átheos*), “zonder god”: ἀ- (*a-*), “zonder”, en θεός (*theós*), “god”.",
+  "area": "Religie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Standpunt dat stelt dat God niet bestaat. Wie de vraag openlaat, omdat hij denkt dat je het niet kunt controleren, is geen atheïst."
+ },
+ {
+  "subject": "fil",
+  "t": "Kapitalisme",
+  "id": "g-fil-capitalismo",
+  "et": "*Kapitaal*, van het Latijnse *capitalis*, van *caput*, “hoofd”: het voornaamste deel van een schuld of van een bezit.",
+  "area": "Samenleving",
+  "tema": "Filosofie · Thema 2",
+  "def": "Economisch systeem waarin de fabrieken en de machines particuliere eigenaars hebben, die winst willen maken, en andere mensen voor hen werken in ruil voor een loon."
+ },
+ {
+  "subject": "fil",
+  "t": "Schepping",
+  "id": "g-fil-creacion",
+  "et": "In het Latijn *creatio*, van *creare*, “scheppen, voortbrengen”.",
+  "area": "Religie",
+  "tema": "Filosofie · Thema 2",
+  "def": "In de religies met een God die alles schept: de daad van God waardoor de wereld en de mens bestaan. Niet alle gelovigen begrijpen haar op dezelfde manier."
+ },
+ {
+  "subject": "fil",
+  "t": "Stoïcisme",
+  "id": "g-fil-estoicismo",
+  "et": "Van het Griekse στοά (*stoá*), “zuilengang”: die in Athene waar Zeno van Citium lesgaf.",
+  "area": "Ethiek",
+  "tema": "Filosofie · Thema 2",
+  "def": "Filosofische school, ontstaan in Athene rond 300 v.Chr. en voortgezet in Rome. Ze leert je te leven volgens de rede en je alleen druk te maken om wat van jezelf afhangt.",
+  "biografia": [
+   "seneca",
+   "epicteto",
+   "marco_aurelio"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Experiment",
+  "id": "g-fil-experimento",
+  "et": "Van het Latijnse *experimentum*, “proef, poging”, van *experiri*, “proberen, beproeven”.",
+  "area": "Wetenschap",
+  "tema": "Filosofie · Thema 2",
+  "def": "Proef die je voorbereidt om te controleren of een verklaring juist is: je laat iets gebeuren, je houdt in de hand wat invloed kan hebben en je kijkt wat er gebeurt."
+ },
+ {
+  "subject": "fil",
+  "t": "Humanisme",
+  "id": "g-fil-humanismo",
+  "et": "Van het Latijnse *humanus*, “menselijk”.",
+  "area": "Geschiedenis",
+  "tema": "Filosofie · Thema 2",
+  "def": "Beweging uit de renaissance die de Griekse en Romeinse auteurs opnieuw leest en de mens in het middelpunt zet: zijn waarde, zijn vrijheid en wat hij kan scheppen."
+ },
+ {
+  "subject": "fil",
+  "t": "Wet van de drie stadia",
+  "id": "g-fil-ley-de-los-tres-estadios",
+  "et": "*Stadium*, van het Latijnse *stadium*, en dat weer van het Griekse στάδιον (*stádion*), “renbaan”: hier elke etappe van een traject. Comte zei in het Frans *état*, “toestand”: daarom spreekt men ook van de “wet van de drie toestanden”.",
+  "area": "Epistemologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Volgens Comte de drie opeenvolgende fasen waarin de mensheid de wereld verklaart: het theologische stadium (door goden), het metafysische (door abstracte ideeën) en het positieve (door feiten en wetten).",
+  "biografia": [
+   "comte"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Historisch materialisme",
+  "id": "g-fil-materialismo-historico",
+  "et": "*Materialisme*, van het Latijnse *materia*, “materie, hout”. *Historisch*, van het Griekse ἱστορία (*historía*), “onderzoek”.",
+  "area": "Geschiedenis",
+  "tema": "Filosofie · Thema 2",
+  "def": "Theorie van Marx: eerst komt hoe de mensen leven en werken, en daaruit komen hun ideeën, hun wetten en de veranderingen in de geschiedenis voort.",
+  "biografia": [
+   "marx"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Menselijke natuur",
+  "id": "g-fil-naturaleza-humana",
+  "et": "*Natuur*, van het Latijnse *natura*, van *nasci*, “geboren worden”. Vertaalt het Griekse φύσις (*phýsis*).",
+  "area": "Antropologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Wat alle mensen gemeen hebben en wat ons maakt zoals we zijn. Hume verklaart haar zonder God; Marx en Sartre ontkennen dat ze al vastligt.",
+  "biografia": [
+   "hume",
+   "marx",
+   "sartre"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Hartstocht",
+  "id": "g-fil-pasion",
+  "et": "In het Latijn *passio*, van *pati*, “ondergaan, lijden”. Vertaalt het Griekse πάθος (*páthos*).",
+  "area": "Psychologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Verlangen of gevoel dat ons tot handelen aanzet. Voor de stoïcijnen ontstaat de hartstocht doordat we de dingen verkeerd beoordelen; voor Hume beslist de hartstocht, en niet de rede, wat we willen.",
+  "biografia": [
+   "hume"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Positivisme",
+  "id": "g-fil-positivismo",
+  "et": "*Positief*, van het Latijnse *positivus*, van *ponere*, “plaatsen, stellen”: wat gesteld is, het gegeven feit.",
+  "area": "Epistemologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Stroming, gesticht door Comte. Ze stelt dat alleen de wetenschap kennis geeft: die neemt feiten waar en zoekt de wetten die ze verbinden. Ze laat buiten beschouwing wat je niet kunt controleren.",
+  "biografia": [
+   "comte"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Psychoanalyse",
+  "id": "g-fil-psicoanalisis",
+  "et": "Van het Griekse ψυχή (*psykhé*), “ziel, geest”, en ἀνάλυσις (*análysis*), “ontleding”.",
+  "area": "Psychologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Theorie en behandeling van de geest, ontwikkeld door Freud. Ze bestudeert wat we zeggen en dromen om de verlangens en herinneringen te vinden die ons drijven zonder dat we het merken.",
+  "biografia": [
+   "freud"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Verlossing",
+  "id": "g-fil-redencion",
+  "et": "In het Latijn *redemptio*, van *redimere*, “terugkopen, vrijkopen”.",
+  "area": "Religie",
+  "tema": "Filosofie · Thema 2",
+  "def": "In het christendom de redding die Christus brengt met zijn dood en zijn verrijzenis: ze bevrijdt de mens van de zonde, waar hij op eigen kracht niet uit komt."
+ },
+ {
+  "subject": "fil",
+  "t": "Sola fide",
+  "id": "g-fil-sola-fide",
+  "et": "Uit het Latijn: “alleen door het geloof”.",
+  "area": "Religie",
+  "tema": "Filosofie · Thema 2",
+  "def": "“Alleen het geloof”: idee van Luther dat elke mens gered wordt door zijn geloof, niet door de goede werken en ook niet door de Kerk.",
+  "biografia": [
+   "lutero"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Theocentrisme",
+  "id": "g-fil-teocentrismo",
+  "et": "Van het Griekse θεός (*theós*), “god”, en κέντρον (*kéntron*), “middelpunt”.",
+  "area": "Religie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Manier om de wereld te begrijpen die God in het middelpunt zet: alles, ook de mens, wordt verklaard vanuit God. Ze hoort bij de christelijke middeleeuwen."
+ },
+ {
+  "subject": "fil",
+  "t": "Apatheia",
+  "id": "g-fil-apatheia",
+  "et": "Van het Griekse ἀπάθεια (*apátheia*): ἀ- (*a-*) “zonder” + πάθος (*páthos*) “hartstocht, wat je ondergaat”.",
+  "area": "Ethiek",
+  "tema": "Filosofie · Thema 2",
+  "def": "Voor de stoïcijnen de innerlijke rust van wie de dingen rustig beoordeelt en zich niet laat meeslepen door heftige emoties. Het is geen gebrek aan interesse en ook niet ophouden met voelen.",
+  "biografia": [
+   "seneca",
+   "epicteto",
+   "marco_aurelio"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Caritas",
+  "id": "g-fil-caritas",
+  "et": "Van het Latijnse *caritas*, “waardering, liefde”, van *carus*, “dierbaar”: vandaar *caritatief*. Vertaalt het Griekse ἀγάπη (*agápe*).",
+  "area": "Religie",
+  "tema": "Filosofie · Thema 2",
+  "def": "In het christendom de liefde voor God en voor alle mensen, zelfs voor je vijand. Ze is het belangrijkste in het leven van de christen."
+ },
+ {
+  "subject": "fil",
+  "t": "Schepsel",
+  "id": "g-fil-criatura",
+  "et": "In het Latijn *creatura*, van *creare*, “scheppen”.",
+  "area": "Religie",
+  "tema": "Filosofie · Thema 2",
+  "def": "In de religies met een God die alles schept: elk wezen dat bestaat omdat God het heeft geschapen. Voor het christendom is de mens het schepsel dat “naar Gods beeld” is gemaakt."
+ },
+ {
+  "subject": "fil",
+  "t": "Goddelijke genade",
+  "id": "g-fil-gracia",
+  "et": "In het Latijn *gratia*, “gunst”, van *gratus*, “aangenaam, dankbaar”. Vertaalt het Griekse χάρις (*kháris*).",
+  "area": "Religie",
+  "tema": "Filosofie · Thema 2",
+  "def": "In het christendom de hulp die God gratis aan de mens geeft, zonder dat die haar heeft verdiend, om van de zonde los te komen en gered te worden."
+ },
+ {
+  "subject": "fil",
+  "t": "Illusie",
+  "id": "g-fil-ilusion",
+  "et": "Van het Latijnse *illusio*, “spot, bedrog”, van *illudere* (*in-* + *ludere* “spelen”).",
+  "area": "Psychologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Voor Freud een overtuiging die uit een verlangen voortkomt. Het is niet hetzelfde als een vergissing: het woord zegt waar de overtuiging vandaan komt, niet of ze waar of onwaar is.",
+  "biografia": [
+   "freud"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Mechanicisme",
+  "id": "g-fil-mecanicismo",
+  "et": "Van het Griekse μηχανή (*mekhané*), “machine”, via het Latijnse *mechanicus*.",
+  "area": "Metafysica",
+  "tema": "Filosofie · Thema 2",
+  "def": "Idee dat lichamen werken als machines: alles eraan wordt verklaard door delen van materie die bewegen en elkaar duwen. Descartes past het ook toe op het menselijk lichaam.",
+  "biografia": [
+   "descartes"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Neoplatonisme",
+  "id": "g-fil-neoplatonismo",
+  "et": "Van het Griekse νέος (*néos*), “nieuw”, en de naam van Plato: “nieuw platonisme”.",
+  "area": "Geschiedenis",
+  "tema": "Filosofie · Thema 2",
+  "def": "Stroming die de ideeën van Plato weer oppakt en vernieuwt. Ze ontstaat in de 3e eeuw, met Plotinus, en keert terug in het Florence van de 15e eeuw, met Ficino en Pico della Mirandola.",
+  "biografia": [
+   "pico"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Erfzonde",
+  "id": "g-fil-pecado-original",
+  "et": "In het Latijn *peccatum originale*: *peccatum*, “fout, vergissing”; *originale*, van *origo*, “oorsprong”.",
+  "area": "Religie",
+  "tema": "Filosofie · Thema 2",
+  "def": "In het christendom de eerste zonde: Adam en Eva zijn God ongehoorzaam. Sindsdien wordt iedereen geboren getekend door die zonde, en moet God hen redden."
+ },
+ {
+  "subject": "fil",
+  "t": "Postulaat",
+  "id": "g-fil-postulado",
+  "et": "Van het Latijnse *postulatum*, “wat gevraagd wordt”, van *postulare*, “vragen, eisen”.",
+  "area": "Ethiek",
+  "tema": "Filosofie · Thema 2",
+  "def": "Voor Kant wat je niet kunt bewijzen, maar wat de moraal ons vraagt aan te nemen. Het zijn er drie: dat we vrij zijn, dat de ziel niet sterft en dat God bestaat.",
+  "biografia": [
+   "kant"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Drift",
+  "id": "g-fil-pulsion",
+  "et": "In het Latijn *pellere*, “duwen” (voltooid deelwoord *pulsus*). Vertaalt het Duitse *Trieb*, “drang”, het woord van Freud.",
+  "area": "Psychologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Voor Freud een kracht die uit het lichaam komt en ons ertoe aanzet iets te zoeken wat haar tot rust brengt. Het is geen instinct: ze kan op verschillende manieren tot rust komen.",
+  "biografia": [
+   "freud"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Protestantse Reformatie",
+  "id": "g-fil-reforma",
+  "et": "Van het Latijnse *reformare*, “opnieuw vormgeven”: *re-* “opnieuw” + *formare* “vormgeven”.",
+  "area": "Religie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Religieuze beweging uit de 16e eeuw, begonnen door Luther, die breekt met de Kerk van Rome. Daaruit ontstaan nieuwe christelijke kerken, die protestants worden genoemd.",
+  "biografia": [
+   "lutero"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Übermensch",
+  "id": "g-fil-superhombre",
+  "et": "Overgenomen uit het Duits: *Übermensch*, van *über* “boven, voorbij” + *Mensch* “mens”.",
+  "area": "Antropologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Voor Nietzsche degene die verder gaat dan wat we nu zijn: hij overtreft zichzelf, zegt ja tegen het leven en schept zijn eigen waarden in plaats van de geërfde te gehoorzamen.",
+  "biografia": [
+   "nietzsche"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Wil tot macht",
+  "id": "g-fil-voluntad-de-poder",
+  "et": "Vertaalt het Duitse *Wille zur Macht*: *Wille* “wil” + *Macht* “macht”.",
+  "area": "Antropologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Voor Nietzsche de drang van alles wat leeft om te groeien, sterker te worden en zichzelf te overtreffen. Het is niet alleen het verlangen om over anderen te heersen.",
+  "biografia": [
+   "nietzsche"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Productiewijze",
+  "id": "g-fil-modo-de-produccion",
+  "area": "Politiek",
+  "tema": "Filosofie · Thema 2",
+  "def": "Bij Marx de manier waarop een samenleving het werk organiseert en verdeelt wat ze produceert: wie er werkt, met welke middelen en wie het resultaat krijgt.",
+  "biografia": [
+   "marx"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Uitbuiting",
+  "id": "g-fil-explotacion",
+  "area": "Politiek",
+  "tema": "Filosofie · Thema 2",
+  "def": "Bij Marx de situatie waarin een kleine groep leeft van het werk van de meerderheid en een deel houdt van wat die produceert.",
+  "biografia": [
+   "marx"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Ideologie",
+  "id": "g-fil-ideologia",
+  "area": "Politiek",
+  "tema": "Filosofie · Thema 2",
+  "def": "Bij Marx een geheel van ideeën dat een onrechtvaardige verdeling van de samenleving als natuurlijk en onvermijdelijk voorstelt, zodat mensen haar aanvaarden zonder erover te discussiëren.",
+  "biografia": [
+   "marx"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Eeuwige terugkeer",
+  "id": "g-fil-eterno-retorno",
+  "area": "Metafysica",
+  "tema": "Filosofie · Thema 2",
+  "def": "Bij Nietzsche het idee dat alles wat je hebt meegemaakt zich precies zo zal herhalen, keer op keer. Hij gebruikt het als test: wie van zijn leven houdt, zou het willen herhalen.",
+  "biografia": [
+   "nietzsche"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Conatus",
+  "id": "g-fil-conatus",
+  "et": "Van het Latijnse *conatus*, “streven, poging”.",
+  "area": "Metafysica",
+  "tema": "Filosofie · Thema 2",
+  "def": "Bij Spinoza het streven van elk ding om te blijven bestaan. De mens beleeft dit als verlangen, en daaruit komen de hartstochten voort.",
+  "biografia": [
+   "spinoza"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Pantheïsme",
+  "id": "g-fil-panteismo",
+  "et": "Van het Griekse πᾶν (*pan*), “alles”, en θεός (*theós*), “god”.",
+  "area": "Religie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Standpunt dat stelt dat God en de natuur hetzelfde zijn: God is niet iemand los van de wereld die haar schept en bestuurt.",
+  "biografia": [
+   "spinoza"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Vrije wil",
+  "id": "g-fil-libre-albedrio",
+  "et": "In het Latijn *liberum arbitrium*, “vrij oordeel”.",
+  "area": "Metafysica",
+  "tema": "Filosofie · Thema 2",
+  "def": "Vermogen om zelf te kiezen of je iets doet of niet doet, zonder dat de keuze van tevoren vastligt door eerdere oorzaken."
+ },
+ {
+  "subject": "fil",
   "t": "Kennis",
   "id": "g-fil-conocimiento",
   "et": "Van het Latijn *cognoscere*, “te weten komen”, verwant aan het Grieks γνῶσις (*gnôsis*), “kennis”.",
@@ -506,6 +1061,9 @@ const DICCIONARIO = [
   "biografia": [
    "locke",
    "hume"
+  ],
+  "tambien": [
+   2
   ]
  },
  {
@@ -518,6 +1076,9 @@ const DICCIONARIO = [
   "def": "Stroming die vooral vertrouwt op de rede als bron van kennis (Descartes).",
   "biografia": [
    "descartes"
+  ],
+  "tambien": [
+   2
   ]
  },
  {
@@ -560,7 +1121,10 @@ const DICCIONARIO = [
   "et": "Van het Grieks σκέψις (*sképsis*), “onderzoek, nasporing”, van σκέπτεσθαι (*sképtesthai*), “aandachtig kijken”.",
   "area": "Epistemologie",
   "tema": "Filosofie · Thema 3",
-  "def": "Standpunt dat de mogelijkheid om zekere kennis te bereiken ontkent of in twijfel trekt."
+  "def": "Standpunt dat de mogelijkheid om zekere kennis te bereiken ontkent of in twijfel trekt.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -578,7 +1142,10 @@ const DICCIONARIO = [
   "et": "Van het Latijn *perceptio*, van *percipere* (*per-* + *capere* “nemen”): “vatten”. De Griekse voorloper is de αἴσθησις (*aísthesis*), “gewaarwording, waarneming”: vandaar *esthetica*.",
   "area": "Epistemologie",
   "tema": "Filosofie · Thema 3",
-  "def": "De onmiddellijke kennis die de zintuigen ons geven."
+  "def": "De onmiddellijke kennis die de zintuigen ons geven.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -653,7 +1220,10 @@ const DICCIONARIO = [
   "et": "Van het Latijn *mos, moris*, “gewoonte”. Cicero vormde *moralis* om het Griekse ἠθικός (*ethikós*) te vertalen, van ἦθος (*êthos*), “karakter, gewoonte”.",
   "area": "Ethiek",
   "tema": "Filosofie · Thema 5",
-  "def": "Het geheel van normen, waarden en gewoonten dat een persoon of samenleving als juist beschouwt."
+  "def": "Het geheel van normen, waarden en gewoonten dat een persoon of samenleving als juist beschouwt.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -662,7 +1232,10 @@ const DICCIONARIO = [
   "et": "Van het Grieks αὐτός (*autós*) “zelf” + νόμος (*nómos*) “wet”: “zichzelf de wet geven”.",
   "area": "Ethiek",
   "tema": "Filosofie · Thema 5",
-  "def": "Handelen volgens de wet die men zichzelf rationeel geeft, zonder externe oplegging."
+  "def": "Handelen volgens de wet die men zichzelf rationeel geeft, zonder externe oplegging.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -732,7 +1305,10 @@ const DICCIONARIO = [
   "et": "Van het Latijn *libertas*, van *liber*, “vrij”. Vertaalt het Griekse ἐλευθερία (*eleuthería*); voor de vrijheid om te kiezen spraken de Grieken van τὸ ἐφ᾽ ἡμῖν (*tò eph’ hemîn*), “wat van ons afhangt”.",
   "area": "Ethiek",
   "tema": "Filosofie · Thema 5",
-  "def": "Het vermogen om zelf te kiezen en te handelen; voorwaarde voor morele verantwoordelijkheid."
+  "def": "Het vermogen om zelf te kiezen en te handelen; voorwaarde voor morele verantwoordelijkheid.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -741,7 +1317,10 @@ const DICCIONARIO = [
   "et": "Van het Latijn *respondere*, “antwoorden”: antwoord moeten geven op wat iemand doet. Het Griekse voorstadium is τὸ ἐφ᾽ ἡμῖν (*tò eph’ hemîn*), “wat van ons afhangt”: Aristoteles prijst of veroordeelt alleen wat vrijwillig wordt gedaan.",
   "area": "Ethiek",
   "tema": "Filosofie · Thema 5",
-  "def": "Instaan voor de gevolgen van de eigen daden."
+  "def": "Instaan voor de gevolgen van de eigen daden.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -774,6 +1353,9 @@ const DICCIONARIO = [
   "def": "Bij Aristoteles de gewoonte om het midden tussen twee uitersten te kiezen; de voortreffelijkheid van het karakter.",
   "biografia": [
    "aristoteles"
+  ],
+  "tambien": [
+   2
   ]
  },
  {
@@ -935,7 +1517,10 @@ const DICCIONARIO = [
   "et": "Van het Latijn *argumentum*, van *arguere*, “verduidelijken, bewijzen”. In het Grieks λόγος (*lógos*); het dialectische argument werd ἐπιχείρημα (*epikheírema*) genoemd.",
   "area": "Logica",
   "tema": "Filosofie · Thema 4",
-  "def": "Een geheel van redenen (premissen) die worden aangevoerd om een conclusie te ondersteunen."
+  "def": "Een geheel van redenen (premissen) die worden aangevoerd om een conclusie te ondersteunen.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -1313,7 +1898,10 @@ const DICCIONARIO = [
   "et": "Van het Latijnse *essentia*, van *esse*, “zijn”: dat wat een ding is. Het werd gemunt om het Griekse οὐσία (*ousía*) te vertalen; Aristoteles zegt ook τὸ τί ἦν εἶναι (*tò tí ên eînai*), “dat wat het was om te zijn” van elk ding.",
   "area": "Metafysica",
   "tema": "Filosofie · M",
-  "def": "Dat wat een ding is, wat antwoord geeft op de vraag “wat is het?”: datgene wat het niet kan verliezen zonder op te houden te zijn wat het is."
+  "def": "Dat wat een ding is, wat antwoord geeft op de vraag “wat is het?”: datgene wat het niet kan verliezen zonder op te houden te zijn wat het is.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -1371,7 +1959,10 @@ const DICCIONARIO = [
   "et": "Van het Latijnse *determinare*, “de grenzen vaststellen”, van *terminus*, “grenssteen, grens”. De Griekse voorloper is de εἱμαρμένη (*heimarméne*) van de stoïcijnen: de noodzakelijke keten van oorzaken.",
   "area": "Metafysica",
   "tema": "Filosofie · M",
-  "def": "Stelling volgens welke alles wat gebeurt het noodzakelijke resultaat is van het voorafgaande en van de natuurwetten: gegeven de toestand van de wereld op een bepaald moment, is er maar één mogelijke toekomst."
+  "def": "Stelling volgens welke alles wat gebeurt het noodzakelijke resultaat is van het voorafgaande en van de natuurwetten: gegeven de toestand van de wereld op een bepaald moment, is er maar één mogelijke toekomst.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
