@@ -594,7 +594,7 @@ const INFOGRAFIAS = {
      {
       "emoji": "🚶",
       "t": "Hominisatie",
-      "p": "Het proces dat van de eerste primaten naar de <i>Homo sapiens</i> leidde: de <b>tweevoetige gang</b> maakte de handen vrij."
+      "p": "Het proces dat naar de <i>Homo sapiens</i> leidde sinds onze tak zich afsplitste van de tak van de chimpansees: de <b>tweevoetige gang</b> maakte de handen vrij."
      },
      {
       "emoji": "🧭",

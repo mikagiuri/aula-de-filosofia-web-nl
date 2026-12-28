@@ -400,7 +400,7 @@ const RESUMENES_FIL = [
      },
      {
       "t": "Humanisatie",
-      "d": "volledig mens worden door de cultuur: vuur, werktuigen, landbouw en veeteelt, sociale organisatie; de taal verbindt beide processen"
+      "d": "de verandering die de cultuur brengt: vuur, werktuigen, landbouw en veeteelt, sociale organisatie; de taal verbindt beide processen"
      },
      {
       "t": "Gebrekkig wezen",

@@ -351,7 +351,7 @@ const ESQUEMAS_FIL = {
        "rel": "maakt ons menselijk: de",
        "t": "Humanisatie",
        "k": true,
-       "d": "Volledig mens worden dankzij vuur, werktuigen, landbouw en sociale organisatie."
+       "d": "De verandering die de cultuur brengt: vuur, werktuigen, landbouw en sociale organisatie."
       },
       {
        "rel": "wordt overgedragen via de",

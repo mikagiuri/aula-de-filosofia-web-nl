@@ -211,7 +211,7 @@ const DICCIONARIO = [
   "et": "*Selectie*, van het Latijnse *seligere* (*se-* “apart” + *legere* “kiezen”).",
   "area": "Antropologie",
   "tema": "Filosofie · Thema 2",
-  "def": "Mechanisme van de evolutie: individuen die beter aan het milieu zijn aangepast, overleven en planten zich meer voort."
+  "def": "Mechanisme van de evolutie: de individuen die het best bij hun omgeving passen, krijgen meer nakomelingen, en die erven hun kenmerken."
  },
  {
   "subject": "fil",
@@ -220,7 +220,7 @@ const DICCIONARIO = [
   "et": "Van het Latijnse *homo, hominis*, “mens”.",
   "area": "Antropologie",
   "tema": "Filosofie · Thema 2",
-  "def": "Biologisch proces dat gedurende miljoenen jaren van de eerste primaten naar de Homo sapiens leidde."
+  "def": "Veranderingen van het lichaam die in de loop van miljoenen jaren tot onze soort leiden, sinds onze tak zich afsplitste van de tak van de chimpansees."
  },
  {
   "subject": "fil",
@@ -229,7 +229,7 @@ const DICCIONARIO = [
   "et": "Van het Latijnse *humanus*. *Homo*, “mens”, is verwant aan *humus*, “aarde”.",
   "area": "Antropologie",
   "tema": "Filosofie · Thema 2",
-  "def": "Cultureel proces waardoor de hominide dankzij cultuur volledig mens wordt."
+  "def": "Verandering die de cultuur brengt: wat in de groep wordt geleerd en doorgegeven. Ze begint niet pas als de hominisatie ophoudt: de twee beïnvloeden elkaar."
  },
  {
   "subject": "fil",
