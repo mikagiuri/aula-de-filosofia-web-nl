@@ -998,6 +998,430 @@ const DICCIONARIO = [
  },
  {
   "subject": "fil",
+  "t": "Evolutiebiologie",
+  "id": "g-fil-biologia-evolutiva",
+  "area": "Wetenschap",
+  "tema": "Filosofie · Thema 2",
+  "def": "Wetenschap die bestudeert hoe soorten in de loop van de tijd veranderen. Ze vergelijkt fossielen, lichamen en genen."
+ },
+ {
+  "subject": "fil",
+  "t": "Genetica",
+  "id": "g-fil-genetica",
+  "area": "Wetenschap",
+  "tema": "Filosofie · Thema 2",
+  "def": "Wetenschap die de erfelijkheid bestudeert: wat van ouders op kinderen overgaat en welke invloed dat heeft. Ze werkt met het DNA."
+ },
+ {
+  "subject": "fil",
+  "t": "Paleoantropologie",
+  "id": "g-fil-paleoantropologia",
+  "area": "Wetenschap",
+  "tema": "Filosofie · Thema 2",
+  "def": "Deel van de fysische antropologie dat onze voorouders en de uitgestorven soorten van onze tak bestudeert aan de hand van hun fossielen."
+ },
+ {
+  "subject": "fil",
+  "t": "Archeologie",
+  "id": "g-fil-arqueologia",
+  "area": "Wetenschap",
+  "tema": "Filosofie · Thema 2",
+  "def": "Wetenschap die bestudeert hoe groepen in het verleden leefden, aan de hand van de resten die ze achterlieten: werktuigen, vuurplaatsen, graven en nederzettingen."
+ },
+ {
+  "subject": "fil",
+  "t": "Primatologie",
+  "id": "g-fil-primatologia",
+  "area": "Wetenschap",
+  "tema": "Filosofie · Thema 2",
+  "def": "Wetenschap die de primaten bestudeert. Door primaten met ons te vergelijken, helpt ze ons te ontdekken wat we met hen gemeen hebben."
+ },
+ {
+  "subject": "fil",
+  "t": "Psychologie",
+  "id": "g-fil-psicologia",
+  "area": "Psychologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Wetenschap die de geest en het gedrag bestudeert met experimenten, observatie en tests."
+ },
+ {
+  "subject": "fil",
+  "t": "Taalkunde",
+  "id": "g-fil-linguistica",
+  "area": "Wetenschap",
+  "tema": "Filosofie · Thema 2",
+  "def": "Wetenschap die de taal en de verschillende talen bestudeert: hoe ze zijn, hoe ze gebruikt worden en hoe ze veranderen."
+ },
+ {
+  "subject": "fil",
+  "t": "Fixisme",
+  "id": "g-fil-fijismo",
+  "area": "Wetenschap",
+  "tema": "Filosofie · Thema 2",
+  "def": "Idee dat soorten niet veranderen: ze zijn altijd geweest zoals ze nu zijn."
+ },
+ {
+  "subject": "fil",
+  "t": "Creationisme",
+  "id": "g-fil-creacionismo",
+  "area": "Wetenschap",
+  "tema": "Filosofie · Thema 2",
+  "def": "Idee dat God elke soort apart heeft geschapen, precies zoals ze nu is."
+ },
+ {
+  "subject": "fil",
+  "t": "Transformisme",
+  "id": "g-fil-transformismo",
+  "area": "Wetenschap",
+  "tema": "Filosofie · Thema 2",
+  "def": "Theorie van Lamarck: soorten veranderen in de loop van de tijd in andere soorten. Hij verklaarde dat door het gebruik van het lichaam en het erven van verworven eigenschappen."
+ },
+ {
+  "subject": "fil",
+  "t": "Fossiel",
+  "id": "g-fil-fosil",
+  "area": "Wetenschap",
+  "tema": "Filosofie · Thema 2",
+  "def": "Rest of afdruk van een levend wezen uit het verleden, bewaard in de grond of in het gesteente."
+ },
+ {
+  "subject": "fil",
+  "t": "Gen",
+  "id": "g-fil-gen",
+  "area": "Wetenschap",
+  "tema": "Filosofie · Thema 2",
+  "def": "Stukje DNA dat wordt geërfd en beïnvloedt hoe het lichaam in elkaar zit en hoe het werkt."
+ },
+ {
+  "subject": "fil",
+  "t": "Mutatie",
+  "id": "g-fil-mutacion",
+  "area": "Wetenschap",
+  "tema": "Filosofie · Thema 2",
+  "def": "Verandering in het DNA. Dat gebeurt bij toeval. De verandering wordt geërfd als ze op de nakomelingen overgaat."
+ },
+ {
+  "subject": "fil",
+  "t": "Moderne synthese",
+  "id": "g-fil-teoria-sintetica",
+  "area": "Wetenschap",
+  "tema": "Filosofie · Thema 2",
+  "def": "Samenvoeging van de natuurlijke selectie van Darwin met de genetica, in de 20e eeuw. Wordt ook neodarwinisme genoemd."
+ },
+ {
+  "subject": "fil",
+  "t": "Onderbroken evenwicht",
+  "id": "g-fil-equilibrio-puntuado",
+  "area": "Wetenschap",
+  "tema": "Filosofie · Thema 2",
+  "def": "Theorie die zegt dat veel soorten lange tijd bijna niet veranderen en dan veranderen in perioden die kort zijn als je ze vergelijkt met de leeftijd van de aarde."
+ },
+ {
+  "subject": "fil",
+  "t": "Symbiogenese",
+  "id": "g-fil-simbiogenesis",
+  "area": "Wetenschap",
+  "tema": "Filosofie · Thema 2",
+  "def": "Het ontstaan van iets nieuws in de evolutie doordat verschillende levende wezens samengaan en uiteindelijk één geheel vormen."
+ },
+ {
+  "subject": "fil",
+  "t": "Fysische antropologie",
+  "id": "g-fil-antropologia-fisica",
+  "area": "Wetenschap",
+  "tema": "Filosofie · Thema 2",
+  "def": "Wetenschap die de mens als levend wezen bestudeert: zijn lichaam, zijn oorsprong en zijn evolutie. Wordt ook biologische antropologie genoemd."
+ },
+ {
+  "subject": "fil",
+  "t": "Primaat",
+  "id": "g-fil-primate",
+  "area": "Antropologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Zoogdier van de groep waartoe wij behoren, samen met de apen en de mensapen."
+ },
+ {
+  "subject": "fil",
+  "t": "Hominide",
+  "id": "g-fil-hominido",
+  "area": "Antropologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Hier: elke soort van onze tak sinds die zich afsplitste van de tak van de chimpansees. Nu noemen veel wetenschappers zo’n soort een “hominine” en gebruiken ze “hominide” ook voor de grote mensapen."
+ },
+ {
+  "subject": "fil",
+  "t": "Bipedie",
+  "id": "g-fil-bipedestacion",
+  "area": "Antropologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Rechtop lopen, op twee benen, als gewone manier van voortbewegen."
+ },
+ {
+  "subject": "fil",
+  "t": "Opponeerbare duim",
+  "id": "g-fil-pulgar-oponible",
+  "area": "Antropologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Duim die je tegenover de andere vingers kunt zetten en waarmee je kunt grijpen."
+ },
+ {
+  "subject": "fil",
+  "t": "Encefalisatie",
+  "id": "g-fil-encefalizacion",
+  "area": "Antropologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Toename van de grootte van de hersenen in verhouding tot die van het lichaam in de loop van de evolutie."
+ },
+ {
+  "subject": "fil",
+  "t": "Neanderthaler",
+  "id": "g-fil-neandertal",
+  "area": "Antropologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Uitgestorven mens die tot ongeveer 40.000 jaar geleden in Europa en Azië leefde en kinderen kreeg met onze soort. Wordt meestal als een andere soort beschouwd."
+ },
+ {
+  "subject": "fil",
+  "t": "Homo sapiens",
+  "id": "g-fil-homo-sapiens",
+  "area": "Antropologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Wetenschappelijke naam van onze soort. Ze verschijnt ongeveer 300.000 jaar geleden in Afrika."
+ },
+ {
+  "subject": "fil",
+  "t": "Technisch vermogen",
+  "id": "g-fil-capacidad-tecnica",
+  "area": "Antropologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Vermogen om werktuigen te maken, te gebruiken en te verbeteren."
+ },
+ {
+  "subject": "fil",
+  "t": "Sedentaire leefwijze",
+  "id": "g-fil-sedentarismo",
+  "area": "Antropologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Manier van leven op een vaste plaats, zonder rond te trekken om voedsel te vinden."
+ },
+ {
+  "subject": "fil",
+  "t": "Culturele evolutie",
+  "id": "g-fil-evolucion-cultural",
+  "area": "Antropologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Verandering van de cultuur in de loop van de tijd: elke generatie krijgt wat er al was, verandert het en geeft het door. Je erft het niet via de genen: je leert het."
+ },
+ {
+  "subject": "fil",
+  "t": "Symbolisch vermogen",
+  "id": "g-fil-capacidad-simbolica",
+  "area": "Antropologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Vermogen om iets in de plaats van iets anders te gebruiken en te begrijpen wat het betekent."
+ },
+ {
+  "subject": "fil",
+  "t": "Symbool",
+  "id": "g-fil-simbolo",
+  "area": "Antropologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Ding, gebaar, beeld of woord dat voor een groep mensen iets anders voorstelt."
+ },
+ {
+  "subject": "fil",
+  "t": "Gearticuleerde taal",
+  "id": "g-fil-lenguaje-articulado",
+  "area": "Antropologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Menselijke taal: ze verbindt eenheden zonder betekenis tot woorden, en woorden tot een onbeperkt aantal zinnen."
+ },
+ {
+  "subject": "fil",
+  "t": "Open wereld",
+  "id": "g-fil-mundo-abierto",
+  "area": "Antropologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Idee van Scheler dat Gehlen overneemt: de mens zit niet door zijn instinct vast aan één omgeving en moet beslissen hoe hij leeft."
+ },
+ {
+  "subject": "fil",
+  "t": "Culturele antropologie",
+  "id": "g-fil-antropologia-cultural",
+  "area": "Antropologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Wetenschap die de culturen bestudeert: hoe samenlevingen leven, denken en zich organiseren. Ze werkt door in die samenlevingen mee te leven."
+ },
+ {
+  "subject": "fil",
+  "t": "Institutie",
+  "id": "g-fil-institucion",
+  "area": "Samenleving",
+  "tema": "Filosofie · Thema 2",
+  "def": "Vaste vorm om een deel van het samenleven te organiseren, met eigen normen en rollen."
+ },
+ {
+  "subject": "fil",
+  "t": "Socialisator",
+  "id": "g-fil-agente-de-socializacion",
+  "area": "Samenleving",
+  "tema": "Filosofie · Thema 2",
+  "def": "Persoon, groep of medium dat ons leert in een samenleving te leven."
+ },
+ {
+  "subject": "fil",
+  "t": "Status",
+  "id": "g-fil-estatus",
+  "area": "Samenleving",
+  "tema": "Filosofie · Thema 2",
+  "def": "Plaats die een persoon inneemt in een groep of in de samenleving."
+ },
+ {
+  "subject": "fil",
+  "t": "Rol",
+  "id": "g-fil-rol",
+  "area": "Samenleving",
+  "tema": "Filosofie · Thema 2",
+  "def": "Gedrag dat de anderen van een persoon verwachten vanwege de plaats die hij in een groep inneemt."
+ },
+ {
+  "subject": "fil",
+  "t": "Persoonlijkheid",
+  "id": "g-fil-personalidad",
+  "area": "Psychologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Manier van voelen, denken en handelen die bij elke persoon hoort en in de loop van de tijd vrij stabiel blijft."
+ },
+ {
+  "subject": "fil",
+  "t": "Sekse",
+  "id": "g-fil-sexo",
+  "area": "Wetenschap",
+  "tema": "Filosofie · Thema 2",
+  "def": "Geheel van biologische kenmerken die met de voortplanting te maken hebben: chromosomen, hormonen en organen."
+ },
+ {
+  "subject": "fil",
+  "t": "Gender",
+  "id": "g-fil-genero",
+  "area": "Samenleving",
+  "tema": "Filosofie · Thema 2",
+  "def": "Rollen, normen en gedragingen die elke samenleving verbindt met man of vrouw zijn. Ze verschillen per samenleving en per periode."
+ },
+ {
+  "subject": "fil",
+  "t": "Cultureel universale",
+  "id": "g-fil-universal-cultural",
+  "area": "Antropologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Kenmerk dat in alle bekende samenlevingen voorkomt, ook al beleeft elke samenleving het op haar eigen manier."
+ },
+ {
+  "subject": "fil",
+  "t": "Racisme",
+  "id": "g-fil-racismo",
+  "area": "Samenleving",
+  "tema": "Filosofie · Thema 2",
+  "def": "Behandeling of idee dat sommige mensen onder anderen plaatst vanwege het ras dat aan hen wordt toegeschreven."
+ },
+ {
+  "subject": "fil",
+  "t": "Etnische groep",
+  "id": "g-fil-etnia",
+  "area": "Samenleving",
+  "tema": "Filosofie · Thema 2",
+  "def": "Groep mensen die cultuur, geschiedenis of taal deelt en zichzelf als groep ziet. Het is geen ras."
+ },
+ {
+  "subject": "fil",
+  "t": "Aangeboren",
+  "id": "g-fil-innato",
+  "area": "Antropologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Wat je door biologische erfelijkheid hebt, zonder het te hebben geleerd. Het kan bij de geboorte of later verschijnen. Het tegendeel is verworven: geleerd of door de omgeving ontstaan."
+ },
+ {
+  "subject": "fil",
+  "t": "Ethologie",
+  "id": "g-fil-etologia",
+  "area": "Wetenschap",
+  "tema": "Filosofie · Thema 2",
+  "def": "Wetenschap die het gedrag van dieren bestudeert, ook dat van de mens, en de evolutie ervan. Ze werkt vooral door te observeren."
+ },
+ {
+  "subject": "fil",
+  "t": "Sociobiologie",
+  "id": "g-fil-sociobiologia",
+  "area": "Wetenschap",
+  "tema": "Filosofie · Thema 2",
+  "def": "Deel van de biologie dat het sociale gedrag van dieren verklaart door de evolutie en de genen. Dat op mensen toepassen is zeer omstreden."
+ },
+ {
+  "subject": "fil",
+  "t": "Behaviorisme",
+  "id": "g-fil-conductismo",
+  "area": "Psychologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Stroming in de psychologie die alleen het zichtbare gedrag bestudeert en het verklaart door het leren."
+ },
+ {
+  "subject": "fil",
+  "t": "Biologisch determinisme",
+  "id": "g-fil-determinismo-biologico",
+  "area": "Antropologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Idee dat de genen, of de biologie, in hun eentje beslissen hoe we zijn en hoe we handelen."
+ },
+ {
+  "subject": "fil",
+  "t": "Sociaal darwinisme",
+  "id": "g-fil-darwinismo-social",
+  "area": "Samenleving",
+  "tema": "Filosofie · Thema 2",
+  "def": "Gebruik van de natuurlijke selectie om te rechtvaardigen dat sommige mensen of groepen over andere heersen. Het is geen theorie van Darwin of van de biologie."
+ },
+ {
+  "subject": "fil",
+  "t": "Neurowetenschap",
+  "id": "g-fil-neurociencia",
+  "area": "Wetenschap",
+  "tema": "Filosofie · Thema 2",
+  "def": "Geheel van wetenschappen die de hersenen en de rest van het zenuwstelsel bestuderen met hersenscans, metingen van de activiteit en onderzoek van hersenletsel."
+ },
+ {
+  "subject": "fil",
+  "t": "Emotie",
+  "id": "g-fil-emocion",
+  "area": "Psychologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Voor veel psychologen: snelle reactie van het lichaam en de geest op iets wat voor ons belangrijk is."
+ },
+ {
+  "subject": "fil",
+  "t": "Gevoel",
+  "id": "g-fil-sentimiento",
+  "area": "Psychologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Voor veel psychologen: toestand die meestal langer duurt dan een emotie en waarvan we ons bewust zijn."
+ },
+ {
+  "subject": "fil",
+  "t": "Motivatie",
+  "id": "g-fil-motivacion",
+  "area": "Psychologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Wat ons tot handelen aanzet om een doel te bereiken."
+ },
+ {
+  "subject": "fil",
+  "t": "Volitie",
+  "id": "g-fil-volicion",
+  "area": "Psychologie",
+  "tema": "Filosofie · Thema 2",
+  "def": "Het kiezen van een doel en het volhouden van de inspanning om het te bereiken."
+ },
+ {
+  "subject": "fil",
   "t": "Kennis",
   "id": "g-fil-conocimiento",
   "et": "Van het Latijn *cognoscere*, “te weten komen”, verwant aan het Grieks γνῶσις (*gnôsis*), “kennis”.",
@@ -1278,7 +1702,10 @@ const DICCIONARIO = [
   "id": "g-fil-falacia-naturalista",
   "area": "Ethiek",
   "tema": "Filosofie · Thema 5",
-  "def": "De fout om het behoren af te leiden uit het zijn (zijn/behoren): dat iets gebeurt, betekent niet dat het goed is."
+  "def": "De fout om het behoren af te leiden uit het zijn (zijn/behoren): dat iets gebeurt, betekent niet dat het goed is.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -1993,6 +2420,9 @@ const DICCIONARIO = [
   "biografia": [
    "hobbes",
    "hume"
+  ],
+  "tambien": [
+   2
   ]
  },
  {

@@ -88,47 +88,47 @@ const MAQUETA = {
   "alt": "Fresco van Rafaël met Plato en Aristoteles in het midden",
   "pie": "De school van Athene (Rafaël): Plato wijst naar boven en Aristoteles naar de aarde."
  },
- "fil-t2-3": {
+ "fil-t2-ampliacion-3": {
   "tipo": "img",
   "src": "media/ilustraciones/fil_gauguin.jpg",
   "t": "Waar komen we vandaan? Wat zijn we? Waar gaan we naartoe? (Gauguin)",
   "alt": "Groot schilderij van Gauguin met menselijke figuren in een tropisch landschap en de titel van de drie vragen geschilderd in de linkerbovenhoek",
   "pie": "Gauguin schilderde in 1897 dezelfde vragen waarmee dit onderdeel opent: wat zijn we, waar komen we vandaan en waar gaan we naartoe."
  },
- "fil-t2-76": {
+ "fil-t2-ampliacion-76": {
   "tipo": "img",
   "src": "media/ilustraciones/fil_darwin_caricatura.jpg",
   "t": "Karikatuur van Darwin (1871)",
   "alt": "Victoriaanse karikatuur die Darwin afbeeldt met het lichaam van een aap, verwijzend naar zijn evolutietheorie",
   "pie": "De karikatuur toont de controverse die Darwin veroorzaakte door natuurlijke selectie op de mens toe te passen, hetzelfde mechanisme dat de bacteriële resistentie verklaart die in deze alinea wordt beschreven."
  },
- "fil-t2-11": {
+ "fil-t2-ampliacion-11": {
   "tipo": "esquema",
   "id": "FIL-T2-01",
   "pie": "Het schema vat het onderscheid samen tussen hominisatie (biologie) en humanisering (cultuur) dat in deze alinea wordt geïntroduceerd."
  },
- "fil-t2-18": {
+ "fil-t2-ampliacion-18": {
   "tipo": "img",
   "src": "media/ilustraciones/altamira_bison.jpg",
   "t": "Bizon van Altamira",
   "alt": "Paleolithische rotsschildering van een bizon in de grot van Altamira, met okerkleuren en zwart op de rots",
   "pie": "De bizon van Altamira is een voorbeeld van immateriële cultuur die tot object is gemaakt: geloof, symbool en techniek verenigd op een rotswand."
  },
- "fil-t2-22": {
+ "fil-t2-ampliacion-22": {
   "tipo": "img",
   "src": "media/retratos/museo/beauvoir.jpg",
   "t": "Simone de Beauvoir",
   "alt": "Tekening van Simone de Beauvoir",
   "pie": "Beauvoir liet met haar werk zien dat wat bij mannen en vrouwen als “natuurlijk” wordt beschouwd grotendeels aangeleerde cultuur is, wat ten grondslag ligt aan het debat over etnocentrisme en relativisme."
  },
- "fil-t2-29": {
+ "fil-t2-ampliacion-29": {
   "tipo": "img",
   "src": "media/retratos/museo/platon.jpg",
   "t": "Plato",
   "alt": "Marmeren buste van Plato met baard en serene uitdrukking",
   "pie": "Plato is de eerste grote verdediger van het dualisme: de onsterfelijke ziel gevangen in een materieel lichaam, het centrale idee van deze alinea."
  },
- "fil-t2-32": {
+ "fil-t2-ampliacion-32": {
   "tipo": "esquema",
   "id": "FIL-T2-02",
   "pie": "Het schema ordent de standpunten in het debat over lichaam en geest (dualisme, identiteitstheorie, functionalisme) die in deze alinea worden samengevat."
@@ -140,14 +140,14 @@ const MAQUETA = {
   "alt": "Foto van Karl Marx zittend, met baard en donker pak, genomen door John Jabez Edwin Mayall in 1875",
   "pie": "Marx is de eerste auteur die in deze alinea wordt geciteerd over de hedendaagse opvattingen over de mens: arbeid, vervreemding en sociaal wezen."
  },
- "fil-t2-50": {
+ "fil-t2-ampliacion-50": {
   "tipo": "img",
   "src": "media/retratos/museo/kant.jpg",
   "t": "Immanuel Kant",
   "alt": "Portret van Immanuel Kant geschilderd door Johann Gottlieb Becker, met witte pruik en historische kleding",
   "pie": "Kant formuleerde het begrip persoon als doel op zichzelf en nooit als middel, precies wat in deze alinea wordt gedefinieerd."
  },
- "fil-t2-67": {
+ "fil-t2-ampliacion-67": {
   "tipo": "img",
   "src": "media/retratos/museo2/camus.jpg",
   "t": "Albert Camus",

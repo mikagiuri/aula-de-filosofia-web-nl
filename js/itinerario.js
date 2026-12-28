@@ -386,7 +386,7 @@
     ],
     "hf-historicidad": [
       {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"Je hebt in het 1e jaar al gezien wat filosofie is; hier onderscheid je de historiciteit en universaliteit ervan."},
-      {"k":"fil-t2","n":2,"tit":"Wat is de mens?","txt":"Je hebt in het 1e jaar al de vraag naar de mens gezien; hier behandel je die als een universele vraag die in elke context terugkeert."},
+      {"k":"fil-t2","n":2,"tit":"De mens: de filosofische blik","txt":"Je hebt in het 1e jaar al de vraag naar de mens gezien; hier behandel je die als een universele vraag die in elke context terugkeert."},
       {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Je hebt in het 1e jaar al gezien dat de vraag wat er bestaat onvermijdelijk is; hier zie je hoe die vraag historisch terugkeert."},
       {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Je hebt in het 1e jaar al de vraag naar het goede leven gezien; hier zie je waarom die in verschillende contexten terugkeert."}
     ],
@@ -396,13 +396,13 @@
     ],
     "hf-preso": [
       {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"Je hebt in het 1e jaar al de rationele oorsprong van de filosofie gezien; hier concretiseer je die zoektocht in het probleem van de physis en de arché."},
-      {"k":"fil-t2","n":2,"tit":"Wat is de mens?","txt":"Je hebt in het 1e jaar al het raadsel van de identiteit gezien; hier verbind je dat met het presocratische probleem van de verandering."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-problema-de-la-identidad-personal","n":2,"tit":"Ter verdieping: lichaam en geest, cultuur, identiteit en zin","txt":"Je hebt in het 1e jaar al het raadsel van de identiteit gezien; hier verbind je dat met het presocratische probleem van de verandering."},
       {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Je hebt in het 1e jaar al de tegenstelling schijn/werkelijkheid gezien; hier plaats je die in het presocratische probleem van het zijn."},
       {"k":"fil-t7","n":7,"tit":"Wat is kunst? (Esthetica)","txt":"Je hebt in het 1e jaar al de schoonheid als getal gezien; hier herneem je de pythagoreeërs als filosofen van de physis."}
     ],
     "hf-platon": [
       {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"Je hebt in het 1e jaar al de soorten kennis gezien; hier onderscheid je mening en ware kennis bij Plato."},
-      {"k":"fil-t2","n":2,"tit":"Wat is de mens?","txt":"Je zag in 1e jaar al de scheiding lichaam-ziel; hier fundeert Plato die in zijn Ideeënleer."},
+      {"k":"fil-t2","n":2,"tit":"De mens: de filosofische blik","txt":"Je zag in 1e jaar al de scheiding lichaam-ziel; hier fundeert Plato die in zijn Ideeënleer."},
       {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"Je zag in 1e jaar al de spanning zintuigen/rede; hier leg je die uit vanuit Plato’s Ideeënleer."},
       {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Je zag in 1e jaar al de argwaan over de zintuigen; hier vormt Plato die om tot Ideeënleer."},
       {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Je zag in 1e jaar al het moreel objectivisme; hier geeft Plato daar zijn metafysische grondslag aan."},
@@ -427,18 +427,18 @@
     ],
     "hf-metafisica": [
       {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"Je zag in 1e jaar al wat metafysica is; hier stap je in het moderne debat tussen dualisme en materialisme."},
-      {"k":"fil-t2","n":2,"tit":"Wat is de mens?","txt":"Je zag in 1e jaar al de tegenstelling dualisme/monisme; hier plaats je die in de moderne metafysica."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas","n":2,"tit":"Ter verdieping: lichaam en geest, cultuur, identiteit en zin","txt":"Je zag in 1e jaar al de tegenstelling dualisme/monisme; hier plaats je die in de moderne metafysica."},
       {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Je zag in 1e jaar al de soorten werkelijkheid; hier zie je het moderne debat tussen dualisme en materialisme."}
     ],
     "hf-etica-deber": [
       {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"Je zag in 1e jaar al dat ethiek een tak is; hier onderscheid je geluksethiek en plichtsethiek."},
-      {"k":"fil-t2","n":2,"tit":"Wat is de mens?","txt":"Je zag in 1e jaar al het idee van persoon; hier fundeert Kant die als doel op zichzelf en waardigheid."},
+      {"k":"fil-t2","n":2,"tit":"De mens: de filosofische blik","txt":"Je zag in 1e jaar al het idee van persoon; hier fundeert Kant die als doel op zichzelf en waardigheid."},
       {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Je zag in 1e jaar al het probleem van de vrijheid; hier eist Kant die voor de plichtsethiek."},
       {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Je zag in 1e jaar al de kantiaanse autonomie; hier integreer je die in de plichtsethiek."}
     ],
     "hf-analitica": [
       {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"Je zag in 1e jaar al de relatie tussen filosofie en wetenschap; hier bestudeer je de wetenschapsfilosofie en de linguïstische wending."},
-      {"k":"fil-t2","n":2,"tit":"Wat is de mens?","txt":"Je zag in 1e jaar al dat taal de persoon definieert; hier bestudeer je hoe taal de wereld ordent."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/conciencia-lenguaje-y-persona","n":2,"tit":"Ter verdieping: lichaam en geest, cultuur, identiteit en zin","txt":"Je zag in 1e jaar al dat taal de persoon definieert; hier bestudeer je hoe taal de wereld ordent."},
       {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"Je zag in 1e jaar al de waarheid van oordelen; hier analyseer je die vanuit taal en logica."},
       {"k":"fil-t4","n":4,"tit":"Logica en argumentatie","txt":"Je zag in 1e jaar al de logica van Frege en Russell; hier begrijp je waarom Russell de wereld in woorden wilde ordenen."},
       {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Je zag in 1e jaar al het emotivisme van Ayer; hier plaats je dat in de analytische filosofie."},
@@ -450,7 +450,7 @@
     ],
     "hf-siglo21": [
       {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"Je zag in 1e jaar al waar filosofie voor dient; hier pas je die functies toe op de uitdagingen van de 21e eeuw."},
-      {"k":"fil-t2","n":2,"tit":"Wat is de mens?","txt":"Je zag in 1e jaar al dat cultuur identiteit en normen opbouwt; hier analyseer je gendernormen en het lichaam als sociale constructies."},
+      {"k":"fil-t2","ir":"fil-t2-ciencias/la-socializacion-aprender-a-ser-humano","n":2,"tit":"De mens volgens de wetenschappen: hominisatie en humanisatie","txt":"Je zag in 1e jaar al dat cultuur identiteit en normen opbouwt; hier analyseer je gendernormen en het lichaam als sociale constructies."},
       {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"Je hebt in het 1e jaar al kennisgemaakt met het probleem van post-truth; hier plaats je het in de uitdagingen van de 21e eeuw."},
       {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Je hebt in het 1e jaar al kennisgemaakt met het probleem van de kunstmatige geest; hier verbind je het met de uitdagingen van de virtuele wereld en de zorg."},
       {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Je hebt in het 1e jaar al kennisgemaakt met de zorgethiek; hier pas je die toe op de uitdagingen van de 21e eeuw."},
@@ -474,28 +474,28 @@
       {"k":"hf-helenismo","n":10,"tit":"Het hellenisme: cynisme, stoïcisme, epicurisme en scepticisme","txt":"In het 1e jaar heb je gezien dat er verschillende antwoorden zijn op de vraag naar de zin van het leven."}
     ],
     "hf-antropologia": [
-      {"k":"fil-t2","n":2,"tit":"Wat is de mens?","txt":"Je hebt in het 1e jaar al gezien dat de mens zich vragen stelt over zijn eigen wezen; hier maakt Socrates van dat vragen stellen een filosofische methode."},
+      {"k":"fil-t2","n":2,"tit":"De mens: de filosofische blik","txt":"Je hebt in het 1e jaar al gezien dat de mens zich vragen stelt over zijn eigen wezen; hier maakt Socrates van dat vragen stellen een filosofische methode."},
       {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Je hebt in het 1e jaar al kennisgemaakt met de Aristotelische substantie; hier gebruik je die om de ziel als vorm van het lichaam te begrijpen."}
     ],
     "hf-existencialismo": [
-      {"k":"fil-t2","n":2,"tit":"Wat is de mens?","txt":"Je hebt in het 1e jaar al gezien dat de mens onderwerp en voorwerp van zijn vraag is; hier gaat het existentialisme uit van die zelfverwijzing."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-ser-humano-un-enigma-para-si-mismo","n":2,"tit":"Ter verdieping: lichaam en geest, cultuur, identiteit en zin","txt":"Je hebt in het 1e jaar al gezien dat de mens onderwerp en voorwerp van zijn vraag is; hier gaat het existentialisme uit van die zelfverwijzing."},
       {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"Je hebt in het 1e jaar al kennisgemaakt met Ortega en het perspectivisme; hier integreer je dat in de Spaanse filosofie van de vitale rede."},
       {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Je hebt in het 1e jaar al kennisgemaakt met de vraag naar tijd en verandering; hier past Heidegger die toe op het menselijk bestaan."},
       {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Je hebt in het 1e jaar al gezien dat er zonder vrijheid geen moraal is; hier maakt Sartre vrijheid tot de radicale voorwaarde van het bestaan."}
     ],
     "hf-sofistas": [
-      {"k":"fil-t2","n":2,"tit":"Wat is de mens?","txt":"Je hebt in het 1e jaar al kennisgemaakt met de spanning tussen natuur en cultuur; hier formuleren de sofisten die als physis/nomos."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/naturaleza-o-cultura-un-animal-biologico-y-cultural","n":2,"tit":"Ter verdieping: lichaam en geest, cultuur, identiteit en zin","txt":"Je hebt in het 1e jaar al kennisgemaakt met de spanning tussen natuur en cultuur; hier formuleren de sofisten die als physis/nomos."},
       {"k":"fil-t4","n":4,"tit":"Logica en argumentatie","txt":"Je hebt in het 1e jaar al kennisgemaakt met drogredenen; hier zie je waarom Socrates de strijd aanging met de sofisten vanwege hun manipulatieve gebruik van het woord."},
       {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Je hebt in het 1e jaar al kennisgemaakt met het moreel relativisme; hier plaats je het in de *polis* en bij Protagoras."}
     ],
     "hf-politica": [
-      {"k":"fil-t2","n":2,"tit":"Wat is de mens?","txt":"Je hebt in het 1e jaar al kennisgemaakt met de definitie van de mens als politiek dier; hier werk je die uit binnen de klassieke politiek."},
+      {"k":"fil-t2","n":2,"tit":"De mens: de filosofische blik","txt":"Je hebt in het 1e jaar al kennisgemaakt met de definitie van de mens als politiek dier; hier werk je die uit binnen de klassieke politiek."},
       {"k":"fil-t4","n":4,"tit":"Logica en argumentatie","txt":"Je hebt in het 1e jaar al geleerd hoe je moet definiëren; hier gebruik je dat hulpmiddel om te begrijpen waarom Aristoteles de mens 'politiek dier' noemt."},
       {"k":"fil-t6","n":6,"tit":"Het leven in de samenleving (politieke filosofie)","txt":"Je hebt in het 1e jaar al gezien dat de mens een sociaal en politiek dier is; hier onderbouwen Plato en Aristoteles dat met hun teksten."},
       {"k":"fil-t7","n":7,"tit":"Wat is kunst? (Esthetica)","txt":"Je hebt in het 1e jaar al gezien dat kunst waarden van de *polis* overbrengt; hier zie je hoe Plato dat reguleert in zijn ideale stad."}
     ],
     "hf-racionalismo": [
-      {"k":"fil-t2","n":2,"tit":"Wat is de mens?","txt":"Je hebt in het 1e jaar al kennisgemaakt met de innerlijke blik; hier maakt Descartes die tot de eerste zekerheid."},
+      {"k":"fil-t2","n":2,"tit":"De mens: de filosofische blik","txt":"Je hebt in het 1e jaar al kennisgemaakt met de innerlijke blik; hier maakt Descartes die tot de eerste zekerheid."},
       {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"Je hebt in het 1e jaar al kennisgemaakt met het probleem van de bronnen van kennis; hier belichaam je dat in Descartes en Hume."},
       {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Je hebt in het 1e jaar al kennisgemaakt met het geest-lichaamdualisme; hier bestudeer je dat binnen het cartesiaans rationalisme."},
       {"k":"fil-t4","n":4,"tit":"Logica en argumentatie","txt":"Je hebt in het 1e jaar al kennisgemaakt met het verschil tussen deductie en inductie; hier maak je daarmee onderscheid tussen rationalisme en empirisme."},
@@ -503,12 +503,12 @@
       {"k":"fil-t7","n":7,"tit":"Wat is kunst? (Esthetica)","txt":"Je zag in het 1e jaar al de esthetische Hume; hier bestudeer je hem als centrale figuur van het empirisme."}
     ],
     "hf-etica": [
-      {"k":"fil-t2","n":2,"tit":"Wat is de mens?","txt":"Je zag in het 1e jaar al de vraag naar het doel van het leven; hier beantwoordt Aristoteles die met de eudaimonia."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-sentido-de-la-existencia","n":2,"tit":"Ter verdieping: lichaam en geest, cultuur, identiteit en zin","txt":"Je zag in het 1e jaar al de vraag naar het doel van het leven; hier beantwoordt Aristoteles die met de eudaimonia."},
       {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Je zag in het 1e jaar al het verschil tussen moraal en ethiek; hier plaats je dat bij de klassieke auteurs."},
       {"k":"fil-t7","n":7,"tit":"Wat is kunst? (Esthetica)","txt":"Je zag in het 1e jaar al de vormende rol van emoties in de kunst; hier verbind je die met de ethiek van Aristoteles."}
     ],
     "hf-helenismo": [
-      {"k":"fil-t2","n":2,"tit":"Wat is de mens?","txt":"Je zag in het 1e jaar al de antwoorden op de zinvraag; hier vergelijk je de therapieën van de hellenistische scholen."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-sentido-de-la-existencia","n":2,"tit":"Ter verdieping: lichaam en geest, cultuur, identiteit en zin","txt":"Je zag in het 1e jaar al de antwoorden op de zinvraag; hier vergelijk je de therapieën van de hellenistische scholen."},
       {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"Je zag in het 1e jaar al het scepticisme als houding; hier bestudeer je het als hellenistische school."},
       {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Je zag in het 1e jaar al het debat over de vrijheid; hier zie je het bij de hellenistische scholen."},
       {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Je zag in het 1e jaar al de eudaimonistische ethiek; hier zie je de hellenistische ontwikkelingen ervan."}
@@ -686,14 +686,15 @@
     var url = urlOtraWeb(otra, "teoria/");
     return '<div class="fin-bloque fin-puentes"><h3>' + esc(t(subject === "fil" ? "puenteFil" : "puenteHf")) + '</h3>' + arr.map(function(x){
       var lab = (otra === "hf" ? t("hfSig") + " · " : "") + (typeof x.n === "number" ? t("tema", { n: x.n }) : x.n) + " · " + x.tit;
-      var a = T && T[x.k] ? btn({ go: "teoria", arg: x.k, label: lab }) : '<a class="itin-lnk" href="' + esc(url + x.k) + '" target="_blank" rel="noopener">' + esc(lab) + ' ↗</a>';
+      /* (27-12-2026) «ir»: el apartado al que lleva el puente cuando no está en la entrada «k» (que sigue siendo la clave del cuestionario previo) */
+      var a = T && T[x.k] ? btn({ go: "teoria", arg: x.ir || x.k, label: lab }) : '<a class="itin-lnk" href="' + esc(url + (x.ir || x.k)) + '" target="_blank" rel="noopener">' + esc(lab) + ' ↗</a>';
       /* (01-11, sesión 110) cuestionario de conocimientos previos del puente (previosview.js, solo si existe) */
       var pv = window.Previos ? window.Previos.botonPuente(subject === "fil" ? key + "|" + x.k : x.k + "|" + key) : "";
       return '<div class="fin-puente">' + a + '<p>' + esc(x.txt) + '</p>' + pv + '</div>'; }).join("") + '</div>';
   }
   /* (24-10) ampliación de 1.º (actividades_74): enlaces del final del tema a sus apartados nuevos */
   var AMPLIACION_FIL = {
-    "fil-t2": [["#teoria/fil-t2/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas", "De emoties: het lichaam dat waardeert"], ["#teoria/fil-t2/cultura-identidad-y-diversidad", "Van attitudes tot beleid: vijf modellen van samenleven"]],
+    "fil-t2": [["#teoria/fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas", "De emoties: het lichaam dat waardeert"], ["#teoria/fil-t2-ampliacion/cultura-identidad-y-diversidad", "Van attitudes tot beleid: vijf modellen van samenleven"]],
     "fil-t3": [["#teoria/fil-t3/1", "Kunnen we vertrouwen op wat we waarnemen en ons herinneren?"], ["#teoria/fil-t3/5", "Post-truth, nader bekeken"], ["#teoria/fil-t3/7", "Wie heeft aan wetenschap kunnen doen: barrières met een datum"], ["#teoria/fil-t3/7", "Het Matilda-effect"]],
     "fil-metafisica": [["#teoria/fil-metafisica/5", "Kunstmatige intelligentie, onderwerp van filosofisch onderzoek"]],
     "fil-t4": [["#teoria/fil-t4/12", "Waarom we slecht redeneren: cognitieve biases"]],
@@ -815,7 +816,8 @@
   }
   /* (11-11) el rastro también se rehace al cambiar de tema dentro de #teoria (por la dirección, el buscador o un enlace
      del texto): esos cambios llaman a loadTheory sin pasar por show(), y la miga se quedaba con el tema anterior */
-  function teoriaCambia(k){ renderTeoria(k); var v = document.getElementById("teoria"); if (v && v.classList.contains("active")) crumbs("teoria"); }
+  function teoriaCambia(k){ renderTeoria(G("theoryKey") != null ? G("theoryKey") : k);   /* (27-12-2026) el tema que se ha abierto: k puede ser «tema/apartado» o una dirección que se reenvía a otra entrada */
+    var v = document.getElementById("teoria"); if (v && v.classList.contains("active")) crumbs("teoria"); }
   wrap("loadTheory", teoriaCambia); wrap("loadDeck", renderDeck); wrap("loadQuiz", renderQuiz); wrap("loadClase", renderClase);
 
   /* ---------- itinerario PAU (Historia de la Filosofía) ---------- */
@@ -867,6 +869,7 @@
     /* (25-10, profesor) el apartado 10 de fil-t1 (modelo de examen) y los presocráticos, como exploraciones; «clave/n» = un apartado */
     ["fil-t1", "int", [], ["fil-t1/10", "fil-presocraticos", "fil-utilidad", "fil-t1-lipman", "fil-grandes-preguntas", "fil-montaigne-ensayos", "fil-spinoza-sistema", "fil-comunidades-perseguidos"]],
     ["fil-t2", "ant", [], []],
+    ["fil-t2-ciencias", "ant", [], ["fil-t2-ampliacion"]],   // (27-12-2026) el Tema 2, en dos: la mirada filosófica y las ciencias; lo que había antes, como exploración
     ["fil-t3", "con", ["fil-t3-semmelweis"], ["fil-conciencia-espejo"]],
     ["fil-metafisica", "con", [], []],
     ["fil-t4", "log", [], []],
@@ -885,7 +888,7 @@
       while ((m = re.exec(T[b[0]].html || ""))) {
         var tit = strip(m[1]).replace(/^\s*\d+\.\s*/, ""); a++;
         if (b[3].indexOf(b[0] + "/" + a) >= 0) { aps[b[0] + "/" + a] = tit; continue; }   // apartado que va a «Exploraciones»
-        j++; out += boton(b[0], a, n + "." + j, tit, ga);
+        j++; out += boton(b[0], (T[b[0]].slug || [])[a - 1] || a, n + "." + j, tit, ga);
       }
       b[2].forEach(function(k){ if (!T[k]) return; usadas[k] = 1; j++; out += boton(k, 0, n + "." + j, strip(T[k].title), ga); });
       var exp = b[3].filter(function(k){ if (aps[k]) return true; if (T[k]) { usadas[k] = 1; return true; } return false; }).map(function(k){

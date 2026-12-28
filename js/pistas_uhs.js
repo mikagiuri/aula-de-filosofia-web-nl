@@ -1159,7 +1159,7 @@ const PISTAS = [
    "titulo": "Je weet nu wat een emotie is",
    "parrafos": [
     "Een emotie verbindt lichaam, beleving, beoordeling en neiging tot handelen. James plaatst haar in het lichaam; de stoïcijnen en Nussbaum plaatsen haar in een oordeel. Als ze een oordeel bevat, kan ze worden opgevoed, zoals Aristoteles dacht.",
-    "Je hebt dit uitgewerkt in het onderdeel <a href=\"#teoria/fil-t2/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas\">“Het lichaam en de geest”</a> van Thema 2, bij “De emoties: het lichaam dat waardeert”. Om verder te gaan: “Zijn we natuur of cultuur?”."
+    "Je hebt dit uitgewerkt in het onderdeel <a href=\"#teoria/fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas\">“Het lichaam en de geest”</a> van Thema 2, bij “De emoties: het lichaam dat waardeert”. Om verder te gaan: “Zijn we natuur of cultuur?”."
    ],
    "siguiente": "fil-naturaleza-cultura"
   }
@@ -1457,7 +1457,7 @@ const PISTAS = [
    "parrafos": [
     "De natuur geeft ons vermogens en de cultuur ontwikkelt ze: zonder omgang met anderen, zoals Victor van Aveyron overkwam, komen die vermogens niet tot ontwikkeling.",
     "En omdat het instinct ons niet één vaste manier van leven oplegt, maken we onszelf gaandeweg: Pico noemde dit waardigheid en Ortega geschiedenis. Om verder te gaan: “Zijn we vrij of ligt alles vast?”",
-    "De vijf modellen van samenleven vind je in het onderdeel <a href=\"#teoria/fil-t2/cultura-identidad-y-diversidad\">“Cultuur, identiteit en diversiteit”</a> van Thema 2."
+    "De vijf modellen van samenleven vind je in het onderdeel <a href=\"#teoria/fil-t2-ampliacion/cultura-identidad-y-diversidad\">“Cultuur, identiteit en diversiteit”</a> van Thema 2."
    ],
    "siguiente": "fil-libertad"
   }
