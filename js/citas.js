@@ -824,7 +824,7 @@ const CITAS = [
   "id": "jaspers",
   "img": "media/retratos/citas/jaspers.jpg",
   "sen": "Jaspers zegt dat de filosofie geen voltooide kennis is, maar een weg: het wezenlijke is blijven vragen, omdat elk antwoord nieuwe vragen opent.",
-  "uso": "Om aan het begin van de cursus te presenteren wat filosofie is, of in een betoog over het verschil tussen filosofie en wetenschap."
+  "uso": "Om te presenteren wat filosofie is, of in een betoog over het verschil tussen filosofie en wetenschap."
  },
  {
   "c": "De filosofen hebben de wereld alleen maar verschillend geïnterpreteerd; het komt erop aan haar te veranderen.",

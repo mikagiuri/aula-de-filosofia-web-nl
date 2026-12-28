@@ -306,7 +306,7 @@ const ESQUEMAS_FIL = {
      "a": "Ethiek"
     }
    ],
-   "idea": "Elke tak ontstaat uit een grote vraag. In de cursus: antropologie (Thema 2), kennis (3), logica (4), ethiek (5), politiek (6) en esthetica (7)."
+   "idea": "Elke tak ontstaat uit een grote vraag. Op deze website: antropologie (Thema 2), kennis (3), metafysica (M), logica (4), ethiek (5), politiek (6) en esthetica (7)."
   }
  },
  "FIL-T2-01": {

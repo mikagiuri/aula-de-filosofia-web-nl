@@ -2,7 +2,7 @@
 /* ===== Conocimientos previos (01-11, sesión 110; MUESTRA, solo web local) ===== depende de: previos.js (PREVIOS), theory.js
    Un cuestionario corto por puente sobre lo que el alumnado debería traer del curso anterior. Se abre en una ventana
    superpuesta (<dialog>), así que no desplaza el contenido del tema (regla 4.1 de docs/35). Dos puertas:
-   la caja del puente («Lo volverás a ver en 2.º» / «Ya lo viste en 1.º», itinerario.js) y el índice del tema de destino
+   la caja del puente («En Historia de la Filosofía de 2.º» / «En Filosofía de 1.º», itinerario.js) y el índice del tema de destino
    (theoryview.js). Dos modos: «En clase» (sin pistas, letra grande para proyectar) y «Por mi cuenta» (con pistas
    graduadas y remisión al apartado del curso anterior). El resultado se guarda en este navegador (aula-previos-<clave>). */
 (function(){
@@ -10,13 +10,13 @@
   /* textos de interfaz: cadenas enteras (así los traduce web_i18n/ui/<lang>.json) */
   const TX = {
     titulo: "Voorkennis", boton: "Wat weet je nog? Voorafgaande quiz",
-    toc1: "Voordat je begint: wat weet je nog van het 1e jaar?", toc4: "Voordat je begint: wat weet je nog van 4e jaar ESO?",
-    elige: "Er is een quiz voor elk thema van het vorige schooljaar dat aansluit bij dit thema. Kies er één of doe ze allemaal samen.",
+    toc1: "Voordat je begint: wat weet je nog?", toc4: "Voordat je begint: wat weet je nog?",
+    elige: "Er is een quiz voor elk thema dat aansluit bij dit thema. Kies er één of doe ze allemaal samen.",
     todos: "Allemaal samen", modo: "Hoe gaan jullie het doen?",
     grupo: "In de klas, in groepjes", grupoD: "Zonder hints en met grote letters, om te projecteren. Iedereen antwoordt samen en het wordt meteen gecorrigeerd.",
-    solo: "Zelfstandig, met hints", soloD: "Elke vraag heeft hints één voor één en vertelt je waar je het hebt gezien. Vraag alleen de hints die je nodig hebt.",
+    solo: "Zelfstandig, met hints", soloD: "Elke vraag heeft hints één voor één en vertelt je in welk onderdeel het wordt uitgelegd. Vraag alleen de hints die je nodig hebt.",
     preg: "Vraag {n} van {t}", pista: "Ik heb een hint nodig", otra: "Nog een hint", pistaN: "Hint {n}",
-    donde: "Waar heb ik het gezien?", lovi: "Je hebt het gezien in", noEs: "Dat is niet juist. Vraag een hint of probeer het opnieuw.",
+    donde: "Waar staat de uitleg?", lovi: "De uitleg staat in", noEs: "Dat is niet juist. Vraag een hint of probeer het opnieuw.",
     mostrar: "Toon het antwoord", sig: "Volgende", fin: "Bekijk het resultaat", cerrar: "Sluiten",
     repetir: "Opnieuw beginnen", otroModo: "Van modus wisselen",
     resSolo: "{p} van de {m} punten", resGrupo: "{p} van de {t} meteen goed",

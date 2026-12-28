@@ -5016,7 +5016,7 @@ const PISTAS = [
      "Om te concretiseren: als alleen de gevolgen telden, zou de telling van levens de veroordeling lijken te begunstigen. Maar bijna iedereen voelt dat de rechter dat niet kan doen. De casus werd in 1957 door H. J. McCloskey voorgelegd.",
      "De reden ligt in de structuur van plichtsethieken: hun normen zijn geen <em>doelen</em> die je zo vaak mogelijk moet bereiken, maar <em>grenzen</em> aan wat ieder mag doen. “Straf geen onschuldige” wordt niet beter nageleefd door er één te straffen om andere straffen te voorkomen.",
      "Daaruit volgen drie kenmerken. Het verschil tussen <em>schade toebrengen</em> en <em>die niet voorkomen</em> is belangrijk. Er zijn <em>toestemmingen</em> om voor het eigen leven te zorgen zonder het welzijn van iedereen te moeten maximaliseren.",
-     "En sommigen aanvaarden een <strong>drempel</strong>: bij een catastrofe zou de grens kunnen wijken. Zo is de plichtsethiek niet blind voor de gevolgen: ze zegt dat die niet alles zijn. In het 2e jaar zie je dit verder uitgewerkt tegenover het utilitarisme."
+     "En sommigen aanvaarden een <strong>drempel</strong>: bij een catastrofe zou de grens kunnen wijken. Zo is de plichtsethiek niet blind voor de gevolgen: ze zegt dat die niet alles zijn. Op de website van het 2e jaar is dit verder uitgewerkt tegenover het utilitarisme."
     ],
     "comprobacion": {
      "pregunta": "Voor een plichtsethiek, wat is de norm “straf geen onschuldige”?",

@@ -27,7 +27,7 @@
     nTarjetas: "{n} kaarten", nPreguntas: "{n} vragen", anterior: "Vorige thema", siguienteTema: "Volgende thema", anexos: "Verkenningen", epoca: "Het tijdvak", epocaDe: "Tijdperk: {e}", volverTema: "Terug naar het thema",
     blEstudiar: "Studeren", blPau: "Voorbereiden op de PAU", blPensar: "Denken en schrijven", blAmpliar: "Uitbreiden", pauBadge: "PAU-tekst",
     cronogramas: "Tijdschema’s", disertaciones: "Betogen", comparativas: "Vergelijkingen", polemicas: "Polemieken", comunidades: "Gemeenschappen",
-    puenteFil: "Je komt het in het 2e jaar weer tegen.", puenteHf: "Je hebt het al in het 1e jaar gezien.", hfSig: "HF",
+    puenteFil: "In Geschiedenis van de filosofie (2e jaar)", puenteHf: "In Filosofie (1e jaar)", hfSig: "HF",
     otraWebHf: "(op de website van het 2e jaar, in het Engels)", otraWebFil: "(op de website van het 1e jaar)",   // (02-11, P-118) enlaces que salen a la otra web
     antes: "Voordat je begint: {n} begrippen",   // (02-11, P-107)
     perseguidos: "Vervolgden", duelo: "Duel van redenen", juegos: "Spellen", logica: "Logica-hoek", masFondo: "Meer diepgang in dit thema",
@@ -160,7 +160,7 @@
   function unidadesDe(tema){
     var C = G("CURSO"); if (!coll("CLASES_IDX") || !Array.isArray(C) || !view("clases")) return [];
     return C.filter(function(u){ return CLASES_TEMA[u.unidad] === tema && u.sesiones && u.sesiones.length; })
-      .map(function(u){ return { go: "clases", arg: sid(u.sesiones[0].n), label: t("unidad", { n: u.unidad }) + " · " + strip(String(u.titulo).replace(/\*\*/g, "")) }; });
+      .map(function(u){ return { go: "clases", arg: sid(u.sesiones[0].n), label: strip(String(u.titulo).replace(/\*\*/g, "")) }; });   /* sin número de unidad: el alumnado no los ve (orden del 05-12) y «Clases» va por temas */
   }
   function items(go_, subject, tema){ return keysOf(go_, subject, tema).map(function(k){ return { go: go_, arg: k, label: labelOf(go_, k), size: sizeOf(go_, k) }; }); }
   function dilemasDe(teoriaKeys){
@@ -371,262 +371,262 @@
   /* (25-10) remapeo de los puentes sobre la teoría nueva de 1.º (los 94 de la opción A, aprobada por el profesor): borrador de Ollama revisable; textos en ui/<lang>.json. Ver 1_vivo/encargos/puentes_remapeo_2026-10-25 */
   var PUENTES = {
     "fil-t1": [
-      {"k":"hf-historicidad","n":1,"tit":"Historiciteit en universaliteit van de filosofie","txt":"In het 1e jaar heb je gezien dat filosofie een vorm van kennis is die vragen stelt over algemene kwesties."},
-      {"k":"hf-mito","n":3,"tit":"Het ontstaan van de filosofie: van mythe tot logos","txt":"In het 1e jaar heb je gezien dat filosofie ontstaat als de overgang van mythe naar logos."},
-      {"k":"hf-preso","n":4,"tit":"Het probleem van de werkelijkheid bij de presocraten","txt":"In het 1e jaar heb je gezien dat de eerste filosofen rationele verklaringen van de natuur zochten."},
-      {"k":"hf-platon","n":6,"tit":"Plato: de Ideeënleer en de Staat","txt":"In het 1e jaar heb je gezien dat er verschillende soorten kennis zijn en dat ze niet allemaal evenveel waard zijn."},
-      {"k":"hf-metodos","n":2,"tit":"De methoden van de filosofie","txt":"In het 1e jaar heb je gezien dat filosofische kennis rationeel, kritisch en beargumenteerd is."},
-      {"k":"hf-ilustracion","n":18,"tit":"Het verlichtingsproject: vermogen en grenzen van de rede","txt":"In het 1e jaar heb je gezien dat filosofie dogmatisme verwerpt en overtuigingen onderzoekt."},
-      {"k":"hf-kant","n":19,"tit":"De kritische filosofie van Kant en het probleem van de metafysica","txt":"In het 1e jaar heb je gezien dat filosofie wordt onderverdeeld in takken op basis van haar vragen."},
-      {"k":"hf-metafisica","n":15,"tit":"Het moderne metafysische debat: dualisme en materialisme","txt":"In het 1e jaar heb je gezien dat metafysica de werkelijkheid en het zijn bestudeert."},
-      {"k":"hf-etica-deber","n":20,"tit":"Geluksethiek en plichtsethiek: Kant tegenover het utilitarisme","txt":"In het 1e jaar heb je gezien dat ethiek een praktische tak van de filosofie is."},
-      {"k":"hf-analitica","n":24,"tit":"De analytische filosofie: Wittgenstein en de linguistic turn","txt":"In het 1e jaar heb je gezien dat filosofie in dialoog is met de wetenschap en zich bezighoudt met haar fundamenten."},
-      {"k":"hf-modernidad","n":13,"tit":"De geboorte van de moderniteit: renaissance, protestantisme en de wetenschappelijke revolutie","txt":"In het 1e jaar heb je gezien dat wetenschap toetsbare deelgebieden bestudeert en filosofie naar fundamenten vraagt."},
-      {"k":"hf-siglo21","n":27,"tit":"De huidige samenleving: uitdagingen van de 21e eeuw","txt":"In het 1e jaar heb je gezien dat filosofie kritische, oriënterende en analyserende functies vervult."}
+      {"k":"hf-historicidad","n":1,"tit":"Historiciteit en universaliteit van de filosofie","txt":"Filosofie is een vorm van kennis die vragen stelt over algemene kwesties."},
+      {"k":"hf-mito","n":3,"tit":"Het ontstaan van de filosofie: van mythe tot logos","txt":"Filosofie ontstaat als de overgang van mythe naar logos."},
+      {"k":"hf-preso","n":4,"tit":"Het probleem van de werkelijkheid bij de presocraten","txt":"De eerste filosofen zochten rationele verklaringen van de natuur."},
+      {"k":"hf-platon","n":6,"tit":"Plato: de Ideeënleer en de Staat","txt":"Er zijn verschillende soorten kennis en ze zijn niet allemaal evenveel waard."},
+      {"k":"hf-metodos","n":2,"tit":"De methoden van de filosofie","txt":"Filosofische kennis is rationeel, kritisch en beargumenteerd."},
+      {"k":"hf-ilustracion","n":18,"tit":"Het verlichtingsproject: vermogen en grenzen van de rede","txt":"Filosofie verwerpt dogmatisme en onderzoekt overtuigingen."},
+      {"k":"hf-kant","n":19,"tit":"De kritische filosofie van Kant en het probleem van de metafysica","txt":"Filosofie wordt onderverdeeld in takken op basis van haar vragen."},
+      {"k":"hf-metafisica","n":15,"tit":"Het moderne metafysische debat: dualisme en materialisme","txt":"Metafysica bestudeert de werkelijkheid en het zijn."},
+      {"k":"hf-etica-deber","n":20,"tit":"Geluksethiek en plichtsethiek: Kant tegenover het utilitarisme","txt":"Ethiek is een praktische tak van de filosofie."},
+      {"k":"hf-analitica","n":24,"tit":"De analytische filosofie: Wittgenstein en de linguistic turn","txt":"Filosofie is in dialoog met de wetenschap en houdt zich bezig met haar fundamenten."},
+      {"k":"hf-modernidad","n":13,"tit":"De geboorte van de moderniteit: renaissance, protestantisme en de wetenschappelijke revolutie","txt":"Wetenschap bestudeert toetsbare deelgebieden en filosofie vraagt naar fundamenten."},
+      {"k":"hf-siglo21","n":27,"tit":"De huidige samenleving: uitdagingen van de 21e eeuw","txt":"Filosofie vervult kritische, oriënterende en analyserende functies."}
     ],
     "hf-historicidad": [
-      {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"Je hebt in het 1e jaar al gezien wat filosofie is; hier onderscheid je de historiciteit en universaliteit ervan."},
-      {"k":"fil-t2","n":2,"tit":"De mens: de filosofische blik","txt":"Je hebt in het 1e jaar al de vraag naar de mens gezien; hier behandel je die als een universele vraag die in elke context terugkeert."},
-      {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Je hebt in het 1e jaar al gezien dat de vraag wat er bestaat onvermijdelijk is; hier zie je hoe die vraag historisch terugkeert."},
-      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Je hebt in het 1e jaar al de vraag naar het goede leven gezien; hier zie je waarom die in verschillende contexten terugkeert."}
+      {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"Wat filosofie is; hier onderscheid je de historiciteit en universaliteit ervan."},
+      {"k":"fil-t2","n":2,"tit":"De mens: de filosofische blik","txt":"De vraag naar de mens; hier behandel je die als een universele vraag die in elke context terugkeert."},
+      {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"De vraag wat er bestaat is onvermijdelijk; hier zie je hoe die vraag historisch terugkeert."},
+      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"De vraag naar het goede leven; hier zie je waarom die in verschillende contexten terugkeert."}
     ],
     "hf-mito": [
-      {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"Je hebt in het 1e jaar al de overgang van mythe naar logos gezien; hier bestudeer je de historische voorwaarden en spanningen ervan."},
-      {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"Je hebt in het 1e jaar al de verwantschap tussen wetenschap en filosofie gezien; hier volg je die in de overgang van mythe naar logos."}
+      {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"De overgang van mythe naar logos; hier bestudeer je de historische voorwaarden en spanningen ervan."},
+      {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"De verwantschap tussen wetenschap en filosofie; hier volg je die in de overgang van mythe naar logos."}
     ],
     "hf-preso": [
-      {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"Je hebt in het 1e jaar al de rationele oorsprong van de filosofie gezien; hier concretiseer je die zoektocht in het probleem van de physis en de arché."},
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-problema-de-la-identidad-personal","n":2,"tit":"Ter verdieping: lichaam en geest, cultuur, identiteit en zin","txt":"Je hebt in het 1e jaar al het raadsel van de identiteit gezien; hier verbind je dat met het presocratische probleem van de verandering."},
-      {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Je hebt in het 1e jaar al de tegenstelling schijn/werkelijkheid gezien; hier plaats je die in het presocratische probleem van het zijn."},
-      {"k":"fil-t7","n":7,"tit":"Wat is kunst? (Esthetica)","txt":"Je hebt in het 1e jaar al de schoonheid als getal gezien; hier herneem je de pythagoreeërs als filosofen van de physis."}
+      {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"De rationele oorsprong van de filosofie; hier concretiseer je die zoektocht in het probleem van de physis en de arché."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-problema-de-la-identidad-personal","n":2,"tit":"Ter verdieping: lichaam en geest, cultuur, identiteit en zin","txt":"Het raadsel van de identiteit; hier verbind je dat met het presocratische probleem van de verandering."},
+      {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"De tegenstelling schijn/werkelijkheid; hier plaats je die in het presocratische probleem van het zijn."},
+      {"k":"fil-t7","n":7,"tit":"Wat is kunst? (Esthetica)","txt":"De schoonheid als getal; hier herneem je de pythagoreeërs als filosofen van de physis."}
     ],
     "hf-platon": [
-      {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"Je hebt in het 1e jaar al de soorten kennis gezien; hier onderscheid je mening en ware kennis bij Plato."},
-      {"k":"fil-t2","n":2,"tit":"De mens: de filosofische blik","txt":"Je zag in 1e jaar al de scheiding lichaam-ziel; hier fundeert Plato die in zijn Ideeënleer."},
-      {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"Je zag in 1e jaar al de spanning zintuigen/rede; hier leg je die uit vanuit Plato’s Ideeënleer."},
-      {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Je zag in 1e jaar al de argwaan over de zintuigen; hier vormt Plato die om tot Ideeënleer."},
-      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Je zag in 1e jaar al het moreel objectivisme; hier geeft Plato daar zijn metafysische grondslag aan."},
-      {"k":"fil-t6","n":6,"tit":"Het leven in de samenleving (politieke filosofie)","txt":"Je zag in 1e jaar al de Republiek als rechtvaardige stad; hier leer je haar fundament kennen: de wereld van de Ideeën."},
-      {"k":"fil-t7","n":7,"tit":"Wat is kunst? (Esthetica)","txt":"Je zag in 1e jaar al dat schoonheid als iets objectiefs kon worden opgevat; hier verheft Plato die tot Idee."}
+      {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"De soorten kennis; hier onderscheid je mening en ware kennis bij Plato."},
+      {"k":"fil-t2","n":2,"tit":"De mens: de filosofische blik","txt":"De scheiding lichaam-ziel; hier fundeert Plato die in zijn Ideeënleer."},
+      {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"De spanning zintuigen/rede; hier leg je die uit vanuit Plato’s Ideeënleer."},
+      {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"De argwaan over de zintuigen; hier vormt Plato die om tot Ideeënleer."},
+      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Het moreel objectivisme; hier geeft Plato daar zijn metafysische grondslag aan."},
+      {"k":"fil-t6","n":6,"tit":"Het leven in de samenleving (politieke filosofie)","txt":"De Republiek als rechtvaardige stad; hier leer je haar fundament kennen: de wereld van de Ideeën."},
+      {"k":"fil-t7","n":7,"tit":"Wat is kunst? (Esthetica)","txt":"Schoonheid kan als iets objectiefs worden opgevat; hier verheft Plato die tot Idee."}
     ],
     "hf-metodos": [
-      {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"Je zag in 1e jaar al de kenmerken van filosofische kennis; hier maak je daar methoden van: argument, interpretatie en onderzoek."},
-      {"k":"fil-t4","n":4,"tit":"Logica en argumentatie","txt":"Je zag in 1e jaar al dat Aristoteles de logica stichtte; hier plaats je die methode binnen het geheel van de filosofie."}
+      {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"De kenmerken van filosofische kennis; hier maak je daar methoden van: argument, interpretatie en onderzoek."},
+      {"k":"fil-t4","n":4,"tit":"Logica en argumentatie","txt":"Aristoteles stichtte de logica; hier plaats je die methode binnen het geheel van de filosofie."}
     ],
     "hf-ilustracion": [
-      {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"Je zag in 1e jaar al de kritische houding; hier maakt de Verlichting die tot een publiek project van de rede."},
-      {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"Je zag in 1e jaar al het idee om je niet te laten misleiden; hier ontwikkel je dat als verlicht motto van het sapere aude."},
-      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Je zag in 1e jaar al de morele autonomie; hier plaats je die in het project van de Verlichting."},
-      {"k":"fil-t6","n":6,"tit":"Het leven in de samenleving (politieke filosofie)","txt":"Je zag in 1e jaar al de feministische golven; hier eist de eerste golf haar deel van de verlichte rede op."}
+      {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"De kritische houding; hier maakt de Verlichting die tot een publiek project van de rede."},
+      {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"Het idee om je niet te laten misleiden; hier ontwikkel je dat als verlicht motto van het sapere aude."},
+      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"De morele autonomie; hier plaats je die in het project van de Verlichting."},
+      {"k":"fil-t6","n":6,"tit":"Het leven in de samenleving (politieke filosofie)","txt":"De feministische golven; hier eist de eerste golf haar deel van de verlichte rede op."}
     ],
     "hf-kant": [
-      {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"Je zag in 1e jaar al de takken van de filosofie; hier organiseert Kant die in zijn vier vragen en onderzoekt hij de metafysica."},
-      {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"Je zag in 1e jaar al de vraag “wat kunnen we kennen?”; hier bestudeer je die als Kants kritische project."},
-      {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Je zag in 1e jaar al wat metafysica is; hier onderzoekt Kant waarom het geen wetenschappelijke kennis kan zijn."},
-      {"k":"fil-t7","n":7,"tit":"Wat is kunst? (Esthetica)","txt":"Je zag in 1e jaar al de esthetische Kant; hier plaats je die in zijn kritiek van de rede."}
+      {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"De takken van de filosofie; hier organiseert Kant die in zijn vier vragen en onderzoekt hij de metafysica."},
+      {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"De vraag “wat kunnen we kennen?”; hier bestudeer je die als Kants kritische project."},
+      {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Wat metafysica is; hier onderzoekt Kant waarom het geen wetenschappelijke kennis kan zijn."},
+      {"k":"fil-t7","n":7,"tit":"Wat is kunst? (Esthetica)","txt":"De esthetische Kant; hier plaats je die in zijn kritiek van de rede."}
     ],
     "hf-metafisica": [
-      {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"Je zag in 1e jaar al wat metafysica is; hier stap je in het moderne debat tussen dualisme en materialisme."},
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas","n":2,"tit":"Ter verdieping: lichaam en geest, cultuur, identiteit en zin","txt":"Je zag in 1e jaar al de tegenstelling dualisme/monisme; hier plaats je die in de moderne metafysica."},
-      {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Je zag in 1e jaar al de soorten werkelijkheid; hier zie je het moderne debat tussen dualisme en materialisme."}
+      {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"Wat metafysica is; hier stap je in het moderne debat tussen dualisme en materialisme."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas","n":2,"tit":"Ter verdieping: lichaam en geest, cultuur, identiteit en zin","txt":"De tegenstelling dualisme/monisme; hier plaats je die in de moderne metafysica."},
+      {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"De soorten werkelijkheid; hier zie je het moderne debat tussen dualisme en materialisme."}
     ],
     "hf-etica-deber": [
-      {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"Je zag in 1e jaar al dat ethiek een tak is; hier onderscheid je geluksethiek en plichtsethiek."},
-      {"k":"fil-t2","n":2,"tit":"De mens: de filosofische blik","txt":"Je zag in 1e jaar al het idee van persoon; hier fundeert Kant die als doel op zichzelf en waardigheid."},
-      {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Je zag in 1e jaar al het probleem van de vrijheid; hier eist Kant die voor de plichtsethiek."},
-      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Je zag in 1e jaar al de kantiaanse autonomie; hier integreer je die in de plichtsethiek."}
+      {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"Ethiek is een tak van de filosofie; hier onderscheid je geluksethiek en plichtsethiek."},
+      {"k":"fil-t2","n":2,"tit":"De mens: de filosofische blik","txt":"Het idee van persoon; hier fundeert Kant die als doel op zichzelf en waardigheid."},
+      {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Het probleem van de vrijheid; hier eist Kant die voor de plichtsethiek."},
+      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"De kantiaanse autonomie; hier integreer je die in de plichtsethiek."}
     ],
     "hf-analitica": [
-      {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"Je zag in 1e jaar al de relatie tussen filosofie en wetenschap; hier bestudeer je de wetenschapsfilosofie en de linguïstische wending."},
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/conciencia-lenguaje-y-persona","n":2,"tit":"Ter verdieping: lichaam en geest, cultuur, identiteit en zin","txt":"Je zag in 1e jaar al dat taal de persoon definieert; hier bestudeer je hoe taal de wereld ordent."},
-      {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"Je zag in 1e jaar al de waarheid van oordelen; hier analyseer je die vanuit taal en logica."},
-      {"k":"fil-t4","n":4,"tit":"Logica en argumentatie","txt":"Je zag in 1e jaar al de logica van Frege en Russell; hier begrijp je waarom Russell de wereld in woorden wilde ordenen."},
-      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Je zag in 1e jaar al het emotivisme van Ayer; hier plaats je dat in de analytische filosofie."},
-      {"k":"fil-t7","n":7,"tit":"Wat is kunst? (Esthetica)","txt":"Je zag in 1e jaar al het probleem om kunst te definiëren; hier herdenk je dat met Wittgenstein en familiegelijkenissen."}
+      {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"De relatie tussen filosofie en wetenschap; hier bestudeer je de wetenschapsfilosofie en de linguïstische wending."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/conciencia-lenguaje-y-persona","n":2,"tit":"Ter verdieping: lichaam en geest, cultuur, identiteit en zin","txt":"Taal definieert de persoon; hier bestudeer je hoe taal de wereld ordent."},
+      {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"De waarheid van oordelen; hier analyseer je die vanuit taal en logica."},
+      {"k":"fil-t4","n":4,"tit":"Logica en argumentatie","txt":"De logica van Frege en Russell; hier begrijp je waarom Russell de wereld in woorden wilde ordenen."},
+      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Het emotivisme van Ayer; hier plaats je dat in de analytische filosofie."},
+      {"k":"fil-t7","n":7,"tit":"Wat is kunst? (Esthetica)","txt":"Het probleem om kunst te definiëren; hier herdenk je dat met Wittgenstein en familiegelijkenissen."}
     ],
     "hf-modernidad": [
-      {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"Je zag in 1e jaar al de dialoog filosofie-wetenschap; hier dwingt de wetenschappelijke revolutie tot het herdefiniëren van moderne kennis."},
-      {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"Je zag in 1e jaar al de wetenschappelijke kennis; hier plaats je die in de moderne wetenschappelijke revolutie."}
+      {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"De dialoog filosofie-wetenschap; hier dwingt de wetenschappelijke revolutie tot het herdefiniëren van moderne kennis."},
+      {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"De wetenschappelijke kennis; hier plaats je die in de moderne wetenschappelijke revolutie."}
     ],
     "hf-siglo21": [
-      {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"Je zag in 1e jaar al waar filosofie voor dient; hier pas je die functies toe op de uitdagingen van de 21e eeuw."},
-      {"k":"fil-t2","ir":"fil-t2-ciencias/la-socializacion-aprender-a-ser-humano","n":2,"tit":"De mens volgens de wetenschappen: hominisatie en humanisatie","txt":"Je zag in 1e jaar al dat cultuur identiteit en normen opbouwt; hier analyseer je gendernormen en het lichaam als sociale constructies."},
-      {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"Je hebt in het 1e jaar al kennisgemaakt met het probleem van post-truth; hier plaats je het in de uitdagingen van de 21e eeuw."},
-      {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Je hebt in het 1e jaar al kennisgemaakt met het probleem van de kunstmatige geest; hier verbind je het met de uitdagingen van de virtuele wereld en de zorg."},
-      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Je hebt in het 1e jaar al kennisgemaakt met de zorgethiek; hier pas je die toe op de uitdagingen van de 21e eeuw."},
-      {"k":"fil-t6","n":6,"tit":"Het leven in de samenleving (politieke filosofie)","txt":"Je hebt in het 1e jaar al kennisgemaakt met de mondiale uitdagingen; hier worden ze de kaart van problemen van de 21e eeuw."},
-      {"k":"fil-t7","n":7,"tit":"Wat is kunst? (Esthetica)","txt":"Je hebt in het 1e jaar al gezien hoe centraal het beeld staat; hier analyseer je dat als uitdaging van de 21e eeuw."}
+      {"k":"fil-t1","n":1,"tit":"Wat is filosofie?","txt":"Waar filosofie voor dient; hier pas je die functies toe op de uitdagingen van de 21e eeuw."},
+      {"k":"fil-t2","ir":"fil-t2-ciencias/la-socializacion-aprender-a-ser-humano","n":2,"tit":"De mens volgens de wetenschappen: hominisatie en humanisatie","txt":"Cultuur bouwt identiteit en normen op; hier analyseer je gendernormen en het lichaam als sociale constructies."},
+      {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"Het probleem van post-truth; hier plaats je het in de uitdagingen van de 21e eeuw."},
+      {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Het probleem van de kunstmatige geest; hier verbind je het met de uitdagingen van de virtuele wereld en de zorg."},
+      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"De zorgethiek; hier pas je die toe op de uitdagingen van de 21e eeuw."},
+      {"k":"fil-t6","n":6,"tit":"Het leven in de samenleving (politieke filosofie)","txt":"De mondiale uitdagingen; hier worden ze de kaart van problemen van de 21e eeuw."},
+      {"k":"fil-t7","n":7,"tit":"Wat is kunst? (Esthetica)","txt":"Hoe centraal het beeld staat; hier analyseer je dat als uitdaging van de 21e eeuw."}
     ],
     "fil-t2": [
-      {"k":"hf-antropologia","n":7,"tit":"De klassieke antropologie: Socrates, Plato en Aristoteles","txt":"In het 1e jaar heb je gezien dat de mens een raadsel is voor zichzelf."},
-      {"k":"hf-existencialismo","n":25,"tit":"Het existentialisme: Heidegger, Sartre en de Spaanse filosofie","txt":"In het 1e jaar heb je gezien dat alleen de mens zich afvraagt wat hij is."},
-      {"k":"hf-historicidad","n":1,"tit":"Historiciteit en universaliteit van de filosofie","txt":"In het 1e jaar heb je een vraag geopend die niet alleen wetenschappelijk is."},
-      {"k":"hf-sofistas","n":5,"tit":"De Griekse Verlichting: sofisten, Socrates en Aspasia","txt":"In het 1e jaar heb je onderscheiden tussen natuurlijke en culturele kenmerken."},
-      {"k":"hf-politica","n":9,"tit":"De klassieke politiek: Plato en Aristoteles","txt":"In het 1e jaar heb je gezien dat Aristoteles de mens definieert als zôon politikón."},
-      {"k":"hf-siglo21","n":27,"tit":"De huidige samenleving: uitdagingen van de 21e eeuw","txt":"In het 1e jaar heb je gezien dat identiteit binnen een cultuur wordt gevormd."},
-      {"k":"hf-metafisica","n":15,"tit":"Het moderne metafysische debat: dualisme en materialisme","txt":"In het 1e jaar heb je het probleem van lichaam en geest gezien en de dualistische en monistische standpunten."},
-      {"k":"hf-platon","n":6,"tit":"Plato: de Ideeënleer en de Staat","txt":"In het 1e jaar heb je gezien dat het dualisme lichaam en ziel scheidt."},
-      {"k":"hf-racionalismo","n":14,"tit":"Rationalisme en empirisme: Descartes en Hume","txt":"In het 1e jaar heb je zelfbewustzijn en introspectie gezien."},
-      {"k":"hf-analitica","n":24,"tit":"De analytische filosofie: Wittgenstein en de linguistic turn","txt":"In het 1e jaar heb je gezien dat taal een diep menselijke eigenschap is."},
-      {"k":"hf-etica-deber","n":20,"tit":"Geluksethiek en plichtsethiek: Kant tegenover het utilitarisme","txt":"In het 1e jaar heb je het begrip persoon gezien als een bewust wezen met taal."},
-      {"k":"hf-preso","n":4,"tit":"Het probleem van de werkelijkheid bij de presocraten","txt":"In het 1e jaar heb je het probleem van de persoonlijke identiteit gezien met het schip van Theseus."},
-      {"k":"hf-etica","n":8,"tit":"De klassieke ethiek: intellectualisme, deugden en eudaimonia","txt":"In het 1e jaar heb je zin onderscheiden als doel van het leven."},
-      {"k":"hf-helenismo","n":10,"tit":"Het hellenisme: cynisme, stoïcisme, epicurisme en scepticisme","txt":"In het 1e jaar heb je gezien dat er verschillende antwoorden zijn op de vraag naar de zin van het leven."}
+      {"k":"hf-antropologia","n":7,"tit":"De klassieke antropologie: Socrates, Plato en Aristoteles","txt":"De mens is een raadsel voor zichzelf."},
+      {"k":"hf-existencialismo","n":25,"tit":"Het existentialisme: Heidegger, Sartre en de Spaanse filosofie","txt":"Alleen de mens vraagt zich af wat hij is."},
+      {"k":"hf-historicidad","n":1,"tit":"Historiciteit en universaliteit van de filosofie","txt":"De vraag naar de mens, die niet alleen wetenschappelijk is."},
+      {"k":"hf-sofistas","n":5,"tit":"De Griekse Verlichting: sofisten, Socrates en Aspasia","txt":"Het onderscheid tussen natuurlijke en culturele kenmerken."},
+      {"k":"hf-politica","n":9,"tit":"De klassieke politiek: Plato en Aristoteles","txt":"Aristoteles definieert de mens als zôon politikón."},
+      {"k":"hf-siglo21","n":27,"tit":"De huidige samenleving: uitdagingen van de 21e eeuw","txt":"Identiteit wordt binnen een cultuur gevormd."},
+      {"k":"hf-metafisica","n":15,"tit":"Het moderne metafysische debat: dualisme en materialisme","txt":"Het probleem van lichaam en geest en de dualistische en monistische standpunten."},
+      {"k":"hf-platon","n":6,"tit":"Plato: de Ideeënleer en de Staat","txt":"Het dualisme scheidt lichaam en ziel."},
+      {"k":"hf-racionalismo","n":14,"tit":"Rationalisme en empirisme: Descartes en Hume","txt":"Zelfbewustzijn en introspectie."},
+      {"k":"hf-analitica","n":24,"tit":"De analytische filosofie: Wittgenstein en de linguistic turn","txt":"Taal is een diep menselijke eigenschap."},
+      {"k":"hf-etica-deber","n":20,"tit":"Geluksethiek en plichtsethiek: Kant tegenover het utilitarisme","txt":"Het begrip persoon als een bewust wezen met taal."},
+      {"k":"hf-preso","n":4,"tit":"Het probleem van de werkelijkheid bij de presocraten","txt":"Het probleem van de persoonlijke identiteit, met het schip van Theseus."},
+      {"k":"hf-etica","n":8,"tit":"De klassieke ethiek: intellectualisme, deugden en eudaimonia","txt":"Zin als doel van het leven."},
+      {"k":"hf-helenismo","n":10,"tit":"Het hellenisme: cynisme, stoïcisme, epicurisme en scepticisme","txt":"Er zijn verschillende antwoorden op de vraag naar de zin van het leven."}
     ],
     "hf-antropologia": [
-      {"k":"fil-t2","n":2,"tit":"De mens: de filosofische blik","txt":"Je hebt in het 1e jaar al gezien dat de mens zich vragen stelt over zijn eigen wezen; hier maakt Socrates van dat vragen stellen een filosofische methode."},
-      {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Je hebt in het 1e jaar al kennisgemaakt met de Aristotelische substantie; hier gebruik je die om de ziel als vorm van het lichaam te begrijpen."}
+      {"k":"fil-t2","n":2,"tit":"De mens: de filosofische blik","txt":"De mens stelt zich vragen over zijn eigen wezen; hier maakt Socrates van dat vragen stellen een filosofische methode."},
+      {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"De Aristotelische substantie; hier gebruik je die om de ziel als vorm van het lichaam te begrijpen."}
     ],
     "hf-existencialismo": [
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-ser-humano-un-enigma-para-si-mismo","n":2,"tit":"Ter verdieping: lichaam en geest, cultuur, identiteit en zin","txt":"Je hebt in het 1e jaar al gezien dat de mens onderwerp en voorwerp van zijn vraag is; hier gaat het existentialisme uit van die zelfverwijzing."},
-      {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"Je hebt in het 1e jaar al kennisgemaakt met Ortega en het perspectivisme; hier integreer je dat in de Spaanse filosofie van de vitale rede."},
-      {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Je hebt in het 1e jaar al kennisgemaakt met de vraag naar tijd en verandering; hier past Heidegger die toe op het menselijk bestaan."},
-      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Je hebt in het 1e jaar al gezien dat er zonder vrijheid geen moraal is; hier maakt Sartre vrijheid tot de radicale voorwaarde van het bestaan."}
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-ser-humano-un-enigma-para-si-mismo","n":2,"tit":"Ter verdieping: lichaam en geest, cultuur, identiteit en zin","txt":"De mens is onderwerp en voorwerp van zijn vraag; hier gaat het existentialisme uit van die zelfverwijzing."},
+      {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"Ortega en het perspectivisme; hier integreer je dat in de Spaanse filosofie van de vitale rede."},
+      {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"De vraag naar tijd en verandering; hier past Heidegger die toe op het menselijk bestaan."},
+      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Zonder vrijheid is er geen moraal; hier maakt Sartre vrijheid tot de radicale voorwaarde van het bestaan."}
     ],
     "hf-sofistas": [
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/naturaleza-o-cultura-un-animal-biologico-y-cultural","n":2,"tit":"Ter verdieping: lichaam en geest, cultuur, identiteit en zin","txt":"Je hebt in het 1e jaar al kennisgemaakt met de spanning tussen natuur en cultuur; hier formuleren de sofisten die als physis/nomos."},
-      {"k":"fil-t4","n":4,"tit":"Logica en argumentatie","txt":"Je hebt in het 1e jaar al kennisgemaakt met drogredenen; hier zie je waarom Socrates de strijd aanging met de sofisten vanwege hun manipulatieve gebruik van het woord."},
-      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Je hebt in het 1e jaar al kennisgemaakt met het moreel relativisme; hier plaats je het in de *polis* en bij Protagoras."}
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/naturaleza-o-cultura-un-animal-biologico-y-cultural","n":2,"tit":"Ter verdieping: lichaam en geest, cultuur, identiteit en zin","txt":"De spanning tussen natuur en cultuur; hier formuleren de sofisten die als physis/nomos."},
+      {"k":"fil-t4","n":4,"tit":"Logica en argumentatie","txt":"Drogredenen; hier zie je waarom Socrates de strijd aanging met de sofisten vanwege hun manipulatieve gebruik van het woord."},
+      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Het moreel relativisme; hier plaats je het in de *polis* en bij Protagoras."}
     ],
     "hf-politica": [
-      {"k":"fil-t2","n":2,"tit":"De mens: de filosofische blik","txt":"Je hebt in het 1e jaar al kennisgemaakt met de definitie van de mens als politiek dier; hier werk je die uit binnen de klassieke politiek."},
-      {"k":"fil-t4","n":4,"tit":"Logica en argumentatie","txt":"Je hebt in het 1e jaar al geleerd hoe je moet definiëren; hier gebruik je dat hulpmiddel om te begrijpen waarom Aristoteles de mens 'politiek dier' noemt."},
-      {"k":"fil-t6","n":6,"tit":"Het leven in de samenleving (politieke filosofie)","txt":"Je hebt in het 1e jaar al gezien dat de mens een sociaal en politiek dier is; hier onderbouwen Plato en Aristoteles dat met hun teksten."},
-      {"k":"fil-t7","n":7,"tit":"Wat is kunst? (Esthetica)","txt":"Je hebt in het 1e jaar al gezien dat kunst waarden van de *polis* overbrengt; hier zie je hoe Plato dat reguleert in zijn ideale stad."}
+      {"k":"fil-t2","n":2,"tit":"De mens: de filosofische blik","txt":"De definitie van de mens als politiek dier; hier werk je die uit binnen de klassieke politiek."},
+      {"k":"fil-t4","n":4,"tit":"Logica en argumentatie","txt":"De definitie; hier gebruik je dat hulpmiddel om te begrijpen waarom Aristoteles de mens een “politiek dier” noemt."},
+      {"k":"fil-t6","n":6,"tit":"Het leven in de samenleving (politieke filosofie)","txt":"De mens als sociaal en politiek dier; hier onderbouwen Plato en Aristoteles dat met hun teksten."},
+      {"k":"fil-t7","n":7,"tit":"Wat is kunst? (Esthetica)","txt":"Kunst brengt waarden van de *polis* over; hier zie je hoe Plato dat reguleert in zijn ideale stad."}
     ],
     "hf-racionalismo": [
-      {"k":"fil-t2","n":2,"tit":"De mens: de filosofische blik","txt":"Je hebt in het 1e jaar al kennisgemaakt met de innerlijke blik; hier maakt Descartes die tot de eerste zekerheid."},
-      {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"Je hebt in het 1e jaar al kennisgemaakt met het probleem van de bronnen van kennis; hier belichaam je dat in Descartes en Hume."},
-      {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Je hebt in het 1e jaar al kennisgemaakt met het geest-lichaamdualisme; hier bestudeer je dat binnen het cartesiaans rationalisme."},
-      {"k":"fil-t4","n":4,"tit":"Logica en argumentatie","txt":"Je hebt in het 1e jaar al kennisgemaakt met het verschil tussen deductie en inductie; hier maak je daarmee onderscheid tussen rationalisme en empirisme."},
-      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Je zag in het 1e jaar al de emotivistische ethiek van Hume; hier verbind je die met zijn empirisme."},
-      {"k":"fil-t7","n":7,"tit":"Wat is kunst? (Esthetica)","txt":"Je zag in het 1e jaar al de esthetische Hume; hier bestudeer je hem als centrale figuur van het empirisme."}
+      {"k":"fil-t2","n":2,"tit":"De mens: de filosofische blik","txt":"De innerlijke blik; hier maakt Descartes die tot de eerste zekerheid."},
+      {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"Het probleem van de bronnen van kennis; hier belichaam je dat in Descartes en Hume."},
+      {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Het geest-lichaamdualisme; hier bestudeer je dat binnen het cartesiaans rationalisme."},
+      {"k":"fil-t4","n":4,"tit":"Logica en argumentatie","txt":"Het verschil tussen deductie en inductie; hier maak je daarmee onderscheid tussen rationalisme en empirisme."},
+      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"De emotivistische ethiek van Hume; hier verbind je die met zijn empirisme."},
+      {"k":"fil-t7","n":7,"tit":"Wat is kunst? (Esthetica)","txt":"De esthetische Hume; hier bestudeer je hem als centrale figuur van het empirisme."}
     ],
     "hf-etica": [
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-sentido-de-la-existencia","n":2,"tit":"Ter verdieping: lichaam en geest, cultuur, identiteit en zin","txt":"Je zag in het 1e jaar al de vraag naar het doel van het leven; hier beantwoordt Aristoteles die met de eudaimonia."},
-      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Je zag in het 1e jaar al het verschil tussen moraal en ethiek; hier plaats je dat bij de klassieke auteurs."},
-      {"k":"fil-t7","n":7,"tit":"Wat is kunst? (Esthetica)","txt":"Je zag in het 1e jaar al de vormende rol van emoties in de kunst; hier verbind je die met de ethiek van Aristoteles."}
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-sentido-de-la-existencia","n":2,"tit":"Ter verdieping: lichaam en geest, cultuur, identiteit en zin","txt":"De vraag naar het doel van het leven; hier beantwoordt Aristoteles die met de eudaimonia."},
+      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Het verschil tussen moraal en ethiek; hier plaats je dat bij de klassieke auteurs."},
+      {"k":"fil-t7","n":7,"tit":"Wat is kunst? (Esthetica)","txt":"De vormende rol van emoties in de kunst; hier verbind je die met de ethiek van Aristoteles."}
     ],
     "hf-helenismo": [
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-sentido-de-la-existencia","n":2,"tit":"Ter verdieping: lichaam en geest, cultuur, identiteit en zin","txt":"Je zag in het 1e jaar al de antwoorden op de zinvraag; hier vergelijk je de therapieën van de hellenistische scholen."},
-      {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"Je zag in het 1e jaar al het scepticisme als houding; hier bestudeer je het als hellenistische school."},
-      {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Je zag in het 1e jaar al het debat over de vrijheid; hier zie je het bij de hellenistische scholen."},
-      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Je zag in het 1e jaar al de eudaimonistische ethiek; hier zie je de hellenistische ontwikkelingen ervan."}
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-sentido-de-la-existencia","n":2,"tit":"Ter verdieping: lichaam en geest, cultuur, identiteit en zin","txt":"De antwoorden op de zinvraag; hier vergelijk je de therapieën van de hellenistische scholen."},
+      {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"Het scepticisme als houding; hier bestudeer je het als hellenistische school."},
+      {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Het debat over de vrijheid; hier zie je het bij de hellenistische scholen."},
+      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"De eudaimonistische ethiek; hier zie je de hellenistische ontwikkelingen ervan."}
     ],
     "fil-t3": [
-      {"k":"hf-kant","n":19,"tit":"De kritische filosofie van Kant en het probleem van de metafysica","txt":"In het 1e jaar heb je de vraag naar de grenzen van de menselijke kennis geopend."},
-      {"k":"hf-racionalismo","n":14,"tit":"Rationalisme en empirisme: Descartes en Hume","txt":"In het 1e jaar heb je gezien dat zintuigen en rede concurreren als bronnen van kennis."},
-      {"k":"hf-platon","n":6,"tit":"Plato: de Ideeënleer en de Staat","txt":"In het 1e jaar heb je zintuigen en rede onderscheiden als wegen naar kennis."},
-      {"k":"hf-helenismo","n":10,"tit":"Het hellenisme: cynisme, stoïcisme, epicurisme en scepticisme","txt":"In het 1e jaar heb je het scepticisme gezien als houding tegenover kennis."},
-      {"k":"hf-analitica","n":24,"tit":"De analytische filosofie: Wittgenstein en de linguistic turn","txt":"In het 1e jaar heb je de waarheid gezien als eigenschap van onze oordelen."},
-      {"k":"hf-posmodernidad","n":23,"tit":"Nietzsche en de postmoderniteit: Habermas tegenover de breukdenkers","txt":"In het 1e jaar heb je de notie van waarheid en haar criteria onderzocht."},
-      {"k":"hf-siglo21","n":27,"tit":"De huidige samenleving: uitdagingen van de 21e eeuw","txt":"In het 1e jaar heb je gezien hoe post-truth en nepnieuws de overtuiging manipuleren."},
-      {"k":"hf-modernidad","n":13,"tit":"De geboorte van de moderniteit: renaissance, protestantisme en de wetenschappelijke revolutie","txt":"In het 1e jaar heb je de wetenschap gezien als systeem van rationele kennis."},
-      {"k":"hf-existencialismo","n":25,"tit":"Het existentialisme: Heidegger, Sartre en de Spaanse filosofie","txt":"In het 1e jaar heb je het perspectivisme van Ortega gezien en de rol van de representatie."},
-      {"k":"hf-ilustracion","n":18,"tit":"Het verlichtingsproject: vermogen en grenzen van de rede","txt":"In het 1e jaar heb je gezien dat kennis dient om je niet te laten bedriegen."},
-      {"k":"hf-sospecha","n":21,"tit":"De filosofen van de argwaan: Marx, Nietzsche en Freud","txt":"In het 1e jaar heb je geleerd te wantrouwen wat vanzelfsprekend lijkt."},
-      {"k":"hf-mito","n":3,"tit":"Het ontstaan van de filosofie: van mythe tot logos","txt":"In het 1e jaar heb je gezien dat wetenschap en filosofie voortkomen uit dezelfde rationele houding."}
+      {"k":"hf-kant","n":19,"tit":"De kritische filosofie van Kant en het probleem van de metafysica","txt":"De vraag naar de grenzen van de menselijke kennis."},
+      {"k":"hf-racionalismo","n":14,"tit":"Rationalisme en empirisme: Descartes en Hume","txt":"Zintuigen en rede concurreren als bronnen van kennis."},
+      {"k":"hf-platon","n":6,"tit":"Plato: de Ideeënleer en de Staat","txt":"Zintuigen en rede als wegen naar kennis."},
+      {"k":"hf-helenismo","n":10,"tit":"Het hellenisme: cynisme, stoïcisme, epicurisme en scepticisme","txt":"Het scepticisme als houding tegenover kennis."},
+      {"k":"hf-analitica","n":24,"tit":"De analytische filosofie: Wittgenstein en de linguistic turn","txt":"De waarheid als eigenschap van onze oordelen."},
+      {"k":"hf-posmodernidad","n":23,"tit":"Nietzsche en de postmoderniteit: Habermas tegenover de breukdenkers","txt":"De notie van waarheid en haar criteria."},
+      {"k":"hf-siglo21","n":27,"tit":"De huidige samenleving: uitdagingen van de 21e eeuw","txt":"Hoe post-truth en nepnieuws de overtuiging manipuleren."},
+      {"k":"hf-modernidad","n":13,"tit":"De geboorte van de moderniteit: renaissance, protestantisme en de wetenschappelijke revolutie","txt":"De wetenschap als systeem van rationele kennis."},
+      {"k":"hf-existencialismo","n":25,"tit":"Het existentialisme: Heidegger, Sartre en de Spaanse filosofie","txt":"Het perspectivisme van Ortega en de rol van de representatie."},
+      {"k":"hf-ilustracion","n":18,"tit":"Het verlichtingsproject: vermogen en grenzen van de rede","txt":"Kennis dient om je niet te laten bedriegen."},
+      {"k":"hf-sospecha","n":21,"tit":"De filosofen van de argwaan: Marx, Nietzsche en Freud","txt":"Wantrouwen wat vanzelfsprekend lijkt."},
+      {"k":"hf-mito","n":3,"tit":"Het ontstaan van de filosofie: van mythe tot logos","txt":"Wetenschap en filosofie komen voort uit dezelfde rationele houding."}
     ],
     "hf-posmodernidad": [
-      {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"Je zag in het 1e jaar al de kwestie van de waarheid; hier stel je die ter discussie met Nietzsche en de postmoderniteit."},
-      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Je zag in het 1e jaar al de nietzscheaanse achterdocht; hier zie je de postmoderne erfenis ervan."},
-      {"k":"fil-t7","n":7,"tit":"Wat is kunst? (Esthetica)","txt":"Je zag in het 1e jaar al de breuk van Duchamp; hier lees je die als symptoom van de postmoderniteit."}
+      {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"De kwestie van de waarheid; hier stel je die ter discussie met Nietzsche en de postmoderniteit."},
+      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"De nietzscheaanse achterdocht; hier zie je de postmoderne erfenis ervan."},
+      {"k":"fil-t7","n":7,"tit":"Wat is kunst? (Esthetica)","txt":"De breuk van Duchamp; hier lees je die als symptoom van de postmoderniteit."}
     ],
     "hf-sospecha": [
-      {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"Je zag in het 1e jaar al de noodzaak om je niet te laten bedriegen; hier pas je die toe als filosofische achterdocht."},
-      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Je zag in het 1e jaar al de morele achterdocht van Nietzsche; hier vergelijk je die met Marx en Freud."},
-      {"k":"fil-t6","n":6,"tit":"Het leven in de samenleving (politieke filosofie)","txt":"Je zag in het 1e jaar al de marxistische kritiek op het pact tussen ongelijken; hier introduceert Marx de economische achterdocht."},
-      {"k":"fil-t7","n":7,"tit":"Wat is kunst? (Esthetica)","txt":"Je zag in het 1e jaar al dat kunst waarden en belangen overbrengt; hier pas je de filosofische achterdocht toe."}
+      {"k":"fil-t3","n":3,"tit":"Wat kunnen we kennen?","txt":"De noodzaak om je niet te laten bedriegen; hier pas je die toe als filosofische achterdocht."},
+      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"De morele achterdocht van Nietzsche; hier vergelijk je die met Marx en Freud."},
+      {"k":"fil-t6","n":6,"tit":"Het leven in de samenleving (politieke filosofie)","txt":"De marxistische kritiek op het pact tussen ongelijken; hier introduceert Marx de economische achterdocht."},
+      {"k":"fil-t7","n":7,"tit":"Wat is kunst? (Esthetica)","txt":"Kunst brengt waarden en belangen over; hier pas je de filosofische achterdocht toe."}
     ],
     "fil-metafisica": [
-      {"k":"hf-kant","n":19,"tit":"De kritische filosofie van Kant en het probleem van de metafysica","txt":"In het 1e jaar heb je gezien dat de wetenschap de metafysica niet vervangt."},
-      {"k":"hf-historicidad","n":1,"tit":"Historiciteit en universaliteit van de filosofie","txt":"In het 1e jaar heb je de vraag naar de werkelijkheid en het bestaan geopend."},
-      {"k":"hf-preso","n":4,"tit":"Het probleem van de werkelijkheid bij de presocraten","txt":"In het 1e jaar heb je de achterdocht van Parmenides gezien dat de wereld niet is wat ze lijkt."},
-      {"k":"hf-platon","n":6,"tit":"Plato: de Ideeënleer en de Staat","txt":"In het 1e jaar heb je gezien dat het werkelijke misschien niet het schijnbare is."},
-      {"k":"hf-metafisica","n":15,"tit":"Het moderne metafysische debat: dualisme en materialisme","txt":"In het 1e jaar heb je monisme, pluralisme, idealisme en materialisme onderscheiden."},
-      {"k":"hf-antropologia","n":7,"tit":"De klassieke antropologie: Socrates, Plato en Aristoteles","txt":"In het 1e jaar heb je gezien dat de substantie het concrete is, samengesteld uit materie en vorm."},
-      {"k":"hf-medieval","n":11,"tit":"De middeleeuwse filosofie: periodes, methoden en het universaliaprobleem","txt":"In het 1e jaar heb je substantie, essentie en accidenten onderscheiden."},
-      {"k":"hf-fe-razon","n":12,"tit":"Geloof en rede: de assimilatie van de Griekse filosofie en het bestaan van God","txt":"In het 1e jaar heb je essentie en bestaan gescheiden."},
-      {"k":"hf-racionalismo","n":14,"tit":"Rationalisme en empirisme: Descartes en Hume","txt":"In het 1e jaar heb je het dualisme van Descartes gezien en zijn interactieprobleem."},
-      {"k":"hf-siglo21","n":27,"tit":"De huidige samenleving: uitdagingen van de 21e eeuw","txt":"In het 1e jaar heb je gevraagd of een kunstmatige intelligentie zou kunnen denken."},
-      {"k":"hf-existencialismo","n":25,"tit":"Het existentialisme: Heidegger, Sartre en de Spaanse filosofie","txt":"In het 1e jaar heb je gezien dat tijd het probleem van de identiteit aan de orde stelt."},
-      {"k":"hf-helenismo","n":10,"tit":"Het hellenisme: cynisme, stoïcisme, epicurisme en scepticisme","txt":"In het 1e jaar heb je determinisme, libertarisme en compatibilisme onderscheiden."},
-      {"k":"hf-etica-deber","n":20,"tit":"Geluksethiek en plichtsethiek: Kant tegenover het utilitarisme","txt":"In het 1e jaar heb je gezien dat het zonder vrijheid geen zin zou hebben om te beschuldigen of te feliciteren."}
+      {"k":"hf-kant","n":19,"tit":"De kritische filosofie van Kant en het probleem van de metafysica","txt":"De wetenschap vervangt de metafysica niet."},
+      {"k":"hf-historicidad","n":1,"tit":"Historiciteit en universaliteit van de filosofie","txt":"De vraag naar de werkelijkheid en het bestaan."},
+      {"k":"hf-preso","n":4,"tit":"Het probleem van de werkelijkheid bij de presocraten","txt":"De achterdocht van Parmenides dat de wereld niet is wat ze lijkt."},
+      {"k":"hf-platon","n":6,"tit":"Plato: de Ideeënleer en de Staat","txt":"Het werkelijke is misschien niet het schijnbare."},
+      {"k":"hf-metafisica","n":15,"tit":"Het moderne metafysische debat: dualisme en materialisme","txt":"Monisme, pluralisme, idealisme en materialisme."},
+      {"k":"hf-antropologia","n":7,"tit":"De klassieke antropologie: Socrates, Plato en Aristoteles","txt":"De substantie is het concrete, samengesteld uit materie en vorm."},
+      {"k":"hf-medieval","n":11,"tit":"De middeleeuwse filosofie: periodes, methoden en het universaliaprobleem","txt":"Substantie, essentie en accidenten."},
+      {"k":"hf-fe-razon","n":12,"tit":"Geloof en rede: de assimilatie van de Griekse filosofie en het bestaan van God","txt":"Het onderscheid tussen essentie en bestaan."},
+      {"k":"hf-racionalismo","n":14,"tit":"Rationalisme en empirisme: Descartes en Hume","txt":"Het dualisme van Descartes en zijn interactieprobleem."},
+      {"k":"hf-siglo21","n":27,"tit":"De huidige samenleving: uitdagingen van de 21e eeuw","txt":"De vraag of een kunstmatige intelligentie zou kunnen denken."},
+      {"k":"hf-existencialismo","n":25,"tit":"Het existentialisme: Heidegger, Sartre en de Spaanse filosofie","txt":"Tijd stelt het probleem van de identiteit aan de orde."},
+      {"k":"hf-helenismo","n":10,"tit":"Het hellenisme: cynisme, stoïcisme, epicurisme en scepticisme","txt":"Determinisme, libertarisme en compatibilisme."},
+      {"k":"hf-etica-deber","n":20,"tit":"Geluksethiek en plichtsethiek: Kant tegenover het utilitarisme","txt":"Zonder vrijheid zou het geen zin hebben om te beschuldigen of te feliciteren."}
     ],
     "hf-medieval": [
-      {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Je zag in het 1e jaar al wat een essentie is; hier zie je het middeleeuwse debat over of die buiten de geest bestaat."},
-      {"k":"fil-t4","n":4,"tit":"Logica en argumentatie","txt":"In het 1e jaar heb je de proposities A, E, I, O gezien; hier vraag je je af of hun universele termen werkelijk bestaan."}
+      {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Wat een essentie is; hier zie je het middeleeuwse debat over of die buiten de geest bestaat."},
+      {"k":"fil-t4","n":4,"tit":"Logica en argumentatie","txt":"De proposities A, E, I, O; hier vraag je je af of hun universele termen werkelijk bestaan."}
     ],
     "hf-fe-razon": [
-      {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"In het 1e jaar heb je het onderscheid tussen wezen en bestaan gezien; hier gebruikt Thomas het om over God te spreken."},
-      {"k":"fil-t4","n":4,"tit":"Logica en argumentatie","txt":"In het 1e jaar heb je het scheermes van Ockham gezien; hier verbind je het met het denken van Willem van Ockham en zijn idee over geloof en rede."}
+      {"k":"fil-metafisica","n":"M","tit":"De werkelijkheid: wat is er en hoe is het? (metafysica)","txt":"Het onderscheid tussen wezen en bestaan; hier gebruikt Thomas het om over God te spreken."},
+      {"k":"fil-t4","n":4,"tit":"Logica en argumentatie","txt":"Het scheermes van Ockham; hier verbind je het met het denken van Willem van Ockham en zijn idee over geloof en rede."}
     ],
     "fil-t4": [
-      {"k":"hf-metodos","n":2,"tit":"De methoden van de filosofie","txt":"In het 1e jaar heb je gezien dat de logica bij Aristoteles ontstaat als studie van de vorm van het redeneren."},
-      {"k":"hf-racionalismo","n":14,"tit":"Rationalisme en empirisme: Descartes en Hume","txt":"In het 1e jaar heb je gezien dat deductie de conclusie garandeert en inductie deze slechts waarschijnlijk maakt."},
-      {"k":"hf-analitica","n":24,"tit":"De analytische filosofie: Wittgenstein en de linguistic turn","txt":"In het 1e jaar heb je gezien dat Frege en Russell de formele logica hebben ontwikkeld die de basis vormt voor de informatica en de analytische filosofie."},
-      {"k":"hf-medieval","n":11,"tit":"De middeleeuwse filosofie: periodes, methoden en het universaliaprobleem","txt":"In het 1e jaar heb je gezien dat categorische proposities over alle of sommige S gaan."},
-      {"k":"hf-sofistas","n":5,"tit":"De Griekse Verlichting: sofisten, Socrates en Aspasia","txt":"In het 1e jaar heb je gezien dat het herkennen van drogredenen je beschermt tegen bedrog en manipulatie."},
-      {"k":"hf-fe-razon","n":12,"tit":"Geloof en rede: de assimilatie van de Griekse filosofie en het bestaan van God","txt":"In het 1e jaar heb je gezien dat het scheermes van Ockham vraagt om niet zonder noodzaak veronderstellingen te vermenigvuldigen."},
-      {"k":"hf-politica","n":9,"tit":"De klassieke politiek: Plato en Aristoteles","txt":"In het 1e jaar heb je gezien dat een goede definitie een nabij geslacht en een specifiek verschil combineert."}
+      {"k":"hf-metodos","n":2,"tit":"De methoden van de filosofie","txt":"De logica ontstaat bij Aristoteles als studie van de vorm van het redeneren."},
+      {"k":"hf-racionalismo","n":14,"tit":"Rationalisme en empirisme: Descartes en Hume","txt":"Deductie garandeert de conclusie en inductie maakt deze slechts waarschijnlijk."},
+      {"k":"hf-analitica","n":24,"tit":"De analytische filosofie: Wittgenstein en de linguistic turn","txt":"Frege en Russell hebben de formele logica ontwikkeld die de basis vormt voor de informatica en de analytische filosofie."},
+      {"k":"hf-medieval","n":11,"tit":"De middeleeuwse filosofie: periodes, methoden en het universaliaprobleem","txt":"Categorische proposities gaan over alle of sommige S."},
+      {"k":"hf-sofistas","n":5,"tit":"De Griekse Verlichting: sofisten, Socrates en Aspasia","txt":"Het herkennen van drogredenen beschermt je tegen bedrog en manipulatie."},
+      {"k":"hf-fe-razon","n":12,"tit":"Geloof en rede: de assimilatie van de Griekse filosofie en het bestaan van God","txt":"Het scheermes van Ockham vraagt om niet zonder noodzaak veronderstellingen te vermenigvuldigen."},
+      {"k":"hf-politica","n":9,"tit":"De klassieke politiek: Plato en Aristoteles","txt":"Een goede definitie combineert een nabij geslacht en een specifiek verschil."}
     ],
     "fil-t5": [
-      {"k":"hf-etica","n":8,"tit":"De klassieke ethiek: intellectualisme, deugden en eudaimonia","txt":"In het 1e jaar heb je moraal en ethiek onderscheiden en de vraag naar het goede leven geopend."},
-      {"k":"hf-historicidad","n":1,"tit":"Historiciteit en universaliteit van de filosofie","txt":"In het 1e jaar heb je de vraag naar het goede leven als ethisch probleem aan de orde gesteld."},
-      {"k":"hf-etica-deber","n":20,"tit":"Geluksethiek en plichtsethiek: Kant tegenover het utilitarisme","txt":"In het 1e jaar heb je gezien dat moraal vrijheid veronderstelt en dat Kant autonomie tegenover heteronomie stelt."},
-      {"k":"hf-existencialismo","n":25,"tit":"Het existentialisme: Heidegger, Sartre en de Spaanse filosofie","txt":"In het 1e jaar heb je vrijheid en morele verantwoordelijkheid met elkaar verbonden."},
-      {"k":"hf-helenismo","n":10,"tit":"Het hellenisme: cynisme, stoïcisme, epicurisme en scepticisme","txt":"In het 1e jaar heb je de materiële ethieken bestudeerd die het geluk nastreven."},
-      {"k":"hf-ilustracion","n":18,"tit":"Het verlichtingsproject: vermogen en grenzen van de rede","txt":"In het 1e jaar heb je autonomie en heteronomie tegenover elkaar gesteld."},
-      {"k":"hf-racionalismo","n":14,"tit":"Rationalisme en empirisme: Descartes en Hume","txt":"In het 1e jaar heb je het emotivisme van Hume gezien: morele oordelen drukken gevoelens uit."},
-      {"k":"hf-analitica","n":24,"tit":"De analytische filosofie: Wittgenstein en de linguistic turn","txt":"In het 1e jaar heb je gezien dat Ayer het emotivisme omzet in een analyse van de morele taal."},
-      {"k":"hf-sofistas","n":5,"tit":"De Griekse Verlichting: sofisten, Socrates en Aspasia","txt":"In het 1e jaar heb je moreel objectivisme, relativisme en subjectivisme onderscheiden."},
-      {"k":"hf-platon","n":6,"tit":"Plato: de Ideeënleer en de Staat","txt":"In het 1e jaar heb je gezien dat het morele objectivisme universele morele waarheden bevestigt."},
-      {"k":"hf-utilitarismo","n":17,"tit":"Utilitarisme en liberalisme: de basis van het kapitalisme","txt":"In het 1e jaar heb je de gelukscalculus van Bentham bestudeerd."},
-      {"k":"hf-sospecha","n":21,"tit":"De filosofen van de argwaan: Marx, Nietzsche en Freud","txt":"In het 1e jaar heb je de genealogie van de moraal van Nietzsche gezien."},
-      {"k":"hf-posmodernidad","n":23,"tit":"Nietzsche en de postmoderniteit: Habermas tegenover de breukdenkers","txt":"In het 1e jaar heb je de kritiek van Nietzsche op de moraal bestudeerd."},
-      {"k":"hf-siglo21","n":27,"tit":"De huidige samenleving: uitdagingen van de 21e eeuw","txt":"In het 1e jaar heb je de zorgethiek van Noddings en Tronto bestudeerd."},
-      {"k":"hf-beauvoir","n":26,"tit":"Het hedendaagse feminisme: Simone de Beauvoir","txt":"In het 1e jaar heb je de zorgethiek als een eigen theorie gezien."},
-      {"k":"hf-capitalismo","n":22,"tit":"De kritiek op het kapitalisme: van Marx tot Rawls","txt":"In het 1e jaar heb je een minimumethiek en maximumethieken onderscheiden."}
+      {"k":"hf-etica","n":8,"tit":"De klassieke ethiek: intellectualisme, deugden en eudaimonia","txt":"Het verschil tussen moraal en ethiek, en de vraag naar het goede leven."},
+      {"k":"hf-historicidad","n":1,"tit":"Historiciteit en universaliteit van de filosofie","txt":"De vraag naar het goede leven als ethisch probleem."},
+      {"k":"hf-etica-deber","n":20,"tit":"Geluksethiek en plichtsethiek: Kant tegenover het utilitarisme","txt":"Moraal veronderstelt vrijheid en Kant stelt autonomie tegenover heteronomie."},
+      {"k":"hf-existencialismo","n":25,"tit":"Het existentialisme: Heidegger, Sartre en de Spaanse filosofie","txt":"Het verband tussen vrijheid en morele verantwoordelijkheid."},
+      {"k":"hf-helenismo","n":10,"tit":"Het hellenisme: cynisme, stoïcisme, epicurisme en scepticisme","txt":"De materiële ethieken die het geluk nastreven."},
+      {"k":"hf-ilustracion","n":18,"tit":"Het verlichtingsproject: vermogen en grenzen van de rede","txt":"Autonomie tegenover heteronomie."},
+      {"k":"hf-racionalismo","n":14,"tit":"Rationalisme en empirisme: Descartes en Hume","txt":"Het emotivisme van Hume: morele oordelen drukken gevoelens uit."},
+      {"k":"hf-analitica","n":24,"tit":"De analytische filosofie: Wittgenstein en de linguistic turn","txt":"Ayer zet het emotivisme om in een analyse van de morele taal."},
+      {"k":"hf-sofistas","n":5,"tit":"De Griekse Verlichting: sofisten, Socrates en Aspasia","txt":"Moreel objectivisme, relativisme en subjectivisme."},
+      {"k":"hf-platon","n":6,"tit":"Plato: de Ideeënleer en de Staat","txt":"Het morele objectivisme bevestigt universele morele waarheden."},
+      {"k":"hf-utilitarismo","n":17,"tit":"Utilitarisme en liberalisme: de basis van het kapitalisme","txt":"De gelukscalculus van Bentham."},
+      {"k":"hf-sospecha","n":21,"tit":"De filosofen van de argwaan: Marx, Nietzsche en Freud","txt":"De genealogie van de moraal van Nietzsche."},
+      {"k":"hf-posmodernidad","n":23,"tit":"Nietzsche en de postmoderniteit: Habermas tegenover de breukdenkers","txt":"De kritiek van Nietzsche op de moraal."},
+      {"k":"hf-siglo21","n":27,"tit":"De huidige samenleving: uitdagingen van de 21e eeuw","txt":"De zorgethiek van Noddings en Tronto."},
+      {"k":"hf-beauvoir","n":26,"tit":"Het hedendaagse feminisme: Simone de Beauvoir","txt":"De zorgethiek als een eigen theorie."},
+      {"k":"hf-capitalismo","n":22,"tit":"De kritiek op het kapitalisme: van Marx tot Rawls","txt":"De minimumethiek en de maximumethieken."}
     ],
     "hf-utilitarismo": [
-      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"In het 1e jaar heb je het utilitarisme gezien; hier verbind je het met liberalisme en kapitalisme."},
-      {"k":"fil-t6","n":6,"tit":"Het leven in de samenleving (politieke filosofie)","txt":"In het 1e jaar heb je de grote ideologieën gezien; hier wordt het liberalisme bestudeerd als fundament van het kapitalisme."}
+      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"Het utilitarisme; hier verbind je het met liberalisme en kapitalisme."},
+      {"k":"fil-t6","n":6,"tit":"Het leven in de samenleving (politieke filosofie)","txt":"De grote ideologieën; hier wordt het liberalisme bestudeerd als fundament van het kapitalisme."}
     ],
     "hf-beauvoir": [
-      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"In het 1e jaar heb je de zorgethiek gezien; hier plaats je haar binnen het hedendaagse feminisme."},
-      {"k":"fil-t6","n":6,"tit":"Het leven in de samenleving (politieke filosofie)","txt":"In het 1e jaar heb je de golven van het feminisme gezien; hier worden hun ideeën grondig doordacht met Beauvoir en Butler."}
+      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"De zorgethiek; hier plaats je haar binnen het hedendaagse feminisme."},
+      {"k":"fil-t6","n":6,"tit":"Het leven in de samenleving (politieke filosofie)","txt":"De golven van het feminisme; hier worden hun ideeën grondig doordacht met Beauvoir en Butler."}
     ],
     "hf-capitalismo": [
-      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"In het 1e jaar heb je de minimumethiek gezien; hier verbind je haar met Rawls en Habermas."},
-      {"k":"fil-t6","n":6,"tit":"Het leven in de samenleving (politieke filosofie)","txt":"In het 1e jaar heb je de sluier van onwetendheid gezien; hier wordt Rawls begrepen aan het einde van het debat dat door Marx is geopend."},
-      {"k":"fil-t7","n":7,"tit":"Wat is kunst? (Esthetica)","txt":"In het 1e jaar heb je het debat over de politieke rol van kunst gezien; hier plaats je het in de kritiek op het kapitalisme."}
+      {"k":"fil-t5","n":5,"tit":"De vragen van de ethiek","txt":"De minimumethiek; hier verbind je haar met Rawls en Habermas."},
+      {"k":"fil-t6","n":6,"tit":"Het leven in de samenleving (politieke filosofie)","txt":"De sluier van onwetendheid; hier wordt Rawls begrepen aan het einde van het debat dat door Marx is geopend."},
+      {"k":"fil-t7","n":7,"tit":"Wat is kunst? (Esthetica)","txt":"Het debat over de politieke rol van kunst; hier plaats je het in de kritiek op het kapitalisme."}
     ],
     "fil-t6": [
-      {"k":"hf-politica","n":9,"tit":"De klassieke politiek: Plato en Aristoteles","txt":"In het 1e jaar heb je gezien waarom de mens een “politiek dier” is; in het 2e jaar zul je zien hoe Plato en Aristoteles de grondslag hebben gelegd voor de politieke filosofie."},
-      {"k":"hf-contrato","n":16,"tit":"De oorsprong van de samenleving en de macht: Machiavelli en het maatschappelijk verdrag","txt":"In het 1e jaar heb je de staat als verdrag tegenover een natuurlijke gemeenschap gezien; in het 2e jaar zul je Hobbes, Locke en Rousseau in hun eigen teksten lezen."},
-      {"k":"hf-platon","n":6,"tit":"Plato: de Ideeënleer en de Staat","txt":"In het 1e jaar heb je met Plato de rechtvaardige stad verbeeld; in het 2e jaar zul je de Ideeënleer zien die haar ondersteunt."},
-      {"k":"hf-capitalismo","n":22,"tit":"De kritiek op het kapitalisme: van Marx tot Rawls","txt":"In het 1e jaar heb je de rechtvaardige samenleving ontworpen achter de sluier van onwetendheid; in het 2e jaar zal Rawls verschijnen als antwoord op de kritiek op het kapitalisme."},
-      {"k":"hf-utilitarismo","n":17,"tit":"Utilitarisme en liberalisme: de basis van het kapitalisme","txt":"In het 1e jaar heb je het liberalisme en het socialisme geschetst; in het 2e jaar zul je de filosofische grondslagen van het liberalisme en de kritiek erop zien."},
-      {"k":"hf-siglo21","n":27,"tit":"De huidige samenleving: uitdagingen van de 21e eeuw","txt":"In het 1e jaar heb je kennisgemaakt met de uitdagingen van vandaag; in het 2e jaar ga je erover nadenken met de filosofen van de 21e eeuw."},
-      {"k":"hf-ilustracion","n":18,"tit":"Het verlichtingsproject: vermogen en grenzen van de rede","txt":"In het 1e jaar heb je de golven van het feminisme doorlopen; in het 2e jaar zul je de eerste zien ontstaan binnen de Verlichting."},
-      {"k":"hf-beauvoir","n":26,"tit":"Het hedendaagse feminisme: Simone de Beauvoir","txt":"In het 1e jaar heb je het feminisme en het genderperspectief bestudeerd; in het 2e jaar zul je Simone de Beauvoir en Judith Butler lezen."},
-      {"k":"hf-sospecha","n":21,"tit":"De filosofen van de argwaan: Marx, Nietzsche en Freud","txt":"In het 1e jaar heb je de kritiek van Marx op de kapitalistische samenleving gelezen; in het 2e jaar zal hij een van de meesters van de achterdocht zijn."}
+      {"k":"hf-politica","n":9,"tit":"De klassieke politiek: Plato en Aristoteles","txt":"Waarom de mens een “politiek dier” is en hoe Plato en Aristoteles de grondslag hebben gelegd voor de politieke filosofie."},
+      {"k":"hf-contrato","n":16,"tit":"De oorsprong van de samenleving en de macht: Machiavelli en het maatschappelijk verdrag","txt":"De staat als verdrag tegenover een natuurlijke gemeenschap, in de teksten van Hobbes, Locke en Rousseau."},
+      {"k":"hf-platon","n":6,"tit":"Plato: de Ideeënleer en de Staat","txt":"De rechtvaardige stad van Plato en de Ideeënleer die haar ondersteunt."},
+      {"k":"hf-capitalismo","n":22,"tit":"De kritiek op het kapitalisme: van Marx tot Rawls","txt":"De rechtvaardige samenleving achter de sluier van onwetendheid: Rawls antwoordt op de kritiek op het kapitalisme."},
+      {"k":"hf-utilitarismo","n":17,"tit":"Utilitarisme en liberalisme: de basis van het kapitalisme","txt":"Het liberalisme en het socialisme: de filosofische grondslagen van het liberalisme en de kritiek erop."},
+      {"k":"hf-siglo21","n":27,"tit":"De huidige samenleving: uitdagingen van de 21e eeuw","txt":"De uitdagingen van vandaag, doordacht met de filosofen van de 21e eeuw."},
+      {"k":"hf-ilustracion","n":18,"tit":"Het verlichtingsproject: vermogen en grenzen van de rede","txt":"De golven van het feminisme: de eerste ontstaat binnen de Verlichting."},
+      {"k":"hf-beauvoir","n":26,"tit":"Het hedendaagse feminisme: Simone de Beauvoir","txt":"Het feminisme en het genderperspectief, met Simone de Beauvoir en Judith Butler."},
+      {"k":"hf-sospecha","n":21,"tit":"De filosofen van de argwaan: Marx, Nietzsche en Freud","txt":"De kritiek op de kapitalistische samenleving: Marx, een van de meesters van de achterdocht."}
     ],
     "hf-contrato": [
-      {"k":"fil-t6","n":6,"tit":"Het leven in de samenleving (politieke filosofie)","txt":"Je hebt in het 1e jaar al kennisgemaakt met het idee van het verdrag; hier verdedigt elke contractdenker het zijne, tekst voor tekst."}
+      {"k":"fil-t6","n":6,"tit":"Het leven in de samenleving (politieke filosofie)","txt":"Het idee van het verdrag; hier verdedigt elke contractdenker het zijne, tekst voor tekst."}
     ],
     "fil-t7": [
-      {"k":"hf-preso","n":4,"tit":"Het probleem van de werkelijkheid bij de presocraten","txt":"In het 1e jaar heb je gezien dat de pythagoreeërs schoonheid verklaarden door getal en verhouding."},
-      {"k":"hf-platon","n":6,"tit":"Plato: de Ideeënleer en de Staat","txt":"In het 1e jaar heb je de objectieve opvatting van schoonheid bij de Grieken gezien."},
-      {"k":"hf-racionalismo","n":14,"tit":"Rationalisme en empirisme: Descartes en Hume","txt":"In het 1e jaar heb je gezien dat Hume de subjectiviteit van de smaak en het oordeel van de criticus combineert."},
-      {"k":"hf-kant","n":19,"tit":"De kritische filosofie van Kant en het probleem van de metafysica","txt":"In het 1e jaar heb je gezien dat Kant smaak onderscheidt van louter persoonlijke voorkeur."},
-      {"k":"hf-analitica","n":24,"tit":"De analytische filosofie: Wittgenstein en de linguistic turn","txt":"In het 1e jaar heb je gezien dat het definiëren van kunst moeilijk is vanwege de diversiteit aan werken."},
-      {"k":"hf-etica","n":8,"tit":"De klassieke ethiek: intellectualisme, deugden en eudaimonia","txt":"In het 1e jaar heb je gezien dat kunst emoties en waarden kan opvoeden of zuiveren."},
-      {"k":"hf-capitalismo","n":22,"tit":"De kritiek op het kapitalisme: van Marx tot Rawls","txt":"In het 1e jaar heb je gezien dat kunst zich kan engageren of autonomie kan opeisen."},
-      {"k":"hf-sospecha","n":21,"tit":"De filosofen van de argwaan: Marx, Nietzsche en Freud","txt":"In het 1e jaar heb je gezien dat kunst niet onschuldig is en belangen kan dienen."},
-      {"k":"hf-politica","n":9,"tit":"De klassieke politiek: Plato en Aristoteles","txt":"In het 1e jaar heb je gezien dat kunst een politieke dimensie heeft."},
-      {"k":"hf-posmodernidad","n":23,"tit":"Nietzsche en de postmoderniteit: Habermas tegenover de breukdenkers","txt":"In het 1e jaar heb je gezien dat hedendaagse kunst breekt met klassieke zekerheden."},
-      {"k":"hf-siglo21","n":27,"tit":"De huidige samenleving: uitdagingen van de 21e eeuw","txt":"In het 1e jaar heb je gezien dat de hedendaagse esthetica vooral audiovisueel is."}
+      {"k":"hf-preso","n":4,"tit":"Het probleem van de werkelijkheid bij de presocraten","txt":"De pythagoreeërs verklaarden schoonheid door getal en verhouding."},
+      {"k":"hf-platon","n":6,"tit":"Plato: de Ideeënleer en de Staat","txt":"De objectieve opvatting van schoonheid bij de Grieken."},
+      {"k":"hf-racionalismo","n":14,"tit":"Rationalisme en empirisme: Descartes en Hume","txt":"Hume combineert de subjectiviteit van de smaak en het oordeel van de criticus."},
+      {"k":"hf-kant","n":19,"tit":"De kritische filosofie van Kant en het probleem van de metafysica","txt":"Kant onderscheidt smaak van louter persoonlijke voorkeur."},
+      {"k":"hf-analitica","n":24,"tit":"De analytische filosofie: Wittgenstein en de linguistic turn","txt":"Kunst definiëren is moeilijk vanwege de diversiteit aan werken."},
+      {"k":"hf-etica","n":8,"tit":"De klassieke ethiek: intellectualisme, deugden en eudaimonia","txt":"Kunst kan emoties en waarden opvoeden of zuiveren."},
+      {"k":"hf-capitalismo","n":22,"tit":"De kritiek op het kapitalisme: van Marx tot Rawls","txt":"Kunst kan zich engageren of autonomie opeisen."},
+      {"k":"hf-sospecha","n":21,"tit":"De filosofen van de argwaan: Marx, Nietzsche en Freud","txt":"Kunst is niet onschuldig en kan belangen dienen."},
+      {"k":"hf-politica","n":9,"tit":"De klassieke politiek: Plato en Aristoteles","txt":"Kunst heeft een politieke dimensie."},
+      {"k":"hf-posmodernidad","n":23,"tit":"Nietzsche en de postmoderniteit: Habermas tegenover de breukdenkers","txt":"Hedendaagse kunst breekt met klassieke zekerheden."},
+      {"k":"hf-siglo21","n":27,"tit":"De huidige samenleving: uitdagingen van de 21e eeuw","txt":"De hedendaagse esthetica is vooral audiovisueel."}
     ]
   };
   var WEB_REPO = { fil: "aula-de-filosofia-web", hf: "historia-filosofia-web" };
@@ -664,12 +664,21 @@
      dicen a cuál van, «(en la web de 2.º)», sin estilos nuevos. */
   function marcarOtraWeb(root){
     if (!root) return;
+    var liso = function(s){ return String(s).replace(/\s+/g, " ").toLowerCase(); }, cajas = [], textos = [];
     root.querySelectorAll('a[href^="#"]').forEach(function(a){
       if (a.dataset.otraWeb) return;
       var dir = a.getAttribute("href").slice(1), otra = otraWebDe(dir); if (!otra) return;
       a.dataset.otraWeb = otra;
       a.setAttribute("href", urlOtraWeb(otra, dir)); a.target = "_blank"; a.rel = "noopener";
-      a.insertAdjacentText("afterend", " " + t(otra === "hf" ? "otraWebHf" : "otraWebFil"));
+      /* si el párrafo ya lo dice («está en la web de 2.º, en…»), no se repite. En neerlandés la etiqueta tiene dos partes
+         («…, in het Engels»): solo se quita la que ya está dicha. */
+      var caja = a.closest("p,li,td,blockquote"), i = cajas.indexOf(caja);
+      if (caja && i < 0){ i = cajas.push(caja) - 1; textos.push(liso(caja.textContent)); }
+      var rot = t(otra === "hf" ? "otraWebHf" : "otraWebFil").replace(/^\(|\)$/g, "").split(", ")
+        .filter(function(x){ return !caja || textos[i].indexOf(liso(x)) < 0; });
+      if (!rot.length) return;
+      a.insertAdjacentText("afterend", " (" + rot.join(", ") + ")");
+      if (caja) textos[i] += " " + liso(rot.join(", "));   // varios enlaces en un párrafo: se dice una vez
     });
   }
   /* (01-11) los enlaces que no se han marcado al pintar (otras vistas) también se abren en la otra web publicada,
@@ -908,7 +917,7 @@
     var T = coll("THEORY"), ks = temasDe(subject, true), C = G("CURSO");
     if (!ks.length && subject === "ipc" && Array.isArray(C) && view("clases")){   // 2.º ESO en castellano: las unidades de «Clases»
       return '<div class="sec-head"><h2 class="sec">' + esc(t("unidades")) + '</h2></div><ol class="itin-temas" style="--c:var(--ipc)">' + C.filter(function(u){ return u.sesiones && u.sesiones.length; }).map(function(u){
-        return '<li><button type="button" data-igo="clases" data-iarg="' + esc(sid(u.sesiones[0].n)) + '"><span class="temas-n">' + esc(t("unidad", { n: u.unidad })) + '</span><span class="temas-t">' + esc(strip(String(u.titulo).replace(/\*\*/g, ""))) + '</span></button></li>';
+        return '<li><button type="button" data-igo="clases" data-iarg="' + esc(sid(u.sesiones[0].n)) + '"><span class="temas-t">' + esc(strip(String(u.titulo).replace(/\*\*/g, ""))) + '</span></button></li>';
       }).join("") + '</ol>';
     }
     if (!ks.length) return "";
@@ -947,7 +956,7 @@
              presocráticos; «Filosofía · Tema 5», helenismo) va sangrado bajo su tema y NO repite la ficha «Tema N» */
           var declaraN = extra && !anexo && temaNum(T[k]) != null;
           var li = '<li' + (extra ? ' class="temas-extra"' : '') + ga + '><button type="button" data-igo="teoria" data-iarg="' + esc(k) + '">' +
-            (T[k].sigla ? '<span class="temas-n">' + esc(T[k].sigla) + '</span>' : typeof n === "number" && !anexo && !declaraN ? '<span class="temas-n">' + esc(t("tema", { n: n })) + '</span>' : '') + '<span class="temas-t">' + esc(anexo ? strip(T[k].title).replace(/^[^\s-]+ - /, "") : strip(T[k].title)) + (subject === "hf" && !anexo && typeof impBadge === "function" ? ' ' + impBadge("tema", typeof n === "number" && !T[k].sigla ? n : k) : '') + '</span>' + (subject === "hf" && PAU_TEMAS[n] ? '<span class="temas-pau">' + esc(t("pauBadge")) + '</span>' : '') + (anexo && T[k].clase ? '<span class="temas-anexo">In de les</span>' : '') + '</button></li>';
+            (T[k].sigla ? '<span class="temas-n">' + esc(T[k].sigla) + '</span>' : typeof n === "number" && !anexo && !declaraN ? '<span class="temas-n">' + esc(t("tema", { n: n })) + '</span>' : '') + '<span class="temas-t">' + esc(anexo ? strip(T[k].title).replace(/^[^\s-]+ - /, "") : strip(T[k].title)) + (subject === "hf" && !anexo && typeof impBadge === "function" ? ' ' + impBadge("tema", typeof n === "number" && !T[k].sigla ? n : k) : '') + '</span>' + (subject === "hf" && PAU_TEMAS[n] ? '<span class="temas-pau">' + esc(t("pauBadge")) + '</span>' : '') + '</button></li>';
           if (anexo) exp.push(li);
           else { if (!extra) { flush(); nTemas++; } out += li; }
         });

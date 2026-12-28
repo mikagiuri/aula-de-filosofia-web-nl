@@ -12,15 +12,11 @@ const MAPA_TXT = {
 };
 const MAPA_SUBJ = { fil: "Filosofie 1e jaar Bachillerato", hf: "Geschiedenis van de filosofie 2e jaar Bachillerato", ipc: "Kritisch denken 2e jaar ESO" };
 const MAPA_DESC = {
-  inicio: "Voorpagina van de workshop, met de drie vakken en het rooster.",
   fil: "De fiche van het vak: thema’s, hulpmiddelen en hoe te studeren.",
   hf: "De fiche van het vak: thema’s, hulpmiddelen en hoe te studeren.",
   ipc: "De fiche van het vak: eenheden, hulpmiddelen en hoe te studeren.",
-  sesiones: "Wat er in elke les gebeurt.",
-  calendario: "Data van de cursus, beoordelingen en examens.",
-  tiempo: "Verdeling van de tijd per thema.",
   teoria: "De aantekeningen van elk thema, met verkenningen om verder te gaan.",
-  clases: "De cursus Kritisch denken, les per les.",
+  clases: "Lessen Kritisch denken, gegroepeerd per thema.",
   materiales: "Fiches, activiteiten en documenten om te downloaden.",
   cuentos: "Verhalen om over na te denken, met vragen.",
   tarjetas: "Herhalingskaarten: vraag voorop, antwoord achterop.",
@@ -61,7 +57,6 @@ const MAPA_DESC = {
   logica_pca: "De valkuilen van de discussie, om ze te herkennen.",
   unidad: "Alle vragen van een eenheid, bij elkaar.",
   rubricas: "Hoe werkstukken en examens worden nagekeken.",
-  evidencias: "Leerbewijzen van het afgelopen schooljaar.",
   recursos: "Externe links en hulpmiddelen.",
   prepara_PAU: "Hoe het toelatingsexamen voor de universiteit eruitziet.",
   comentario: "Hoe je een tekstcommentaar maakt, met uitgewerkte voorbeelden.",

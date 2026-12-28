@@ -19,7 +19,7 @@ const GUIA = {
   },
   {
    "type": "p",
-   "x": "De website brengt op één plek alles samen wat we in de les behandelen: de theorie van elk thema, samenvattingen, herhalingskaarten, quizzen, oefeningen, spelletjes en alles wat nodig is voor de examens."
+   "x": "De website brengt op één plek materiaal samen om filosofie te studeren: de theorie van elk thema, samenvattingen, herhalingskaarten, quizzen, oefeningen en spelletjes."
   },
   {
    "type": "p",
@@ -253,7 +253,7 @@ const GUIA = {
     },
     {
      "nombre": "Hints",
-     "texto": "Kernvragen uit de leerstof om zelf te beantwoorden, met hints die één voor één onthuld worden, van de vaagste tot degene die je bijna het antwoord geeft.",
+     "texto": "Kernvragen om zelf te beantwoorden, met hints die één voor één onthuld worden, van de vaagste tot degene die je bijna het antwoord geeft.",
      "view": "pistas"
     },
     {
@@ -362,7 +362,7 @@ const GUIA = {
     },
     {
      "nombre": "Teksten",
-     "texto": "Korte teksten van klassieke en hedendaagse auteurs, een of twee per thema, om in de klas te lezen en het betoog voor te bereiden.",
+     "texto": "Korte teksten van klassieke en hedendaagse auteurs, een of twee per thema, om te lezen en het betoog voor te bereiden.",
      "view": "lecturas"
     }
    ]
@@ -392,7 +392,7 @@ const GUIA = {
     },
     {
      "nombre": "Biografieën",
-     "texto": "De biografieën van de denkers die in de theorie voorkomen: wie ze waren, wat ze dachten en bij welke thema's we ze bestuderen. Bovenaan de knoppen Vervolgden (filosofen en wetenschappers voor wie hun manier van denken hun leven, vrijheid of vaderland kostte) en Gemeenschappen (scholen en groepen denkers).",
+     "texto": "De biografieën van de denkers die in de theorie voorkomen: wie ze waren, wat ze dachten en bij welke thema’s ze voorkomen. Bovenaan de knoppen Vervolgden (filosofen en wetenschappers voor wie hun manier van denken hun leven, vrijheid of vaderland kostte) en Gemeenschappen (scholen en groepen denkers).",
      "view": "biografias"
     },
     {
@@ -596,11 +596,11 @@ const GUIA = {
     },
     {
      "nombre": "Vervangt de website de lessen of het boek?",
-     "texto": "Nee. Het is een hulpmiddel om te studeren en te herhalen wat we in de les behandelen."
+     "texto": "Nee. Het is een hulpmiddel om te studeren en te herhalen."
     },
     {
      "nombre": "Ik heb een fout gevonden",
-     "texto": "Vertel het je leraar of lerares: de website wordt gedurende het hele schooljaar gecorrigeerd en groeit."
+     "texto": "Vertel het je leraar of lerares: de website wordt voortdurend gecorrigeerd en uitgebreid."
     }
    ]
   }
