@@ -522,7 +522,7 @@ const PILARES = {
      "epoca": "ilu",
      "titulo": "Alle ideeën komen uit de ervaring",
      "quien": "Locke (1632-1704) en Hume (1711-1776)",
-     "dice": "Locke stelt voor om met niets te beginnen: de geest is als een onbeschreven blad, en al zijn ideeën komen uit de ervaring, van de zintuigen of van de reflectie op wat we doen bij het denken. Hume verfijnt de these: hij noemt de levendige waarnemingen (zien, voelen, verlangen) <strong>indrukken</strong> en hun zwakkere kopieën in het denken <strong>ideeën</strong>. Daaruit volgt een regel om elk woord te onderzoeken: uit welke indruk komt dit idee? Als het uit geen enkele komt, heeft het woord geen betekenis. Zo zal hij de oorzaak, het ik en de substantie onderzoeken.",
+     "dice": "Locke stelt voor om met niets te beginnen: de geest is als een onbeschreven blad, en al zijn ideeën komen uit de ervaring, van de zintuigen of van de reflectie op wat we doen bij het denken. Hume verfijnt de these: hij noemt de levendige percepties (zien, voelen, verlangen) <strong>indrukken</strong> en hun zwakkere kopieën in het denken <strong>ideeën</strong>. Daaruit volgt een regel om elk woord te onderzoeken: uit welke indruk komt dit idee? Als het uit geen enkele komt, heeft het woord geen betekenis. Zo zal hij de oorzaak, het ik en de substantie onderzoeken.",
      "cita": {
       "t": "“Laten we dus aannemen dat de geest, zoals we zeggen, een onbeschreven blad is, zonder enig karakter, zonder enige idee. Hoe komt hij eraan?”",
       "ref": "Locke, <em>Essay over het menselijk verstand</em> II, i, 2."

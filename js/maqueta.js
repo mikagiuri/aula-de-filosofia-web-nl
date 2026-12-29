@@ -334,7 +334,7 @@ const MAQUETA = {
   "src": "media/retratos/museo/hume.jpg",
   "t": "David Hume",
   "alt": "Portret van David Hume geschilderd door Allan Ramsay.",
-  "pie": "Hume is de verdediger van het moreel emotivisme dat deze alinea introduceert: de rede als slaaf van de passies."
+  "pie": "Hume is de verdediger van het moreel emotivisme dat deze alinea introduceert: de rede als slaaf van de hartstochten."
  },
  "fil-t5-60": {
   "tipo": "img",

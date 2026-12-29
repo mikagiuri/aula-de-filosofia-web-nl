@@ -391,7 +391,7 @@ const RESUMENES_FIL = [
     "items": [
      {
       "t": "Evolutie",
-      "d": "tegenover het fixisme, het transformisme en de overerving van verworven eigenschappen; later, gemeenschappelijke oorsprong en natuurlijke selectie (tegenwoordig de synthetische theorie)",
+      "d": "tegenover het fixisme, het transformisme en de overerving van verworven eigenschappen; later, gemeenschappelijke oorsprong en natuurlijke selectie (tegenwoordig de moderne synthese)",
       "a": "Lamarck, Darwin, Wallace, Mendel"
      },
      {
@@ -558,7 +558,7 @@ const RESUMENES_FIL = [
      },
      {
       "t": "Het ik als bundel",
-      "d": "er is geen permanente substantie, maar opeenvolgende waarnemingen; het ontkent niet de continuïteit, maar dat die op een substantie berust",
+      "d": "er is geen permanente substantie, maar opeenvolgende percepties; het ontkent niet de continuïteit, maar dat die op een substantie berust",
       "a": "Hume"
      },
      {

@@ -1999,7 +1999,7 @@ const QUIZZES = {
     "fb": "Phrónēsis, andreía, dikaiosýnē en sōphrosýnē."
    },
    {
-    "q": "Wat is een passie volgens Chrysippus?",
+    "q": "Wat is een hartstocht volgens Chrysippus?",
     "o": [
      "Een oordeel, en bovendien een verkeerd oordeel.",
      "Een beving van het lichaam zonder inhoud.",
@@ -2126,7 +2126,7 @@ const QUIZZES = {
   "subject": "fil",
   "items": [
    {
-    "q": "Welke van deze termen benoemt een juridische werkelijkheid: een soevereine macht over een grondgebied en een bevolking, met de bijbehorende instellingen?",
+    "q": "Welke van deze termen benoemt een juridische werkelijkheid: een soevereine macht over een grondgebied en een bevolking, met de bijbehorende instituties?",
     "o": [
      "De natie.",
      "Het vaderland.",
@@ -2139,7 +2139,7 @@ const QUIZZES = {
    {
     "q": "Wat benoemt het vaderland?",
     "o": [
-     "Een instelling van de staat.",
+     "Een institutie van de staat.",
      "De affectieve band met een gemeenschap, het gevoel ergens bij te horen.",
      "Een grondgebied op de kaart.",
      "Een fundamentele wet."
@@ -2305,7 +2305,7 @@ const QUIZZES = {
     "q": "Wat zijn sociale bewegingen?",
     "o": [
      "Politieke partijen met parlementaire vertegenwoordiging.",
-     "Organisaties van mensen van buiten de instellingen om wetten en gewoonten te veranderen.",
+     "Organisaties van mensen van buiten de instituties om wetten en gewoonten te veranderen.",
      "Overheidsdepartementen.",
      "Bedrijven zonder winstoogmerk."
     ],
@@ -4708,7 +4708,7 @@ const QUIZZES = {
     "fb": "Lamarck verdedigde het transformisme al; Darwin (en Wallace) verklaarde de evolutie door natuurlijke selectie: de best aangepasten overleven en planten zich meer voort."
    },
    {
-    "q": "Wat is de synthetische theorie of het neodarwinisme?",
+    "q": "Wat is de moderne synthese of het neodarwinisme?",
     "o": [
      "De theorie van Lamarck, volgens welke sommige soorten van andere afstammen",
      "Het idee dat de soorten vanaf het begin vast en onveranderlijk zijn geschapen",
@@ -4716,7 +4716,7 @@ const QUIZZES = {
      "De theorie van Darwin gecombineerd met de genetica en de wetten van Mendel"
     ],
     "a": 3,
-    "fb": "Wanneer natuurlijke selectie wordt gecombineerd met de genetica en de wetten van Mendel, spreekt men van de synthetische theorie of het neodarwinisme."
+    "fb": "Wanneer natuurlijke selectie wordt gecombineerd met de genetica en de wetten van Mendel, spreekt men van de moderne synthese of het neodarwinisme."
    },
    {
     "q": "Op een eiland overleven na een droogte de vogels met de hardste snavel en krijgen ze meer jongen. Generaties later hebben bijna alle vogels zo'n snavel. Wat verklaart dit?",
@@ -4853,7 +4853,7 @@ const QUIZZES = {
    {
     "q": "Wat verdedigt het transhumanisme?",
     "o": [
-     "Dat het ik slechts een verzameling waarnemingen is die elkaar opvolgen zonder vaste ziel",
+     "Dat het ik slechts een verzameling percepties is die elkaar opvolgen zonder vaste ziel",
      "Dat cultuur een tweede matrix is waarin we uiteindelijk gevormd worden",
      "Dat de mens na de dood van God zijn eigen waarden moet scheppen",
      "Technologie gebruiken om de grenzen van het lichaam te overstijgen en de soort te “verbeteren”"
@@ -5896,7 +5896,7 @@ const QUIZZES = {
     "o": [
      "Omdat morele normen alleen verplichten voor wie ze schriftelijk aanvaardt.",
      "Omdat er zonder vrijheid geen verschillende gewoonten tussen volkeren zouden zijn.",
-     "Omdat vrijheid bestaat uit het altijd volgen van de eigen passies.",
+     "Omdat vrijheid bestaat uit het altijd volgen van de eigen hartstochten.",
      "Omdat als alles gedetermineerd zou zijn, lof en verwijt niet mogelijk zouden zijn."
     ],
     "a": 3,
@@ -9661,7 +9661,7 @@ const QUIZZES = {
     "o": [
      "de individuele vrijheid en de grenzen aan de macht",
      "de absolute gelijkheid van alle inkomens",
-     "de afschaffing van elke politieke instelling",
+     "de afschaffing van elke politieke institutie",
      "de overheersing van één enkele religie"
     ],
     "a": 0,

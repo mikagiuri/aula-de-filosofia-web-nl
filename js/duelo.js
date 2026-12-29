@@ -1327,7 +1327,7 @@ const DUELO_TEMAS = [
     "q": "Als ik ze verkeerd lees, zeg me dan waarin. Zo niet, reageer dan op het argument."
    },
    {
-    "t": "“Ga zo door en u zult eindigen in het kamp van de burgerij.”",
+    "t": "“Ga zo door en u zult eindigen in het kamp van de bourgeois.”",
     "nombre": "het etiket van de vijand",
     "schop": "onderbrengen in een verwerpelijke categorie",
     "q": "Mij in een kamp plaatsen weerlegt niet wat ik zeg."
@@ -1348,7 +1348,7 @@ const DUELO_TEMAS = [
     "peso": 3
    },
    {
-    "t": "Of u staat achter de arbeiders en achter de Partij, of u staat achter de burgerij: er is geen tussenpositie.",
+    "t": "Of u staat achter de arbeiders en achter de Partij, of u staat achter de bourgeoisie: er is geen tussenpositie.",
     "f": "dos",
     "peso": 2
    },

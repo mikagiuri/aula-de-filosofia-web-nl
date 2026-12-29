@@ -185,9 +185,9 @@ const RESCRITURA_TEXTOS = [
   "id": "marx",
   "autor": "Karl Marx",
   "obra": "Voorwoord bij <em>Bijdrage tot de kritiek van de politieke economie</em> (1859)",
-  "original": "De wijze van voortbrenging van het materiële leven bepaalt het proces van het sociale, politieke en geestelijke leven in het algemeen. Het is niet het bewustzijn van de mensen dat hun zijn bepaalt, maar omgekeerd bepaalt hun maatschappelijk zijn hun bewustzijn.",
+  "original": "De productiewijze van het materiële leven conditioneert het proces van het sociale, politieke en geestelijke leven in het algemeen. Het is niet het bewustzijn van de mensen dat hun zijn bepaalt, maar omgekeerd bepaalt hun maatschappelijk zijn hun bewustzijn.",
   "terminos": [
-   "wijze van voortbrenging",
+   "productiewijze",
    "bewustzijn",
    "maatschappelijk zijn"
   ],

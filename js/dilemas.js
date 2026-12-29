@@ -165,7 +165,7 @@ const DILEMAS = [
    {
     "quien": "Hume",
     "elige": "B",
-    "porque": "Wanneer ik mezelf zoek, vind ik alleen losse waarnemingen; het “ik” is een bundel, een nuttige fictie. De vraag of je “jezelf zult blijven” heeft geen antwoord omdat zoiets niet bestaat.",
+    "porque": "Wanneer ik mezelf zoek, vind ik alleen losse percepties; het “ik” is een bundel, een nuttige fictie. De vraag of je “jezelf zult blijven” heeft geen antwoord omdat zoiets niet bestaat.",
     "biografia": "hume"
    }
   ],

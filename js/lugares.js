@@ -154,7 +154,7 @@ const LUGARES = {
     "fechas": "zomers van 1881 en van 1883 tot 1888",
     "lon": 9.764,
     "lat": 46.429,
-    "t": "Zeven zomers in het Boven-Engadin, op 1800 meter hoogte. In augustus 1881, tijdens een wandeling langs het meer van Silvaplana, komt de gedachte van de eeuwige wederkeer bij hem op. Hier schrijft hij het tweede deel van <em>Aldus sprak Zarathoestra</em> (1883) en <em>De genealogie van de moraal</em> (1887)."
+    "t": "Zeven zomers in het Boven-Engadin, op 1800 meter hoogte. In augustus 1881, tijdens een wandeling langs het meer van Silvaplana, komt de gedachte van de eeuwige terugkeer bij hem op. Hier schrijft hij het tweede deel van <em>Aldus sprak Zarathoestra</em> (1883) en <em>De genealogie van de moraal</em> (1887)."
    },
    {
     "lugar": "Nice",
@@ -635,6 +635,404 @@ const LUGARES = {
     "lon": 18.069,
     "lat": 59.329,
     "t": "Hij komt in oktober 1649 aan, uitgenodigd door koningin Christina van Zweden, die haar filosofielessen om vijf uur 's ochtends wil krijgen, midden in de winter. Na enkele maanden krijgt hij een longontsteking en hij sterft op 11 februari 1650. Zijn stoffelijke resten werden jaren later naar Parijs overgebracht."
+   }
+  ]
+ },
+ "hume": {
+  "titulo": "De plaatsen van Hume",
+  "intro": "Hume werd geboren en stierf in Edinburgh, maar zijn beslissende jaren bracht hij elders door: zijn eerste werk schreef hij in een Frans dorp, hij publiceerde het in Londen en, eenmaal beroemd, was hij diplomaat in Parijs, waar de salons hem als een beroemdheid ontvingen. Tussen zijn reizen door keerde hij altijd terug naar Schotland.",
+  "nota": "De lijn volgt de volgorde van de reis en vereenvoudigt veel. De lange verblijven op Ninewells, het familielandgoed vlak bij de Engelse grens, vallen hier onder Edinburgh. Onder meer ontbreken het jaar in Reims (1734-1735), het jaar waarin hij huisleraar was van een jonge markies bij Londen (1745-1746) en de militaire expeditie naar de kust van Bretagne, waarbij hij secretaris was van generaal St. Clair (1746). In 1748 deed de diplomatieke missie op weg naar Turijn ook Den Haag en Wenen aan.",
+  "notaFronteras": "De grenzen zijn die van omstreeks 1760, midden in de Zevenjarige Oorlog. Engeland en Schotland vormden sinds 1707 één koninkrijk, Groot-Brittannië, dat dezelfde koning had als Ierland. Duitsland en Italië bestonden niet als staten: het Heilige Roomse Rijk (hier in één kleur) omvatte honderden vorstendommen, waaronder Pruisen en Oostenrijk, en Turijn was de hoofdstad van het koninkrijk Sardinië, van het huis Savoye. De Zuidelijke Nederlanden, het huidige België, behoorden toe aan Oostenrijk.",
+  "marco": [
+   -7.2,
+   44.2,
+   10.6,
+   57
+  ],
+  "fronteras": 1760,
+  "ruta": [
+   1,
+   2,
+   3,
+   4,
+   1,
+   5,
+   1,
+   6,
+   4,
+   1
+  ],
+  "curvas": {
+   "1>6": -0.3
+  },
+  "rotulos": [
+   {
+    "t": "Koninkrijk Groot-Brittannië",
+    "tipo": "pais",
+    "lon": -1.3,
+    "lat": 53,
+    "partir": true
+   },
+   {
+    "t": "Ierland",
+    "tipo": "menor",
+    "lon": -6.75,
+    "lat": 53.55
+   },
+   {
+    "t": "Koninkrijk Frankrijk",
+    "tipo": "pais",
+    "lon": 2.6,
+    "lat": 46.6,
+    "partir": true
+   },
+   {
+    "t": "Verenigde Provinciën",
+    "tipo": "menor",
+    "lon": 5.6,
+    "lat": 52.3,
+    "partir": true
+   },
+   {
+    "t": "Oostenrijkse Nederlanden",
+    "tipo": "menor",
+    "lon": 4.6,
+    "lat": 50.55,
+    "partir": true
+   },
+   {
+    "t": "Heilige Roomse Rijk",
+    "tipo": "pais",
+    "lon": 7.5,
+    "lat": 49.3,
+    "partir": true
+   },
+   {
+    "t": "Zwitsers Eedgenootschap",
+    "tipo": "menor",
+    "lon": 8.2,
+    "lat": 46.85,
+    "partir": true
+   },
+   {
+    "t": "Koninkrijk Sardinië",
+    "tipo": "menor",
+    "lon": 7.3,
+    "lat": 44.55
+   },
+   {
+    "t": "Denemarken",
+    "tipo": "menor",
+    "lon": 9.3,
+    "lat": 56.2
+   },
+   {
+    "t": "Noordzee",
+    "tipo": "mar",
+    "lon": 3,
+    "lat": 55.3
+   },
+   {
+    "t": "Ierse Zee",
+    "tipo": "mar",
+    "lon": -4.85,
+    "lat": 53.85,
+    "partir": true
+   },
+   {
+    "t": "Het Kanaal",
+    "tipo": "mar",
+    "lon": -2.5,
+    "lat": 50,
+    "partir": true
+   },
+   {
+    "t": "Golf van Biskaje",
+    "tipo": "mar",
+    "lon": -4.5,
+    "lat": 45.6,
+    "partir": true
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Edinburgh",
+    "fechas": "1711-1734, 1751-1763 en 1769-1776",
+    "lon": -3.188,
+    "lat": 55.953,
+    "t": "Hij wordt geboren op 26 april 1711 (7 mei volgens de huidige kalender) in een Schotse familie van de lage adel en groeit op op Ninewells, het familielandgoed. Hij gaat heel jong naar de universiteit en verlaat die zonder zijn studie af te maken. Zijn religieuze opvattingen kosten hem de leerstoel in Edinburgh (1745) en die in Glasgow (1752). Van 1752 tot 1757 is hij bibliothecaris van de Faculteit van Advocaten en schrijft hij de <em>Geschiedenis van Engeland</em> (1754-1762). Hij brengt hier zijn laatste jaren door, in de Nieuwe Stad, en sterft op 25 augustus 1776."
+   },
+   {
+    "lugar": "Bristol",
+    "fechas": "1734",
+    "lon": -2.588,
+    "lat": 51.454,
+    "t": "Na enkele jaren van eenzame studie die hem uitgeput achterlaten, probeert hij het in de handel: hij gaat aan de slag als klerk bij een suikerhandelaar. Hij houdt het een paar maanden vol en besluit naar Frankrijk te gaan, waar het leven goedkoop is, om zich alleen aan de filosofie te wijden."
+   },
+   {
+    "lugar": "La Flèche",
+    "fechas": "1735-1737",
+    "lon": -0.075,
+    "lat": 47.699,
+    "t": "Na een jaar in Reims vestigt hij zich in dit stadje in Anjou, naast het jezuïetencollege waar Descartes had gestudeerd, en discussieert hij met de paters in hun bibliotheek. Hier schrijft hij het grootste deel van de <em>Verhandeling over de menselijke natuur</em>, nog voor zijn zesentwintigste."
+   },
+   {
+    "lugar": "Londen",
+    "fechas": "1737-1739 en 1766-1769",
+    "lon": -0.128,
+    "lat": 51.507,
+    "t": "Hij zoekt een uitgever voor de <em>Verhandeling</em>, die in 1739 zonder naam van de auteur verschijnt (het laatste boek in 1740). Volgens hemzelf werd ze ‘doodgeboren uit de pers’: ze vond nauwelijks lezers. In 1766 keert hij uit Parijs terug met Rousseau, die al snel met hem breekt en hem ervan beschuldigt tegen hem samen te zweren; in 1767-1768 is hij onderstaatssecretaris in de Britse regering."
+   },
+   {
+    "lugar": "Turijn",
+    "fechas": "1748",
+    "lon": 7.687,
+    "lat": 45.07,
+    "t": "Als secretaris van generaal St. Clair gaat hij mee op een diplomatieke en militaire missie naar de hoven van Wenen en Turijn, in officiersuniform. Terwijl hij weg is, verschijnt in Londen het werk dat het eerste deel van de <em>Verhandeling</em> herschrijft: het werk dat sinds 1758 <em>Onderzoek naar het menselijk verstand</em> heet."
+   },
+   {
+    "lugar": "Parijs",
+    "fechas": "1763-1766",
+    "lon": 2.352,
+    "lat": 48.857,
+    "t": "Hij komt aan als secretaris van de Britse ambassadeur, Lord Hertford, en leidt in 1765 een paar maanden de ambassade. De salons ontvangen hem als een beroemdheid, ‘le bon David’, en hij gaat om met Diderot, D'Alembert en baron d'Holbach. Bij zijn terugkeer, in januari 1766, neemt hij Rousseau, die in Frankrijk en Zwitserland vervolgd wordt, mee naar Engeland."
+   }
+  ]
+ },
+ "rousseau": {
+  "titulo": "De plaatsen van Rousseau",
+  "intro": "Rousseau ondertekende met ‘burger van Genève’, maar hij verliet zijn stad op zijn vijftiende en leefde bijna altijd op doorreis. Savoye, Parijs en Venetië vormden hem; de veroordeling van zijn boeken in 1762 maakte van hem een vluchteling die van Zwitserland naar Engeland trok, voordat hij onder een valse naam naar Frankrijk terugkeerde.",
+  "nota": "De lijn volgt de volgorde van de reis en vereenvoudigt veel. In 1730-1731 zwierf hij door Zwitserland en Frankrijk; in 1740-1741 was hij huisleraar in Lyon, en van 1767 tot 1770, terug in Frankrijk en onder de valse naam Renou, woonde hij in Trye, bij Gisors, en in de Dauphiné, waar hij in 1768 met Thérèse trouwde.",
+  "notaFronteras": "De grenzen zijn die van omstreeks 1760. Genève was een kleine onafhankelijke republiek, bondgenoot van de Zwitserse kantons, en Neuchâtel een vorstendom van de koning van Pruisen, eveneens bondgenoot van de Zwitsers. Savoye, met Annecy en Chambéry, en Piëmont, met Turijn, vormden samen met het eiland Sardinië het gelijknamige koninkrijk. Italië en Duitsland bestonden niet als staten: Venetië was een republiek, Milaan was van Oostenrijk en het Heilige Rijk (hier in één kleur) omvatte honderden vorstendommen.",
+  "marco": [
+   -5.7,
+   44.5,
+   13.7,
+   53.7
+  ],
+  "fronteras": 1760,
+  "agrupar": true,
+  "detalle": [
+   {
+    "marco": [
+     2,
+     48.62,
+     2.98,
+     49.347
+    ],
+    "en": [
+     0.02,
+     0
+    ],
+    "debajo": true,
+    "ancho": 0.5
+   },
+   {
+    "marco": [
+     5.45,
+     44.93,
+     7.95,
+     47.23
+    ],
+    "en": [
+     0.55,
+     0
+    ],
+    "debajo": true,
+    "ancho": 0.43,
+    "lagos": true
+   }
+  ],
+  "ruta": [
+   1,
+   2,
+   3,
+   2,
+   4,
+   5,
+   6,
+   5,
+   1,
+   5,
+   7,
+   8,
+   9,
+   10,
+   5,
+   11
+  ],
+  "curvas": {
+   "5>6": 0,
+   "6>5": 0.15,
+   "4>5": 0.06,
+   "1>5": 0.06,
+   "10>5": 0.02
+  },
+  "rotulos": [
+   {
+    "t": "Koninkrijk Groot-Brittannië",
+    "tipo": "pais",
+    "lon": -3.3,
+    "lat": 51.5,
+    "partir": true
+   },
+   {
+    "t": "Koninkrijk Frankrijk",
+    "tipo": "pais",
+    "lon": 3,
+    "lat": 45.2,
+    "partir": true
+   },
+   {
+    "t": "Verenigde Provinciën",
+    "tipo": "menor",
+    "lon": 5.7,
+    "lat": 52.4,
+    "partir": true
+   },
+   {
+    "t": "Oostenrijkse Nederlanden",
+    "tipo": "menor",
+    "lon": 4.6,
+    "lat": 50.6,
+    "partir": true
+   },
+   {
+    "t": "Heilige Roomse Rijk",
+    "tipo": "pais",
+    "lon": 10.4,
+    "lat": 50,
+    "partir": true
+   },
+   {
+    "t": "Zwitsers Eedgenootschap",
+    "tipo": "menor",
+    "lon": 7.2,
+    "lat": 46.62,
+    "partir": true,
+    "det": 2
+   },
+   {
+    "t": "Koninkrijk Sardinië",
+    "tipo": "menor",
+    "lon": 7.2,
+    "lat": 45.75,
+    "partir": true,
+    "det": 2
+   },
+   {
+    "t": "Milaan",
+    "tipo": "menor",
+    "lon": 9.25,
+    "lat": 45.45
+   },
+   {
+    "t": "Republiek Venetië",
+    "tipo": "menor",
+    "lon": 10.75,
+    "lat": 44.98,
+    "partir": true
+   },
+   {
+    "t": "Noordzee",
+    "tipo": "mar",
+    "lon": 3.4,
+    "lat": 53.4
+   },
+   {
+    "t": "Het Kanaal",
+    "tipo": "mar",
+    "lon": -1.8,
+    "lat": 50.1,
+    "partir": true
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Genève",
+    "det": 2,
+    "fechas": "1712-1728 en 1754",
+    "lon": 6.146,
+    "lat": 46.204,
+    "t": "Hij wordt geboren op 28 juni 1712, als zoon van een horlogemaker; zijn moeder sterft een paar dagen later. Zijn vader leert hem lezen met romans en met Plutarchus, en wanneer die na een ruzie de stad moet ontvluchten, wordt de jongen toevertrouwd aan een dominee in het dorp Bossey. Hij is leerling-graveur tot hij op zijn vijftiende terugkomt van een wandeling, de stadspoorten gesloten vindt en besluit niet terug te keren. In 1754 komt hij terug en krijgt hij zijn calvinistische geloof en zijn burgerschap van Genève terug."
+   },
+   {
+    "lugar": "Annecy",
+    "det": 2,
+    "fechas": "1728-1730",
+    "lon": 6.129,
+    "lat": 45.899,
+    "t": "Een pastoor stuurt hem naar het huis van Françoise-Louise de Warens, een tot het katholicisme bekeerde dame die jonge protestanten opvangt. Zij wordt zijn beschermster en, jaren later, zijn minnares; hij noemt haar ‘mama’. Hij woont, met heen-en-weergereis, bij haar tot 1730."
+   },
+   {
+    "lugar": "Turijn",
+    "det": 2,
+    "fechas": "1728-1729",
+    "lon": 7.687,
+    "lat": 45.07,
+    "t": "Madame de Warens stuurt hem naar het tehuis voor catechumenen, waar hij het calvinisme afzweert en katholiek wordt. Daarna werkt hij als lakei in adellijke huizen. In de <em>Bekentenissen</em> vertelt hij dat hij een lint stal en een onschuldige dienstmeid van de diefstal beschuldigde: een wroeging die hem nooit meer losliet."
+   },
+   {
+    "lugar": "Chambéry (Les Charmettes)",
+    "det": 2,
+    "fechas": "1731-1740",
+    "lon": 5.928,
+    "lat": 45.556,
+    "t": "Hij keert terug naar madame de Warens, die nu in Chambéry woont, de hoofdstad van Savoye. In Les Charmettes, een landhuis aan de rand van de stad waar hij vanaf 1735 of 1736 woont, beleeft hij wat hij de gelukkigste jaren van zijn leven noemde, en hij leidt zichzelf op door filosofie, wetenschap en muziek te lezen."
+   },
+   {
+    "lugar": "Parijs",
+    "fechas": "1742-1743, 1744-1756 en 1770-1778",
+    "lon": 2.352,
+    "lat": 48.857,
+    "det": true,
+    "t": "Hij komt aan met een nieuw systeem om muziek te noteren, dat de Academie van Wetenschappen niet aanvaardt. Hij leeft van het kopiëren van partituren, leert Thérèse Levasseur kennen, zijn levensgezellin tot aan zijn dood (de vijf kinderen die ze krijgen, laat hij achter in het vondelingenhuis), en komt in de kring van Diderot: hij schrijft de artikelen over muziek voor de <em>Encyclopédie</em>. Hij wordt beroemd met het <em>Vertoog over de wetenschappen en de kunsten</em> (1750) en publiceert het <em>Vertoog over de oorsprong van de ongelijkheid</em> (1755). Hij keert in 1770 terug en brengt zijn laatste jaren door met het kopiëren van muziek en het schrijven van de <em>Overpeinzingen van een eenzame wandelaar</em>."
+   },
+   {
+    "lugar": "Venetië",
+    "fechas": "1743-1744",
+    "lon": 12.338,
+    "lat": 45.434,
+    "t": "Hij werkt als secretaris van de Franse ambassadeur, de graaf van Montaigu. Hij ontdekt de Italiaanse muziek, die hij tegenover de Franse zal verdedigen. Na een jaar ruzie met de ambassadeur, die hem niet betaalt, vertrekt hij. Hier bedenkt hij volgens de <em>Bekentenissen</em> een groot werk over de politieke instituties, waaruit <em>Het maatschappelijk verdrag</em> zal voortkomen."
+   },
+   {
+    "lugar": "Montmorency",
+    "fechas": "1756-1762",
+    "lon": 2.322,
+    "lat": 48.989,
+    "det": true,
+    "t": "Madame d'Épinay leent hem een huisje in het bos, de Ermitage; na de breuk met haar en met Diderot vestigt hij zich in het dorp. Het zijn zijn vruchtbaarste jaren: <em>Julie, of de nieuwe Héloïse</em> (1761), <em>Het maatschappelijk verdrag</em> en <em>Emile</em> (1762). Het Parlement van Parijs veroordeelt <em>Emile</em> om zijn religieuze ideeën en beveelt zijn arrestatie: op 9 juni 1762 vlucht hij naar Zwitserland."
+   },
+   {
+    "lugar": "Môtiers",
+    "det": 2,
+    "fechas": "1762-1765",
+    "lon": 6.611,
+    "lat": 46.911,
+    "t": "Ook Genève veroordeelt zijn boeken, en Bern zet hem uit zijn grondgebied. Hij vindt een toevlucht in dit dorp in het vorstendom Neuchâtel, waarvan de soeverein de koning van Pruisen is, Frederik II. Hij schrijft de <em>Brieven geschreven vanuit de bergen</em> (1764) tegen de autoriteiten van Genève. In september 1765, na een preek tegen hem, bekogelen de dorpelingen 's nachts zijn huis met stenen."
+   },
+   {
+    "lugar": "Sint-Pieterseiland",
+    "det": 2,
+    "fechas": "1765",
+    "lon": 7.181,
+    "lat": 47.083,
+    "t": "Hij brengt zes weken door op dit eiland in het meer van Biel, toen van Bern: volgens de vijfde van de <em>Overpeinzingen</em> de gelukkigste dagen van zijn leven, terwijl hij planten verzamelt en zich in een bootje laat meedrijven. Bern zet hem in oktober uit."
+   },
+   {
+    "lugar": "Wootton",
+    "fechas": "1766-1767",
+    "lon": -1.835,
+    "lat": 52.998,
+    "t": "Hume haalt hem in januari 1766 naar Engeland en bezorgt hem een pensioen van de koning. Hij vestigt zich in een landhuis in Staffordshire, Wootton Hall, en begint aan de <em>Bekentenissen</em>. Overtuigd dat Hume en zijn vrienden tegen hem samenzweren, breekt hij publiekelijk met hem, en in mei 1767 keert hij terug naar Frankrijk."
+   },
+   {
+    "lugar": "Ermenonville",
+    "fechas": "1778",
+    "lon": 2.695,
+    "lat": 49.126,
+    "det": true,
+    "t": "In mei 1778 aanvaardt hij de uitnodiging van de markies van Girardin om naar zijn park in Ermenonville te komen, ten noorden van Parijs. Hij sterft er op 2 juli en wordt begraven op het Populiereneiland, midden in het meer. In 1794 brengt de Revolutie zijn stoffelijk overschot over naar het Panthéon in Parijs."
    }
   ]
  },

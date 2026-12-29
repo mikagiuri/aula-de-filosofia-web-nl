@@ -967,8 +967,8 @@ const POLEMICAS = [
   ],
   "pregunta": "Moeten de overgeleverde traditie en voorzichtigheid de politiek sturen, of de universele rechten die de rede ontdekt?",
   "contexto": "In 1789 brak de Franse Revolutie uit en in Engeland vierden velen die, zoals dominee Richard Price in een beroemde preek. Edmund Burke, een Ierse politicus van de whig-partij die de Amerikaanse kolonisten had verdedigd, antwoordde op 1 november 1790 met zijn Beschouwingen over de revolutie in Frankrijk. Binnen enkele maanden reageerden Mary Wollstonecraft en Thomas Paine, samen met vele anderen.",
-  "tesis_a": "De samenleving kan niet vanaf nul worden herbouwd met abstracte principes. De overgeleverde instellingen bewaren de ervaring van vele generaties, en ze in één klap vernietigen leidt tot wanorde en geweld.",
-  "tesis_b": "Natuurlijke rechten gelden voor iedereen en geen enkele generatie kan de volgende binden. Instellingen verdienen alleen respect als ze het onderzoek van de rede doorstaan; Wollstonecraft voegde eraan toe dat die rechten ook voor vrouwen moeten gelden.",
+  "tesis_a": "De samenleving kan niet vanaf nul worden herbouwd met abstracte principes. De overgeleverde instituties bewaren de ervaring van vele generaties, en ze in één klap vernietigen leidt tot wanorde en geweld.",
+  "tesis_b": "Natuurlijke rechten gelden voor iedereen en geen enkele generatie kan de volgende binden. Instituties verdienen alleen respect als ze het onderzoek van de rede doorstaan; Wollstonecraft voegde eraan toe dat die rechten ook voor vrouwen moeten gelden.",
   "cita_a": {
    "t": "Het wordt een verbond niet alleen tussen de levenden, maar tussen hen die leven, hen die gestorven zijn en hen die geboren zullen worden.",
    "ref": "Burke, Beschouwingen over de revolutie in Frankrijk (1790), over de samenleving als contract"
@@ -977,7 +977,7 @@ const POLEMICAS = [
    "t": "Elke tijd en elke generatie moet in alle gevallen even vrij zijn om voor zichzelf te handelen als de tijden en generaties die haar voorafgingen.",
    "ref": "Paine, De rechten van de mens, 1e deel (1791)"
   },
-  "fuerte_a": "Niemand is wijs genoeg om een hele samenleving vanaf papier te ontwerpen. De gewoonten en instellingen die eeuwen hebben geduurd, bevatten een praktische kennis die niet in een theorie past, en wanneer ze allemaal tegelijk worden omvergeworpen, wordt de leegte door geweld ingenomen.",
+  "fuerte_a": "Niemand is wijs genoeg om een hele samenleving vanaf papier te ontwerpen. De gewoonten en instituties die eeuwen hebben geduurd, bevatten een praktische kennis die niet in een theorie past, en wanneer ze allemaal tegelijk worden omvergeworpen, wordt de leegte door geweld ingenomen.",
   "fuerte_b": "Als traditie de maatstaf van het rechtvaardige was, zouden slavernij, erfelijke privileges en de onderwerping van vrouwen onaantastbaar zijn alleen omdat ze oud zijn. De doden hebben niet het recht om over de levenden te regeren.",
   "desenlace": "Wollstonecraft publiceerde haar Vindicatie van de rechten van de mens in november 1790, eerst zonder naam, en in 1792 de Vindicatie van de rechten van de vrouw, vooral gericht tegen Rousseau. Paine werd in 1792 wegens opruiing vervolgd en vluchtte naar Frankrijk. Het debat legde twee tradities vast die nog steeds tegenover elkaar staan: het conservatisme, met Burke als grondlegger, en het radicale liberalisme van de rechten.",
   "trucos": "Burke sprak over een “zwijnenmenigte” die de cultuur zou vertrappen, en zijn tegenstanders maakten van de uitdrukking een wapen; Paine verweet hem dat hij om koningin Marie-Antoinette huilde en de armen vergat: “hij heeft medelijden met het verenkleed en vergeet de vogel die sterft”. Wollstonecraft van haar kant schreef Burkes houding toe aan zijn voorliefde voor rangen en adel.",

@@ -942,7 +942,7 @@ const PISTAS = [
    "titulo": "Je kunt nu nadenken over persoonlijke identiteit",
    "parrafos": [
     "Persoonlijke identiteit stelt de vraag wat je door de tijd heen numeriek dezelfde persoon maakt. Locke plaatst die in het geheugen en het bewustzijn; Reid werpt tegen dat het geheugen hiaten heeft; en de fissiecasus bracht Parfit ertoe te denken dat misschien niet de identiteit belangrijk is.",
-    "Om verder te gaan: probeer het dilemma ‘De twee die ontwaken’ en vergelijk het met Hume, voor wie er geen vast ik is, maar opeenvolgende waarnemingen."
+    "Om verder te gaan: probeer het dilemma ‘De twee die ontwaken’ en vergelijk het met Hume, voor wie er geen vast ik is, maar opeenvolgende percepties."
    ]
   }
  },
@@ -5225,13 +5225,13 @@ const PISTAS = [
    {
     "fase": "Fase 2 · Verdieping",
     "etiqueta": "Nieuwe vraag",
-    "pregunta": "Wat zijn volgens de stoïcijnen de passies, en welke kritiek kan daarop worden gegeven?",
+    "pregunta": "Wat zijn volgens de stoïcijnen de hartstochten, en welke kritiek kan daarop worden gegeven?",
     "intro": [
      "Een klasgenoot geeft je een duw in de gang en je wordt woedend. Later kom je erachter dat hij was gestruikeld. De woede zakt ineens. Wat is er veranderd: wat er gebeurde of wat je dacht dat er gebeurde?"
     ],
     "pistas": [
-     "Om het concreet te maken: Chrysippus stelde dat een passie een <em>oordeel</em> is, en dan ook nog een verkeerd oordeel. Woede bijvoorbeeld is geloven dat iemand je onrechtvaardig heeft geschaad en dat hij daarvoor moet boeten. Verander het oordeel en de emotie verandert, zoals jou in de gang overkwam.",
-     "Seneca nuanceert in <em>Over de woede</em>: er zijn reacties die we niet kiezen, zoals opschrikken van een donderslag, en die zijn nog geen passies. De passie begint wanneer we onze <em>instemming</em> geven aan die eerste indruk.",
+     "Om het concreet te maken: Chrysippus stelde dat een hartstocht een <em>oordeel</em> is, en dan ook nog een verkeerd oordeel. Woede bijvoorbeeld is geloven dat iemand je onrechtvaardig heeft geschaad en dat hij daarvoor moet boeten. Verander het oordeel en de emotie verandert, zoals jou in de gang overkwam.",
+     "Seneca nuanceert in <em>Over de woede</em>: er zijn reacties die we niet kiezen, zoals opschrikken van een donderslag, en die zijn nog geen hartstochten. De hartstocht begint wanneer we onze <em>instemming</em> geven aan die eerste indruk.",
      "Daarom is het doel, de <em>apátheia</em>, niet om kil te zijn, maar om je niet te laten meeslepen; en filosofie wordt beoefend als een training: Marcus Aurelius liep elke avond zijn dag na, en in de 20e eeuw erkenden de cognitieve therapieën die erfenis.",
      "De kritiekpunten: de basis ervan is een kosmos die geordend is door een goddelijke rede (<em>lógos</em>) die niet iedereen deelt; het onderscheid tussen wat ik onder controle heb en wat niet is te scherp (William Irvine voegt een derde vakje toe: wat ik <strong>gedeeltelijk</strong> onder controle heb); en moet ik een onrecht rustig aanvaarden? Voorstanders wijzen erop dat <strong>rechtvaardigheid</strong> een van de vier deugden is."
     ],
@@ -5239,7 +5239,7 @@ const PISTAS = [
      "pregunta": "Wat is de stoïcijnse <em>apátheia</em>?",
      "opciones": [
       [
-       "Je niet laten meeslepen door de passies, niet de afwezigheid van alle emotie.",
+       "Je niet laten meeslepen door de hartstochten, niet de afwezigheid van alle emotie.",
        true
       ],
       [
@@ -5264,10 +5264,10 @@ const PISTAS = [
     "rescate": [
      {
       "boton": "Toon de uitleg",
-      "etiqueta": "Passies en kritieken",
-      "titulo": "De passies als oordelen",
+      "etiqueta": "Hartstochten en kritieken",
+      "titulo": "De hartstochten als oordelen",
       "definicion": [
-       "<strong>Chrysippus</strong>: een passie is een verkeerd oordeel. <strong>Seneca</strong>: de passie begint wanneer je instemt met een eerste indruk die je niet kiest.",
+       "<strong>Chrysippus</strong>: een hartstocht is een verkeerd oordeel. <strong>Seneca</strong>: de hartstocht begint wanneer je instemt met een eerste indruk die je niet kiest.",
        "De <strong>apátheia</strong> is je niet laten meeslepen; de wijze heeft goede emoties, zoals serene vreugde.",
        "Kritieken: de kosmos van de <em>lógos</em>; de tweedeling van wat controleerbaar is, te scherp (Irvine); en het politieke risico van het aanvaarden van onrecht, waarop de deugd van rechtvaardigheid en het stoïcijnse kosmopolitisme een antwoord bieden."
       ],
@@ -5305,7 +5305,7 @@ const PISTAS = [
   "cierre": {
    "titulo": "Je kent nu de stoïcijnse ethiek",
    "parrafos": [
-    "Voor de stoïcijnen is de deugd het enige goed, met zijn vier gezichten; al het andere is onverschillig. Passies zijn verkeerde oordelen, en het doel is je niet te laten meeslepen, door jezelf elke dag te trainen.",
+    "Voor de stoïcijnen is de deugd het enige goed, met zijn vier gezichten; al het andere is onverschillig. Hartstochten zijn verkeerde oordelen, en het doel is je niet te laten meeslepen, door jezelf elke dag te trainen.",
     "Je vindt het in het onderdeel <a href=\"#teoria/fil-t5/4\">“De grote materiële ethieken”</a> van Thema 5. Om verder te gaan: “Wat is deugd volgens Aristoteles?”."
    ],
    "siguiente": "fil-virtud"
@@ -5625,7 +5625,7 @@ const PISTAS = [
      "Iemand zegt in dezelfde zin: “Dit land heeft een efficiënte staat, is een oude natie en is mijn vaderland.” Zegt hij vier keer hetzelfde?"
     ],
     "pistas": [
-     "Om concreet te worden: de <em>staat</em> is een <em>juridische</em> realiteit: een soevereine macht over een grondgebied en een bevolking, met zijn instellingen (regering, parlement, rechtbanken).",
+     "Om concreet te worden: de <em>staat</em> is een <em>juridische</em> realiteit: een soevereine macht over een grondgebied en een bevolking, met zijn instituties (regering, parlement, rechtbanken).",
      "Het <em>land</em> is vooral een grondgebied, met zijn geografie en zijn bestuur: dat is wat je op een kaart ziet.",
      "De <em>natie</em> is een gemeenschap die zich verbonden voelt door een gedeelde geschiedenis, taal of cultuur. En het <em>vaderland</em> benoemt de affectieve band ermee: je ergens thuis voelen.",
      "Het zijn vier verschillende niveaus —het <strong>juridische</strong>, het <strong>territoriale</strong>, het <strong>culturele</strong> en het <strong>emotionele</strong>— die wel of niet kunnen samenvallen. De zin uit het voorbeeld zegt vier dingen, niet één."
@@ -5640,12 +5640,12 @@ const PISTAS = [
       [
        "Natie.",
        false,
-       "De natie is een culturele gemeenschap: ze kan bestaan zonder eigen instellingen."
+       "De natie is een culturele gemeenschap: ze kan bestaan zonder eigen instituties."
       ],
       [
        "Vaderland.",
        false,
-       "Het vaderland is een affectieve band, geen instelling."
+       "Het vaderland is een affectieve band, geen institutie."
       ],
       [
        "Land.",
@@ -5653,7 +5653,7 @@ const PISTAS = [
        "Het land is vooral een grondgebied."
       ]
      ],
-     "ok": "Goed: de staat is macht met instellingen.",
+     "ok": "Goed: de staat is macht met instituties.",
      "mal": "Nog niet."
     },
     "rescate": [
@@ -5678,7 +5678,7 @@ const PISTAS = [
         [
          "Tot het juridische: de staat.",
          false,
-         "Het gaat niet over wetten of instellingen."
+         "Het gaat niet over wetten of instituties."
         ],
         [
          "Tot het territoriale: het land.",
@@ -5700,7 +5700,7 @@ const PISTAS = [
       "etiqueta": "Definitie en uitleg",
       "titulo": "Vier niveaus",
       "definicion": [
-       "<strong>staat</strong>: soevereine macht over een grondgebied en een bevolking, met instellingen (juridisch niveau).",
+       "<strong>staat</strong>: soevereine macht over een grondgebied en een bevolking, met instituties (juridisch niveau).",
        "<strong>land</strong>: grondgebied, met zijn geografie en bestuur (territoriaal niveau).",
        "<strong>natie</strong>: gemeenschap verbonden door geschiedenis, taal of cultuur (cultureel niveau). <strong>vaderland</strong>: affectieve band ermee (emotioneel niveau)."
       ],
@@ -6038,7 +6038,7 @@ const PISTAS = [
      "Een eeuw geleden mochten vrouwen in de meeste landen niet stemmen. Veranderde dat omdat een parlement dat op een dag besloot, of gebeurde er eerst iets?"
     ],
     "pistas": [
-     "Om te landen: niet alle politiek verloopt via partijen en stembussen. <em>Sociale bewegingen</em> organiseren mensen van buiten de instellingen om wetten en gewoonten te veranderen.",
+     "Om te landen: niet alle politiek verloopt via partijen en stembussen. <em>Sociale bewegingen</em> organiseren mensen van buiten de instituties om wetten en gewoonten te veranderen.",
      "Voorbeelden: de suffragettebeweging, de burgerrechtenbeweging, de arbeidersbeweging, het feminisme, het ecologisme. Veel rechten die nu vanzelfsprekend lijken, werden veroverd door aanhoudende sociale druk voordat ze de parlementen bereikten.",
      "Een van hun instrumenten is <em>burgerlijke ongehoorzaamheid</em>. Henry David Thoreau verdedigde die in de 19e eeuw door te weigeren een belasting te betalen die slavernij en oorlog in stand hield; Gandhi en Martin Luther King maakten er een massastrategie van.",
      "Wat haar onderscheidt van een <strong>gewoon misdrijf</strong>: ze zoekt geen eigen voordeel en wil zich niet verbergen, maar een norm veranderen door een beroep te doen op <strong>gedeelde principes</strong>. Of de wet altijd moet worden gehoorzaamd, of wanneer het legitiem is om haar niet te gehoorzamen, blijft een open debat."
@@ -6363,7 +6363,7 @@ const PISTAS = [
      "pregunta": "Wat weten degenen die de regels achter de sluier van onwetendheid kiezen niet?",
      "opciones": [
       [
-       "Welke plaats ze in de samenleving zullen innemen: hun rijkdom, hun gezondheid, hun geslacht, hun talent…",
+       "Welke plaats ze in de samenleving zullen innemen: hun rijkdom, hun gezondheid, hun sekse, hun talent…",
        true
       ],
       [
@@ -6432,7 +6432,7 @@ const PISTAS = [
       "titulo": "Oorspronkelijke positie en sluier van onwetendheid",
       "definicion": [
        "De <strong>oorspronkelijke positie</strong> is de denkbeeldige situatie waarin de principes van rechtvaardigheid worden gekozen.",
-       "De <strong>sluier van onwetendheid</strong> verhindert dat degenen die kiezen weten welke plaats zij zullen innemen: hun rijkdom, hun talent, hun geslacht, hun gezondheid…",
+       "De <strong>sluier van onwetendheid</strong> verhindert dat degenen die kiezen weten welke plaats zij zullen innemen: hun rijkdom, hun talent, hun sekse, hun gezondheid…",
        "Zo wordt niemand bij het kiezen door toeval bevoordeeld of benadeeld, en zijn de regels onpartijdig."
       ],
       "comprobacion": {
