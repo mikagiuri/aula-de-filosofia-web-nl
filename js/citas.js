@@ -1316,7 +1316,9 @@ const CITAS = [
   "o": "Over de republiek (54-51 v.Chr.), boek VI, 26 (“Droom van Scipio”), eigen vertaling",
   "e": "oud",
   "sen": "In de droom van Scipio stelt Cicero dat het ware ik de geest of de ziel is, niet het sterfelijke lichaam dat men ziet: het lichaam sterft, maar de ziel is wat wij werkelijk zijn.",
-  "uso": "Om de platoonse erfenis in Rome uit te leggen en de relatie tussen ziel en lichaam, of in een betoog over persoonlijke identiteit."
+  "uso": "Om de platoonse erfenis in Rome uit te leggen en de relatie tussen ziel en lichaam, of in een betoog over persoonlijke identiteit.",
+  "id": "ciceron",
+  "img": "media/retratos/biografias/ciceron.jpg"
  },
  {
   "c": "Ga niet naar buiten; keer terug naar jezelf: in het innerlijk van de mens woont de waarheid. En als je ontdekt dat je natuur veranderlijk is, ga dan ook nog verder dan jezelf.",
@@ -1555,7 +1557,8 @@ const CITAS = [
   "e": "hedendaags",
   "img": "media/retratos/museo2/weil.jpg",
   "sen": "Voor Simone Weil begint het helpen van wie lijdt met iets eenvoudigs en moeilijks: hem of haar echt aandacht geven, zich interesseren voor zijn of haar concrete ellende in plaats van hem of haar als zomaar een geval te zien.",
-  "uso": "Om de ethiek van de aandacht van Simone Weil te presenteren, of in een betoog over mededogen, zorg en naastenliefde."
+  "uso": "Om de ethiek van de aandacht van Simone Weil te presenteren, of in een betoog over mededogen, zorg en naastenliefde.",
+  "id": "weil"
  },
  {
   "c": "Als alle mannen vrij geboren worden, waarom worden alle vrouwen dan als slavinnen geboren? Zo worden ze ongetwijfeld geboren als onderworpen zijn aan de onstandvastige, onzekere, onbekende en willekeurige wil van mannen de volmaakte toestand van slavernij is.",

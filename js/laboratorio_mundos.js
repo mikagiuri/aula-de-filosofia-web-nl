@@ -107,6 +107,7 @@ const LABMP = {
   "notaSinA": "In een eindige wereld is er altijd een eerste ogenblik, een eerste oorzaak en een laatste deel. Daarom passen de wereld zonder begin, de oneindige teruggang en de oneindige deling niet in de tabel: Isabelle construeert ze met de gehele en natuurlijke getallen (modelo_antitesis1, modelo_antitesis2, modelo_antitesis3).",
   "choqueIsa": "Isabelle bewijst dat deze premissen in elke wereld botsen, ook in een oneindige ({t}).",
   "mundoCosmos": "Van het zijn naar de kosmos",
+  "mundoTract": "De logische ruimte",
   "ledeCosmos": "Parmenides redeneert vanuit zeer weinig premissen: wat is, is, en het niet-zijn is niet. Daaruit leidt hij af dat het zijn niet geboren wordt, niet verandert en één is. Hier wordt het bewijs gescheiden in zijn premissen, en men ziet welke het werk doet. Daarna komen zijn erfgenamen, die elk een andere premisse loslaten: de atomisten laten de leegte toe; Melissus, zonder iets los te laten, zet een stap die niet geldig is; en Plato, in de Timaeus, splitst het probleem in twee niveaus, wat altijd is en wat wordt, en stelt een maker voor, de demiurg.",
   "notaDefsCosmos": "Hier zijn er dingen en ogenblikken. “Is” wordt gelezen als “er is”: <code>ExisteEn(x, t)</code>, x is op ogenblik t. <code>Claro(x, t)</code> staat voor elke kwaliteit die kan veranderen, zoals de heldere kleur van fragment B8. De relaties van de <em>Timaeus</em> gaan niet over tijd, behalve die van beginnen.",
   "defsCosmos": "Definities",
@@ -166,6 +167,7 @@ const LABMP = {
   "gQVias": "Wat bewijzen de vijf wegen van Thomas werkelijk?",
   "gQAnt": "Heeft de wereld een begin? Is er vrijheid?",
   "gQCosmos": "Kan iets veranderen? Wie heeft de kosmos gemaakt?",
+  "gQTract": "Is de wereld de dingen of de feiten?",
   "gSobre": "Over deze theorie: waar ze over gaat en de bijbehorende definities",
   "gReto": "Uitdaging {k} van {n}",
   "gAnterior": "Vorige uitdaging",
@@ -2005,8 +2007,8 @@ const LABMP = {
     "d": "De dichotomie van Zeno: 1/2 + 1/4 + 1/8 + … = 1. In Isabelle schrijf je “(λn. (1/2) ^ Suc n) sums 1” (“Suc n” is n + 1) en je bewijst het met twee stellingen uit zijn bibliotheek over reeksen: oneindig veel helften tellen op tot een eindige afstand."
    }
   ],
-  "pdf": "Download het Isabelle-werkboek (PDF, 79 pagina's)",
-  "tTeorias": "De 15 theorieën, met hun 298 resultaten",
+  "pdf": "Download het Isabelle-werkboek (PDF, 83 pagina’s)",
+  "tTeorias": "De 16 theorieën, met hun 312 resultaten",
   "nota": "De bewijzen zijn geschreven in de taal van Isabelle, met de commentaren in het Spaans. Ze zijn allemaal gecontroleerd met Isabelle2025-2.",
   "teorias": [
    {
@@ -2083,6 +2085,11 @@ const LABMP = {
     "f": "Timeo_demiurgo",
     "t": "Van het zijn naar de kosmos: de Demiurg",
     "d": "De Timaeus: de maker, het model en de tijd."
+   },
+   {
+    "f": "Tractatus_espacio_logico",
+    "t": "De logische ruimte: het begin van de Tractatus",
+    "d": "Wittgenstein, aforismen 1 tot en met 2.063: feiten, mogelijke werelden en onafhankelijkheid."
    }
   ]
  },
@@ -3153,5 +3160,76 @@ const LABMP = {
     "notaNo": "Met “Niets heeft twee scheppers” aangevinkt kan dit niet gebeuren: het geschapene heeft hooguit één schepper. Verwijder deze en probeer opnieuw."
    }
   ]
+ },
+ "tractatus": {
+  "titulo": "De logische ruimte: het begin van de Tractatus",
+  "nPasos": "5 stappen",
+  "lede": "Ludwig Wittgenstein opent de <em>Tractatus logico-philosophicus</em> (1921) met een verrassende stelling: de wereld is niet het geheel van de dingen, maar dat van de feiten. Aan deze tafel bouw je werelden met atomaire feiten en ga je na wat er volgt uit de eerste proposities van het boek, van 1 tot en met 2.063. Elk resultaat is bewezen in Isabelle.",
+  "nota": "Alleen het begin, het logische deel. De rest van het boek (het beeld, de waarheidsfuncties en wat niet gezegd kan worden) komt aan deze tafel niet aan bod.",
+  "sachverhalt": "Wittgenstein noemt de atomaire feiten <em>Sachverhalte</em>; in het Nederlands kun je dat vertalen als “standen van zaken” of “atomaire feiten”. Hij gaf er nooit een voorbeeld van: die van deze tafel zijn speelgoedvoorbeelden, om te zien hoe het idee werkt.",
+  "hechos": [
+   "het regent",
+   "het waait",
+   "het is nacht",
+   "de deur staat open"
+  ],
+  "nHechos": "Atomaire feiten",
+  "seDa": "doet zich voor",
+  "noSeDa": "doet zich niet voor",
+  "noSe": "weet ik niet",
+  "ninguno": "geen enkel feit",
+  "citas": {
+   "1": "De wereld is alles wat het geval is.",
+   "2": "Wat het geval is, het feit, is het zich voordoen van standen van zaken.",
+   "1.1": "De wereld is het geheel van de feiten, niet van de dingen.",
+   "1.11": "De wereld is bepaald door de feiten en doordat dit alle feiten zijn.",
+   "1.12": "Want het geheel van de feiten bepaalt wat het geval is en ook alles wat niet het geval is.",
+   "1.13": "De feiten in de logische ruimte zijn de wereld.",
+   "1.21": "Iets kan het geval zijn of niet het geval zijn, en al het overige gelijk blijven.",
+   "2.06": "Het zich voordoen en het zich niet voordoen van standen van zaken is de werkelijkheid.",
+   "2.061": "De standen van zaken zijn onafhankelijk van elkaar.",
+   "2.062": "Uit het zich voordoen of zich niet voordoen van een stand van zaken kan niet worden afgeleid dat een andere zich voordoet of niet voordoet.",
+   "2.063": "De gehele werkelijkheid is de wereld."
+  },
+  "traduccion": "Citaten: eigen vertaling uit het Duits (Logisch-philosophische Abhandlung, 1921).",
+  "p1T": "De wereld, dat zijn de feiten",
+  "p1Txt": "Zet de atomaire feiten aan en uit. Elke combinatie is een andere wereld. Wat erin voorkomt (de regen, de wind, de nacht, de deur) is in alle werelden hetzelfde; wat van de ene wereld tot de andere verandert, zijn de feiten.",
+  "positivos": "Doen zich voor (positieve feiten):",
+  "negativos": "Doen zich niet voor (negatieve feiten):",
+  "p1Nota": "De twee lijsten samen zijn de werkelijkheid (2.06), en de gehele werkelijkheid is de wereld (2.063): als je weet wat zich voordoet, weet je ook wat zich niet voordoet.",
+  "p2T": "De logische ruimte",
+  "p2Txt": "Met {n} atomaire feiten zijn er {m} combinaties: dat zijn alle mogelijke werelden. Die van jou is gemarkeerd. Klik op een andere om ernaartoe te gaan.",
+  "p2Nota": "Wittgenstein maakt dezelfde berekening in 4.27: bij n standen van zaken zijn er 2 tot de macht n mogelijkheden dat ze zich voordoen of niet voordoen.",
+  "p3T": "Eén feit veranderen en de rest gelijk laten",
+  "p3Txt": "Verander vanuit jouw wereld één enkel feit. De werelden die je zo bereikt, zijn haar buren; in de logische ruimte hierboven hebben ze een stippelrand. Door de feiten één voor één te veranderen bereik je elke wereld: dat is wat 1.21 oplevert als er een eindig aantal feiten is.",
+  "bCambiar": "“{h}” veranderen",
+  "p3Infinito": "Met oneindig veel atomaire feiten, een mogelijkheid die Wittgenstein in 4.2211 openlaat, is dat niet meer genoeg: vanuit een wereld waarin zich weinig feiten voordoen, kom je door ze één voor één te veranderen nooit in een wereld waarin zich er oneindig veel voordoen.",
+  "p4T": "“En doordat dit alle feiten zijn”",
+  "p4Txt": "Zeg wat je van elk feit weet. Zolang er één overblijft waarvan je niets weet, is er meer dan één wereld verenigbaar met wat je weet: de feiten die je kent, zijn niet genoeg om de wereld vast te leggen. Pas als je het van alle weet, blijft er één over.",
+  "compatibles": "Werelden die verenigbaar zijn met wat je weet: {k} van {m}.",
+  "unoSolo": "Er blijft maar één wereld over: je hebt haar vastgelegd.",
+  "p4Ver": "In de logische ruimte van stap 2 zijn de verenigbare werelden gemarkeerd.",
+  "p5T": "De uitdaging: wat zegt 2.062 echt?",
+  "p5Txt": "Vink een verzameling werelden aan, alsof alleen die mogelijk waren. De tafel controleert twee dingen: of ze voldoet aan 2.062, paarsgewijs opgevat (elk paar feiten komt voor in zijn vier combinaties), en of ze voldoet aan 1.21 (vanuit elke aangevinkte wereld kom je, als je één feit verandert, in een andere aangevinkte wereld).",
+  "bPares": "Probeer het met de even werelden",
+  "bTodos": "Alles aanvinken",
+  "bVaciar": "Alles uitvinken",
+  "paresNota": "De even werelden zijn die waarin zich een even aantal feiten voordoet.",
+  "dosNota": "Met maar twee feiten vragen 2.062 en 1.21 hetzelfde. Probeer het met drie of vier.",
+  "r2062ok": "Voldoet aan 2.062: elk paar feiten komt voor in zijn vier combinaties.",
+  "r2062mal": "Voldoet niet aan 2.062: tussen “{a}” en “{b}” ontbreekt een combinatie: het eerste {p}, het tweede {q}.",
+  "r121ok": "Voldoet aan 1.21: vanuit elke aangevinkte wereld kom je, als je één feit verandert, in een andere aangevinkte wereld.",
+  "r121mal": "Voldoet niet aan 1.21: als je vanuit de wereld {w} “{a}” verandert, kom je buiten de aangevinkte werelden.",
+  "rTodo": "Dit zijn alle mogelijke werelden: de hele logische ruimte.",
+  "rNoTodo": "Er ontbreken {k} van de {m} mogelijke werelden.",
+  "rVacio": "Vink minstens één wereld aan.",
+  "hallazgo": "Dit is de ontdekking: aan 2.062, paarsgewijs opgevat, is voldaan, maar aan 1.21 niet, en er ontbreken werelden. Dus 2.062 zegt minder dan 1.21. Welke van de twee zegt wat Wittgenstein bedoelde met “onafhankelijk”?",
+  "otraLectura": "2.062 paarsgewijs lezen is maar één lezing. Er is ook een sterkere: zelfs uit meerdere feiten samen kun je niet afleiden of een ander feit zich voordoet of niet. In die lezing vragen 2.062 en 1.21 aan deze tafel hetzelfde: alle mogelijke werelden.",
+  "casiInmediato": "Dit resultaat is bijna onmiddellijk duidelijk: het volgt uit de manier waarop we “wereld” hebben gedefinieerd.",
+  "selloOk": "Bewezen in Isabelle",
+  "selloSi": "Ja",
+  "selloNo": "Nee",
+  "pensar": "Om over na te denken: Wittgenstein gaf nooit een voorbeeld van een atomair feit. In 1929, in “Enkele opmerkingen over de logische vorm”, zag hij zelf een probleem met kleuren: een en dezelfde vlek kan niet tegelijk rood en groen zijn, dus die twee feiten zijn niet onafhankelijk. Is “het regent” een atomair feit, of bestaat het uit andere feiten? Is er een feit dat van geen enkel ander afhangt?",
+  "pie": "Theorie van Isabelle: Tractatus_espacio_logico. Lezing die bij het formaliseren is vastgelegd: een wereld is de verzameling van de atomaire feiten die zich voordoen, en de logische ruimte die van al hun combinaties."
  }
 };
