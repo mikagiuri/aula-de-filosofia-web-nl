@@ -5448,7 +5448,7 @@ const QUIZZES = {
      "Het wordt als wet aanvaard zolang niemand haar heeft weerlegd"
     ],
     "a": 0,
-    "fb": "Nadat je de hypothese hebt geformuleerd, leid je de gevolgen ervan af en toets je ze met experimenten; als ze worden bevestigd, wordt het een wet, en zo niet, dan zoek je een andere."
+    "fb": "Nadat je de hypothese hebt geformuleerd, leid je de gevolgen ervan af en toets je ze met experimenten; als ze uitkomen, is de hypothese voorlopig bevestigd, en zo niet, dan stel je haar bij of zoek je een andere."
    },
    {
     "q": "Wat gebeurt er volgens Popper met een theorie die veel pogingen om haar te weerleggen heeft doorstaan?",
@@ -7991,7 +7991,7 @@ const QUIZZES = {
     "fb": "Nepnieuws of fake news zijn verzonnen nieuwsberichten die zich razendsnel verspreiden, vooral via sociale media."
    },
    {
-    "q": "Wat kan de rede volgens de sceptici bereiken?",
+    "q": "Wat kan de rede volgens de scepticus Carneades bereiken?",
     "o": [
      "Absolute en onveranderlijke waarheden",
      "Min of meer waarschijnlijke meningen",
@@ -7999,7 +7999,7 @@ const QUIZZES = {
      "De overeenstemming van iedereen na de dialoog"
     ],
     "a": 1,
-    "fb": "Volgens de sceptici bereikt de rede alleen min of meer waarschijnlijke meningen, nooit absolute zekerheden; daarom stellen zij voor het oordeel op te schorten."
+    "fb": "Volgens Carneades bereikt de rede alleen min of meer waarschijnlijke meningen, nooit absolute zekerheden; maar het waarschijnlijke is genoeg om te leven en te handelen."
    },
    {
     "q": "Van alle soorten kennis, welke heeft volgens de tekst een bijzonder aanzien verworven?",

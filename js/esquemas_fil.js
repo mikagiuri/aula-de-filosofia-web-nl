@@ -581,7 +581,7 @@ const ESQUEMAS_FIL = {
   "block": "F1",
   "tema": "Filosofie · Thema 3",
   "title": "De wetenschap en haar methode",
-  "mermaid": "flowchart TD\n  ci[\"DE WETENSCHAP\"]:::axis\n  met[\"hypothetisch-deductieve methode\"]:::key\n  h[\"probleem, hypothese, toetsing, wet\"]\n  pop[\"Popper: falsificationisme\"]:::key\n  p1[\"een theorie is wetenschappelijk als ze weerlegd kan worden\"]\n  kuhn[\"Kuhn: paradigma's\"]:::key\n  ku[\"normale wetenschap, crisis, revolutie, nieuw paradigma\"]\n  ci --> met --> h\n  ci --> pop --> p1\n  ci --> kuhn --> ku\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "mermaid": "flowchart TD\n  ci[\"DE WETENSCHAP\"]:::axis\n  met[\"hypothetisch-deductieve methode\"]:::key\n  h[\"probleem, hypothese, toetsing, hypothese voorlopig bevestigd\"]\n  pop[\"Popper: falsificationisme\"]:::key\n  p1[\"een theorie is wetenschappelijk als ze weerlegd kan worden\"]\n  kuhn[\"Kuhn: paradigma’s\"]:::key\n  ku[\"normale wetenschap, crisis, revolutie, nieuw paradigma\"]\n  ci --> met --> h\n  ci --> pop --> p1\n  ci --> kuhn --> ku\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
   "v2": {
    "pregunta": "Hoe werkt de wetenschap en hoe ontwikkelt ze zich?",
    "raiz": "DE WETENSCHAPPELIJKE KENNIS",
@@ -617,7 +617,7 @@ const ESQUEMAS_FIL = {
        "t": "Hypothetisch-deductieve methode",
        "k": true,
        "a": "Galileo",
-       "d": "Probleem, hypothese, afgeleide consequenties en experimentele toetsing; als ze worden bevestigd, wet."
+       "d": "Probleem, hypothese, afgeleide consequenties en experimentele toetsing; als ze uitkomen, is de hypothese voorlopig bevestigd."
       }
      ]
     },

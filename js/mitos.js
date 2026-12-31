@@ -171,7 +171,7 @@ const MITOS = [
   "nom": "Θησεύς, koning van Athene",
   "rel": "Theseus keert terug naar Athene nadat hij op Kreta de Minotaurus heeft gedood, op een schip met dertig riemen. Om hem te eren bewaren de Atheners dat schip eeuwenlang. Als er een plank rot, halen ze die weg en zetten ze er een nieuwe voor in de plaats. Na verloop van tijd is er geen enkele plank van het oorspronkelijke schip meer over. Is het nog steeds het schip van Theseus?",
   "o": "Plutarchus, Leven van Theseus 23, 1, die vertelt dat filosofen erover discussieerden als voorbeeld van wat groeit en verandert. Thomas Hobbes voegde er in De corpore (II, 11, 7) nog een draai aan toe: en als iemand de oude planken bewaart en er een ander schip mee bouwt?",
-  "sen": "Het is de vraag naar identiteit door verandering heen: wat zorgt ervoor dat iets hetzelfde blijft als al zijn delen veranderen? Is het de materie, de vorm, de geschiedenis, de naam? Voor mensen geldt hetzelfde: bijna alle cellen van ons lichaam vernieuwen zich in de loop der jaren, en toch blijven we “ik” zeggen.",
+  "sen": "Het is de vraag naar identiteit door verandering heen: wat zorgt ervoor dat iets hetzelfde blijft als al zijn delen veranderen? Is het de materie, de vorm, de geschiedenis, de naam? Voor mensen geldt hetzelfde: veel cellen van ons lichaam vernieuwen zich in de loop der jaren, en toch blijven we “ik” zeggen.",
   "uso": "In de metafysica (identiteit, verandering en bestendigheid), met Heraclitus en Aristoteles, en bij het thema het ik en persoonlijke identiteit.",
   "p": "Ben je dezelfde persoon als toen je vijf was? Als je ja zegt, wat is er dan hetzelfde gebleven?",
   "amb": "werkelijkheid",

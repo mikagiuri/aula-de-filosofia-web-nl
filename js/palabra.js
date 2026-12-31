@@ -279,7 +279,7 @@ const PALABRA = {
   "materia": "Filosofie",
   "texto": [
    "In het democratische Athene had degene die kon spreken de macht: in de volksvergadering werd over wetten en oorlog gestemd, en in de rechtbanken moest iedereen zich alleen verdedigen. De <strong>sofisten</strong> verkochten die kennis: Gorgias pochte dat hij iedereen van alles kon overtuigen.",
-   "Plato wantrouwde die macht. In de <em>Gorgias</em> vergelijkt hij de retorica met cosmetica: het geeft de schijn van gezondheid zonder die te geven. Aristoteles, zijn leerling, ontkent dat niet, maar gaat een stap verder: als je met trucs kunt overtuigen, kun je ook met redenen overtuigen, en dat <strong>kan worden onderwezen</strong>. Daarom schrijft hij een <em>Retorica</em> en een <em>Poetica</em>: twee <em>tékhnai</em>, twee kunsten met regels."
+   "Plato wantrouwde die macht. In de <em>Gorgias</em> vergelijkt hij de retorica met de kookkunst: die geeft genot, maar geen gezondheid. Aristoteles, zijn leerling, ontkent dat niet, maar gaat een stap verder: als je met trucs kunt overtuigen, kun je ook met redenen overtuigen, en dat <strong>kan worden onderwezen</strong>. Daarom schrijft hij een <em>Retorica</em> en een <em>Poetica</em>: twee <em>tékhnai</em>, twee kunsten met regels."
   ],
   "cuidado": "Let op: voor de Grieken is <em>tékhne</em> niet “techniek” in de zin van machines. Het is elk weten-hoe dat kan uitleggen waarom het werkt: geneeskunde, navigatie, timmerwerk… en ook spreken en schrijven.",
   "lineaTit": "Van de sofisten naar de school",

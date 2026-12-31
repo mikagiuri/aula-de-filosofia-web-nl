@@ -195,7 +195,7 @@ const CITAS = [
   "uso": "Om de socratische methode en de filosofie als levenswijze uit te leggen, of in een betoog over waar denken toe dient."
  },
  {
-  "c": "De waarheid is niet in strijd met de waarheid, maar stemt ermee overeen en getuigt ervan.",
+  "c": "De waarheid spreekt de waarheid niet tegen, maar stemt ermee overeen en getuigt ervoor.",
   "a": "Averroes",
   "o": "Het beslissende traktaat (ca. 1179)",
   "e": "middeleeuws",

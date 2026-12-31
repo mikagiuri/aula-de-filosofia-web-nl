@@ -173,7 +173,7 @@ const PARADOJAS = [
   "enunciado": "De Atheners bewaarden het schip van Theseus en vervingen de verrotte planken door nieuwe, totdat er geen enkele originele plank meer over was. Is het nog steeds het schip van Theseus? En als iemand de oude planken had bewaard en ze weer in elkaar had gezet, welk van de twee zou dan het schip van Theseus zijn?",
   "problema": "Als de identiteit van de materie afhangt, is het schip dat met de oude planken is herbouwd het schip van Theseus. Als ze van de continuïteit afhangt (het is nooit opgehouden te varen en verzorgd te worden), is het gerepareerde schip het. Ze kunnen niet allebei zijn, want het zijn twee schepen.",
   "salidas": "<ul><li>De identiteit hangt af van de <strong>vorm en de functie</strong>, niet van de materie (een idee dat dicht bij Aristoteles staat).</li><li>De identiteit hangt af van de <strong>continuïteit</strong> in de tijd.</li><li>“Dezelfde zijn” is deels een <strong>conventie</strong>: het hangt af van waarvoor we het vragen (een museum, een scheepsregister, een rechtszaak).</li></ul>",
-  "pensar": "Bijna alle cellen van je lichaam vernieuwen zich om de paar jaar. Wat maakt dat jij nog steeds jij bent?"
+  "pensar": "Veel cellen in je lichaam vernieuwen zich om de paar jaar, maar bijna al je neuronen gaan een leven lang mee. Wat maakt dat jij nog steeds jij bent?"
  },
  {
   "id": "sivispacem",

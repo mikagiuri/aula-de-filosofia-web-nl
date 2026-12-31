@@ -1131,7 +1131,6 @@ const BIOGRAFIAS = {
    "fil-montaigne-ensayos"
   ],
   "primeros": [
-   "fil-t2",
    "fil-montaigne-ensayos"
   ]
  },
@@ -1503,9 +1502,9 @@ const BIOGRAFIAS = {
   "place": "Córdoba (al-Andalus)",
   "role": "filosoof, jurist en arts uit al-Andalus",
   "idea": "De waarheid kan de waarheid niet tegenspreken: de filosofische bewijsvoering en de openbaring komen overeen, hoewel elk zich tot een ander soort mensen richt.",
-  "bio": "<p>Abu-l-Walid Muhammad ibn Rushd, in het Westen bekend als Averroës, werd geboren in Córdoba in 1126. Hij was kadi (rechter) in Sevilla en Córdoba en arts aan het hof van de Almohaden. In opdracht van de kalief becommentarieerde hij de werken van Aristoteles, wat hem de bijnaam <strong>de Commentator</strong> opleverde. Rond 1195 viel hij in ongenade en werd hij verbannen naar Lucena; hoewel hij later werd gerehabiliteerd, stierf hij in 1198 in Marrakesh.</p>\n<p>Averroes wilde de authentieke Aristoteles herstellen en verdedigde de filosofie tegenover degenen die haar beschuldigden van strijdigheid met de islam, zoals al-Ghazali. In zijn <em>Doctrina decisiva</em> hield hij vol dat rede en openbaring niet met elkaar in tegenspraak kunnen zijn, omdat waarheid niet tegen waarheid ingaat. Wanneer een heilige tekst met een demonstratie lijkt te botsen, moet hij allegorisch worden geïnterpreteerd. Hij maakte bovendien onderscheid tussen degenen die overtuigd raken door demonstraties (de filosofen) en degenen die dat doen door retorische of dialectische argumenten. Daaruit ontstond de theorie van de <strong>dubbele waarheid</strong>, één voor het geloof en één voor de rede. Deze formulering is echter vooral te danken aan zijn Latijnse volgelingen, de <strong>averroïsten</strong>, meer dan aan Averroes zelf.</p>\n<p>Zijn commentaren, vertaald in het Latijn, waren doorslaggevend voor het feit dat het christelijke Westen Aristoteles in de 13e eeuw leerde kennen. Thomas van Aquino las hem aandachtig, hoewel hij enkele van zijn stellingen verwierp, zoals die van één enkel intellect voor de hele mensheid.</p>",
+  "bio": "<p>Abu-l-Walid Muhammad ibn Rushd, in het Westen bekend als Averroës, werd geboren in Córdoba in 1126. Hij was kadi (rechter) in Sevilla en Córdoba en arts aan het hof van de Almohaden. In opdracht van de kalief becommentarieerde hij de werken van Aristoteles, wat hem de bijnaam <strong>de Commentator</strong> opleverde. Rond 1195 viel hij in ongenade en werd hij verbannen naar Lucena; hoewel hij later werd gerehabiliteerd, stierf hij in 1198 in Marrakesh.</p>\n<p>Averroes wilde de authentieke Aristoteles herstellen en verdedigde de filosofie tegenover degenen die haar beschuldigden van strijdigheid met de islam, zoals al-Ghazali. In <em>Het beslissende traktaat</em> (in het Spaans ook vertaald als <em>Doctrina decisiva</em>) hield hij vol dat rede en openbaring niet met elkaar in tegenspraak kunnen zijn, omdat waarheid niet tegen waarheid ingaat. Wanneer een heilige tekst met een bewijs lijkt te botsen, moet hij allegorisch worden geïnterpreteerd. Hij maakte bovendien onderscheid tussen degenen die overtuigd raken door bewijzen (de filosofen) en degenen die dat doen door retorische of dialectische argumenten. Later werd hem de theorie van de <strong>dubbele waarheid</strong> toegeschreven, één voor het geloof en één voor de rede, maar hij beweerde het tegendeel. Het was de bisschop van Parijs die zijn Latijnse volgelingen, de <strong>averroïsten</strong>, er in 1277 van beschuldigde, en ook bij hen wijst niets erop dat zij haar zo verdedigd hebben.</p>\n<p>Zijn commentaren, vertaald in het Latijn, waren doorslaggevend voor het feit dat het christelijke Westen Aristoteles in de 13e eeuw leerde kennen. Thomas van Aquino las hem aandachtig, hoewel hij enkele van zijn stellingen verwierp, zoals die van één enkel intellect voor de hele mensheid.</p>",
   "obras": [
-   "Het beslissende woord",
+   "Het beslissende traktaat",
    "De incoherentie van de incoherentie",
    "Commentaren op Aristoteles",
    "Boek over de algemeenheden van de geneeskunde"
@@ -2776,6 +2775,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t1",
    "fil-t2-ampliacion",
    "fil-t6",
    "fil-grandes-preguntas",
@@ -2996,9 +2996,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t7"
   ],
-  "primeros": [
-   "fil-t7"
-  ]
+  "primeros": []
  },
  "hamann": {
   "name": "Johann Georg Hamann",
@@ -3052,6 +3050,33 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t6"
   ]
+ },
+ "jacobi": {
+  "name": "Friedrich Heinrich Jacobi",
+  "dates": "1743 – 1819",
+  "born": 1743,
+  "died": 1819,
+  "place": "Düsseldorf (Duitsland)",
+  "role": "filosoof en romanschrijver, criticus van de Verlichting",
+  "idea": "De rede die tot het uiterste wordt doorgevoerd, komt uit bij Spinoza en bij de ontkenning van de vrijheid; alleen een sprong van het geloof geeft ons God en de vrije persoon.",
+  "bio": "<p>Friedrich Heinrich Jacobi werd in 1743 in Düsseldorf geboren als zoon van een rijke koopman. Hij werd voor de handel opgeleid in Frankfurt en in Genève, waar hij Rousseau ontdekte, en was daarna belastingambtenaar van het hertogdom Gulik-Berg. Zijn landhuis in Pempelfort, bij Düsseldorf, was een ontmoetingsplaats van schrijvers. Hij schreef twee filosofische romans, <em>Allwill</em> en <em>Woldemar</em>. Op de vlucht voor de legers van de Franse Revolutie vestigde hij zich in Noord-Duitsland en vanaf 1805 in München, waar hij de Beierse Academie van Wetenschappen voorzat. Hij stierf er in 1819.</p>\n<p>Jacobi was de grote filosofische criticus van de Verlichting. In <em>Over de leer van Spinoza</em> (1785), geschreven in de vorm van brieven aan Mendelssohn, vertelde hij over zijn gesprek met Lessing en stelde hij dat elke rationele filosofie, als ze consequent is, eindigt in het systeem van Spinoza: een onpersoonlijke God en een wereld zonder vrijheid. De uitweg is een <strong>salto mortale</strong> naar het <strong>geloof</strong>, een onmiddellijke zekerheid die niet wordt bewezen. Hij bekritiseerde ook Kant: hij verweet hem dat hij het “ding op zich” nodig had om zijn systeem binnen te gaan, maar het er niet in kon handhaven. En in zijn open brief aan Fichte (1799) noemde hij een filosofie die alles tot het ik herleidt <strong>nihilisme</strong>.</p>",
+  "obras": [
+   "Woldemar (1779)",
+   "Over de leer van Spinoza, in brieven aan de heer Moses Mendelssohn (1785)",
+   "David Hume over het geloof, of idealisme en realisme (1787)",
+   "Brief aan Fichte (1799)"
+  ],
+  "anecdota": "<p>In juli 1774 reisde Goethe, die net <em>Werther</em> had gepubliceerd, over de Rijn en bracht hij enkele dagen door met Jacobi. Ze begrepen elkaar meteen. In Keulen bezochten ze het oude huis van de familie Jabach, en Goethe droeg zijn metgezellen zijn nieuwste balladen voor, waaronder “De koning van Thule”. Die nacht, toen ze zich al hadden teruggetrokken om te slapen, zocht Goethe Jacobi op om verder te praten. Zoals hij zelf vertelde, trilde het maanlicht op de brede Rijn terwijl zij bij het raam spraken. Goethe erkende dat Jacobi veel verder was dan hij in de studie van Spinoza. Elf jaar later zou Spinoza het middelpunt zijn van de polemiek die Jacobi ontketende.</p>",
+  "fuente": "Goethe, Dichtung und Wahrheit, boek XIV",
+  "tradicion": false,
+  "block": "ilu",
+  "subjects": [
+   "fil"
+  ],
+  "temas": [
+   "fil-t3"
+  ],
+  "primeros": []
  },
  "paley": {
   "name": "William Paley",
@@ -4126,6 +4151,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t1",
    "fil-t3"
   ]
  },
@@ -4203,6 +4229,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
    "fil-t2-ampliacion",
    "fil-t3",
    "fil-metafisica",
@@ -4380,7 +4407,8 @@ const BIOGRAFIAS = {
    "fil-t1",
    "fil-t2-ciencias",
    "fil-t2-ampliacion",
-   "fil-t3"
+   "fil-t3",
+   "fil-t5"
   ],
   "primeros": [
    "fil-t2-ampliacion"
@@ -4512,7 +4540,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
-   "fil-t2-ampliacion"
+   "fil-t2-ampliacion",
+   "fil-metafisica"
   ]
  },
  "sapir": {
@@ -4630,10 +4659,7 @@ const BIOGRAFIAS = {
    "fil-metafisica",
    "fil-t7"
   ],
-  "primeros": [
-   "fil-metafisica",
-   "fil-t7"
-  ]
+  "primeros": []
  },
  "carnap": {
   "name": "Rudolf Carnap",
@@ -4897,6 +4923,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
+   "fil-t2",
    "fil-t3",
    "fil-metafisica",
    "fil-t4",
@@ -4906,6 +4933,7 @@ const BIOGRAFIAS = {
    "fil-grandes-preguntas"
   ],
   "primeros": [
+   "fil-t2",
    "fil-t3",
    "fil-t4",
    "fil-t6"
@@ -5000,6 +5028,7 @@ const BIOGRAFIAS = {
    "fil-t2-ciencias",
    "fil-t2-ampliacion",
    "fil-metafisica",
+   "fil-t5",
    "fil-t2-explicar-beauvoir",
    "fil-grandes-preguntas",
    "fil-marxismos"
@@ -5376,6 +5405,9 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t7",
    "fil-grandes-preguntas"
+  ],
+  "primeros": [
+   "fil-t7"
   ]
  },
  "feyerabend": {
@@ -5507,6 +5539,9 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t7",
    "fil-grandes-preguntas"
+  ],
+  "primeros": [
+   "fil-t7"
   ]
  },
  "habermas": {
@@ -5973,6 +6008,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t2-ampliacion",
+   "fil-metafisica"
+  ],
+  "primeros": [
    "fil-metafisica"
   ]
  }

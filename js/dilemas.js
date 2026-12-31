@@ -131,7 +131,7 @@ const DILEMAS = [
    "Wat doe je als twee experts elkaar tegenspreken? Is er een criterium dat niet neerkomt op kiezen wie je het aardigst vindt?"
   ],
   "ysi": "En wat als het onderzoek zei wat jij al wilde geloven? Hume waarschuwde dat de rede “slaaf van de hartstochten” is: vertrouw je op het bewijs of op het bewijs dat jou uitkomt?",
-  "dato": "In 1847 toonde Ignaz Semmelweis met cijfers aan dat handen wassen de sterfte onder kraamvrouwen terugbracht van 18% naar 2%. Vooraanstaande artsen verwierpen dit decennialang: het bewijs was in tegenspraak met hun ervaring."
+  "dato": "In 1847 droeg Ignaz Semmelweis de artsen van zijn zaal op hun handen te wassen met chloorkalk. In 1844 was 8,2% van de moeders gestorven aan kraamvrouwenkoorts; in 1848 was dat 1,27%. Vooraanstaande artsen verwierpen dit decennialang: het bewijs was in tegenspraak met hun ervaring."
  },
  {
   "subject": "fil",
@@ -176,7 +176,7 @@ const DILEMAS = [
    "unidad": "fil-t2"
   },
   "preguntas": [
-   "Je cellen vernieuwen zich bijna volledig om de paar jaar. Heb je het dilemma al doorlopen zonder het te merken?",
+   "Veel cellen in je lichaam vernieuwen zich om de paar jaar, maar bijna al je neuronen gaan een leven lang mee. Heb je het dilemma voor een deel al zelf doorgemaakt zonder het te merken?",
    "Als je hele brein in een computer werd gekopieerd terwijl jij nog leeft, wie van de twee zou dan jij zijn? Waarom niet allebei?",
    "Wat vind je belangrijker om te behouden: je herinneringen of je lichaam? En wat zegt dat over wat je denkt dat je bent?"
   ],
