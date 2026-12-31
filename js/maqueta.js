@@ -1542,7 +1542,7 @@ const MAQUETA = {
  "hf-beauvoir-9": {
   "tipo": "crono",
   "id": "C9-KRO-01",
-  "pie": "Het tijdschema toont het feminisme als sociale beweging met golven en mijlpalen, niet als een lijst van vrouwelijke auteurs."
+  "pie": "Het tijdschema toont het feminisme als sociale beweging met golven, niet als een lijst van vrouwelijke auteurs."
  },
  "hf-beauvoir-22": {
   "tipo": "esquema",
