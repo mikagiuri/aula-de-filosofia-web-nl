@@ -486,6 +486,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
+   "fil-t2",
    "fil-t3",
    "fil-metafisica",
    "fil-t4",
@@ -586,7 +587,7 @@ const BIOGRAFIAS = {
   ]
  },
  "aristipo": {
-  "name": "Aristipo de Cirene",
+  "name": "Aristippus van Cyrene",
   "dates": "ca. 435 – ca. 356 v.Chr.",
   "born": -435,
   "died": -356,
@@ -665,7 +666,7 @@ const BIOGRAFIAS = {
   ]
  },
  "diogenes": {
-  "name": "Diógenes de Sinope",
+  "name": "Diogenes van Sinope",
   "dates": "c. 412 – 323 v.Chr.",
   "born": -412,
   "died": -323,
@@ -733,6 +734,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-t4",
@@ -787,7 +789,7 @@ const BIOGRAFIAS = {
   ]
  },
  "pirron": {
-  "name": "Pirrón de Elis",
+  "name": "Pyrrho van Elis",
   "dates": "c. 360 – c. 270 v.Chr.",
   "born": -360,
   "died": -270,
@@ -965,7 +967,7 @@ const BIOGRAFIAS = {
   ]
  },
  "seneca": {
-  "name": "Séneca",
+  "name": "Seneca",
   "dates": "ca. 4 v.Chr. – 65 n.Chr.",
   "born": -4,
   "died": 65,
@@ -987,6 +989,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
    "fil-helenismo",
    "fil-montaigne-ensayos"
   ]
@@ -1014,6 +1017,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-utilidad",
+   "fil-t2",
    "fil-t5"
   ]
  },
@@ -1039,6 +1043,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-utilidad",
+   "fil-t2",
    "fil-t5",
    "fil-helenismo"
   ]
@@ -1699,6 +1704,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
    "fil-grandes-preguntas"
   ]
  },
@@ -1853,7 +1859,7 @@ const BIOGRAFIAS = {
   "place": "Pisa (Italië)",
   "role": "natuurkundige en astronoom",
   "idea": "De natuur is geschreven in wiskundige taal, en alleen gecontroleerde experimenten en metingen maken het mogelijk haar wetten te kennen, niet het gezag van Aristoteles.",
-  "bio": "<p>Galileo Galilei werd geboren in Pisa en was hoogleraar wiskunde in Pisa en Padua. In 1609 verbeterde hij de telescoop en richtte hem op de hemel: hij observeerde de bergen op de maan, de manen van Jupiter en de fasen van Venus. Deze waarnemingen ondersteunden het systeem van Copernicus. In 1633 veroordeelde de inquisitie hem, dwong hem zijn opvattingen te herroepen en bracht hij zijn laatste jaren onder huisarrest door nabij Florence.</p>\n<p>Galileo komt op deze website voor als een sleutelfiguur van de <strong>wetenschappelijke revolutie</strong>. Hij maakte <strong>experimentatie</strong> en <strong>mathematisering</strong> tot het fundament van de wetenschap, en op basis van zijn werk werd de <strong>hypothetisch-deductieve methode</strong> gesystematiseerd: hypothesen formuleren, consequenties afleiden en ze toetsen. Zijn mechanische en kwantitatieve fysica haalde die van Aristoteles onderuit en maakte een nieuwe filosofie noodzakelijk, zoals die van Descartes.</p>",
+  "bio": "<p>Galileo Galilei werd geboren in Pisa en was hoogleraar wiskunde in Pisa en Padua. In 1609 verbeterde hij de telescoop en richtte hem op de hemel: hij observeerde de bergen op de maan, de manen van Jupiter en, eind 1610, de fasen van Venus. Deze waarnemingen ondersteunden het systeem van Copernicus. In 1633 veroordeelde de inquisitie hem, dwong hem zijn opvattingen te herroepen en bracht hij zijn laatste jaren onder huisarrest door nabij Florence.</p>\n<p>Galileo komt op deze website voor als een sleutelfiguur van de <strong>wetenschappelijke revolutie</strong>. Hij maakte <strong>experimentatie</strong> en <strong>mathematisering</strong> tot het fundament van de wetenschap, en op basis van zijn werk werd de <strong>hypothetisch-deductieve methode</strong> gesystematiseerd: hypothesen formuleren, consequenties afleiden en ze toetsen. Zijn mechanische en kwantitatieve fysica haalde die van Aristoteles onderuit en maakte een nieuwe filosofie noodzakelijk, zoals die van Descartes.</p>",
   "obras": [
    "De sterrenbode (1610)",
    "Dialoog over de twee belangrijkste wereldstelsels (1632)",
@@ -2043,6 +2049,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-spinoza-sistema",
@@ -2128,6 +2135,8 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-spinoza-sistema",
@@ -2392,6 +2401,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-t4",
@@ -2574,6 +2584,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-t5",
@@ -2735,7 +2746,8 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2"
+   "fil-t2",
+   "fil-t2-ciencias"
   ]
  },
  "herder": {
@@ -3128,6 +3140,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
    "fil-t3"
   ]
  },
@@ -3153,6 +3166,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
    "fil-t6"
   ]
  },
@@ -3229,6 +3243,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-metafisica",
    "fil-t4"
   ]
@@ -3308,6 +3323,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t5",
    "fil-t6",
    "fil-grandes-preguntas",
@@ -3335,6 +3351,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-marxismos"
   ]
  },
@@ -3384,7 +3401,8 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2"
+   "fil-t2",
+   "fil-t2-ciencias"
   ]
  },
  "venn": {
@@ -3851,6 +3869,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
+   "fil-t2-ciencias",
    "fil-t3"
   ]
  },
@@ -4410,6 +4429,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-metafisica",
    "fil-grandes-preguntas",
    "fil-marxismos"

@@ -14,9 +14,9 @@ const EA_LIST = (typeof RESUMENES !== "undefined" ? RESUMENES : []).concat(typeo
 const EA_EPOCA_TITULO = {
   "Métodos y herramientas del filósofo": "int",
   "El nacimiento de la filosofía en Grecia": "ant", "Presocráticos: la búsqueda del arché": "ant", "Los sofistas y Sócrates": "ant",
-  "Platón y Aristóteles": "ant", "Antropología clásica: la psique": "ant", "El debate ético": "ant", "El debate político": "ant", "Las escuelas helenísticas": "ant",
+  "Platón y Aristóteles": "ant", "Antropología clásica: la psique": "ant", "El debate ético": "ant", "El debate político": "ant", "De hellenistische scholen": "ant",
   "La filosofía medieval": "med", "Geloof en rede": "med",
-  "El Renacimiento": "mod", "Rationalisme en empirisme": "mod", "El debate moderno sobre la sustancia": "mod", "El contrato social": "mod", "Utilitarismo, liberalismo y capitalismo": "mod",
+  "El Renacimiento": "mod", "Rationalisme en empirisme": "mod", "El debate moderno sobre la sustancia": "mod", "Het maatschappelijk verdrag": "mod", "Utilitarismo, liberalismo y capitalismo": "mod",
   "La Ilustración: razón y derechos": "ilu", "La filosofía crítica de Kant": "ilu", "Ética: Kant frente al utilitarismo": "ilu",
   "De filosofen van de argwaan": "con", "La crítica del capitalismo": "con", "Nietzsche y la postmodernidad": "con", "La filosofía del lenguaje": "con", "Het existentialisme": "con", "Simone de Beauvoir: el feminismo": "con"
 };

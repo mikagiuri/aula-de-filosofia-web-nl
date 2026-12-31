@@ -53,7 +53,7 @@ const MAQUETA = {
  "fil-t1-117": {
   "tipo": "img",
   "src": "media/retratos/museo2/diogenes-laercio.jpg",
-  "t": "Diógenes Laercio",
+  "t": "Diogenes Laërtius",
   "alt": "Gravure met het portret van Diogenes Laërtius",
   "pie": "Diogenes Laërtius, die de levens van de filosofen schreef: een groot deel van wat we weten hebben we aan hem te danken."
  },
@@ -906,7 +906,7 @@ const MAQUETA = {
  "hf-helenismo-1": {
   "tipo": "img",
   "src": "media/retratos/museo/alejandro.jpg",
-  "t": "Alejandro Magno",
+  "t": "Alexander de Grote",
   "alt": "Buste van Alexander de Grote",
   "pie": "De figuur van Alexander plaatst de overgang van de polis naar de hellenistische wereld."
  },

@@ -62,9 +62,9 @@ const RETRATOS = [
  },
  {
   "slug": "alcibiades",
-  "name": "Alcibíades",
+  "name": "Alcibiades",
   "aliases": [
-   "Alcibíades"
+   "Alcibiades"
   ],
   "file": "media/retratos/museo/alcibiades.jpg",
   "title": "Academische studie naar prent buste van Alcibiades 1806 Dominique Cool",
@@ -74,9 +74,9 @@ const RETRATOS = [
  },
  {
   "slug": "alejandro",
-  "name": "Alejandro Magno",
+  "name": "Alexander de Grote",
   "aliases": [
-   "Alejandro Magno"
+   "Alexander de Grote"
   ],
   "file": "media/retratos/museo/alejandro.jpg",
   "title": "Alejandro Magno Alexander The Great Bust Alexander BM 1857 cropped",
@@ -106,15 +106,15 @@ const RETRATOS = [
   ],
   "file": "media/retratos/museo/epicuro.jpg",
   "title": "Epicurus Massimo Inv197306",
-  "artist": "Anónimo / desconocido",
+  "artist": "Anoniem / onbekend",
   "license": "Public Domain",
   "page": "https://commons.wikimedia.org/wiki/File:Epicurus_Massimo_Inv197306.jpg"
  },
  {
   "slug": "seneca",
-  "name": "Séneca",
+  "name": "Seneca",
   "aliases": [
-   "Séneca"
+   "Seneca"
   ],
   "file": "media/retratos/museo/seneca.jpg",
   "title": "Bust of Pseudo Seneca MET DP359039",
@@ -142,7 +142,7 @@ const RETRATOS = [
   ],
   "file": "media/retratos/museo/agustin.jpg",
   "title": "Saint Augustine of Hippo Engraving Wellcome V0031651",
-  "artist": "Anónimo / desconocido",
+  "artist": "Anoniem / onbekend",
   "license": "CC BY 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Saint_Augustine_of_Hippo._Engraving._Wellcome_V0031651.jpg"
  },
@@ -399,7 +399,7 @@ const RETRATOS = [
   ],
   "file": "media/retratos/museo/academia.jpg",
   "title": "MANNapoli 124545 plato s academy mosaic",
-  "artist": "Anónimo / desconocido",
+  "artist": "Anoniem / onbekend",
   "license": "Public Domain",
   "page": "https://commons.wikimedia.org/wiki/File:MANNapoli_124545_plato%27s_academy_mosaic.jpg"
  },
@@ -409,7 +409,7 @@ const RETRATOS = [
   "aliases": [
    "allegorie van de grot",
    "mythe van de grot",
-   "caverna"
+   "grot"
   ],
   "file": "media/retratos/museo/caverna.jpg",
   "title": "Platon Cave Sanraedam 1604",
@@ -464,7 +464,7 @@ const RETRATOS = [
   ],
   "file": "media/retratos/museo/gouges.jpg",
   "title": "Olympe de Gouges",
-  "artist": "Anónimo",
+  "artist": "Anoniem",
   "license": "Public Domain",
   "page": "https://commons.wikimedia.org/wiki/File%3AOlympe_de_Gouges.jpg"
  },
@@ -542,7 +542,7 @@ const RETRATOS = [
   ],
   "file": "media/retratos/museo/copernico.jpg",
   "title": "Nikolaus Kopernikus",
-  "artist": "Anónimo",
+  "artist": "Anoniem",
   "license": "Public Domain",
   "page": "https://commons.wikimedia.org/wiki/File%3ANikolaus_Kopernikus.jpg"
  },

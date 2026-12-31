@@ -59,5 +59,12 @@ const BIOGRAFIAS_PIES = {
  "ryle": "De bibliotheek van Gilbert Ryle in het Linacre College in Oxford (er is geen vrij te gebruiken portret van hem) · D Wells · CC BY-SA 4.0",
  "dickie": "De Fontein van Duchamp gefotografeerd door Alfred Stieglitz (1917), het klassieke voorbeeld van de institutionele kunsttheorie (er is geen vrij te gebruiken portret van Dickie) · Marcel Duchamp / Alfred Stieglitz · Publiek domein",
  "vattimo": "Gianni Vattimo - Deelnemer aan het Internationaal Forum voor Emancipatie en Gelijkheid (16106465993) · Ministerie van Cultuur van de Natie Argentinië · CC BY-SA 2.0",
- "ingham": "Middeleeuwse schuldbewijzen, klassiek beeld van geld als krediet, de these van Ingham (er is geen vrij te gebruiken portret van hem) · Winchester City Council Museums · CC BY-SA 2.0"
+ "ingham": "Middeleeuwse schuldbewijzen, klassiek beeld van geld als krediet, de these van Ingham (er is geen vrij te gebruiken portret van hem) · Winchester City Council Museums · CC BY-SA 2.0",
+ "policleto": "Standbeeld van Polycletus (19e eeuw, verbeelde figuur), Nieuwe Hermitage, Sint-Petersburg · Александр Сигачёв · CC BY-SA 4.0",
+ "ciceron": "Marcus Tullius Cicero · Romeinse buste (midden 1e eeuw n.Chr.), Capitolijnse Musea; foto van Wilfredo Rodríguez · CC0 (1e eeuw n.Chr.)",
+ "buda": "Boeddha uit Gandhara (Nationaal Museum van Tokio) · Sculptuur uit Gandhara, 1e-2e eeuw · Publiek domein",
+ "marcuse": "Herbert Marcuse in Newton, Massachusetts, 1955 · Familie Marcuse (Harold Marcuse) · CC BY-SA 3.0",
+ "holbach": "Paul Heinrich Dietrich, baron d’Holbach · Alexander Roslin (1785) · Publiek domein",
+ "rorty": "Richard Rorty (potloodtekening, 2013) · Manuel Redondo Dueñas · CC BY-SA 3.0",
+ "carnap": "Rudolf Carnap in 1907 · PD-US"
 };

@@ -26,7 +26,7 @@ function renderRetoStart(){
   const box = retoBox(); if (!box) return;
   if (reto.t){ clearInterval(reto.t); reto.t = null; }
   const present = retoSubjectsPresent();
-  if (!present.length){ box.innerHTML = '<p class="retos-lead">Todavía no hay cuestionarios para jugar.</p>'; return; }
+  if (!present.length){ box.innerHTML = '<p class="retos-lead">Er zijn nog geen quizzen om te spelen.</p>'; return; }
   if (!present.includes(reto.subject)) reto.subject = present[0];
   // tiempo por pregunta: opcional, recordado entre partidas; si el guardado no es válido, el por defecto
   const savedTime = store.get("aula-retos-time", RETO_TIME);
@@ -86,7 +86,7 @@ function renderRetoQuestion(){
   box.innerHTML =
     '<div class="retos-wrap">' +
       '<div class="retos-hud">' +
-        '<span class="retos-count">Pregunta ' + (reto.idx + 1) + ' / ' + n + '</span>' +
+        '<span class="retos-count">Vraag ' + (reto.idx + 1) + ' / ' + n + '</span>' +
         '<span class="retos-streak">' + (reto.streak > 0 ? '🔥 ×' + mult.toFixed(2).replace(/\.00$/, "") : '') + '</span>' +
         '<span class="retos-score">' + reto.score + ' pts</span>' +
       '</div>' +
@@ -164,10 +164,10 @@ function retoNext(){
 /* ---------- resultado ---------- */
 function retoRank(pct){
   if (pct >= 100) return ["🏆", "Filosoof/filosofe!"];
-  if (pct >= 80)  return ["🎓", "Muy bien"];
-  if (pct >= 60)  return ["🌱", "Vas por buen camino"];
-  if (pct >= 40)  return ["💪", "A seguir repasando"];
-  return ["📚", "Toca darle una vuelta"];
+  if (pct >= 80)  return ["🎓", "Heel goed"];
+  if (pct >= 60)  return ["🌱", "Je bent op de goede weg"];
+  if (pct >= 40)  return ["💪", "Blijf herhalen"];
+  return ["📚", "Tijd om het nog eens door te nemen"];
 }
 
 function renderRetoResult(){
@@ -184,17 +184,17 @@ function renderRetoResult(){
       '<div class="retos-badge">' + emoji + '</div>' +
       '<div class="retos-rank">' + rank + '</div>' +
       '<div class="retos-final">' + reto.score + '</div>' +
-      '<p class="retos-stats">' + reto.correct + ' / ' + n + ' aciertos (' + pct + '%) · ' +
-        (record ? '¡nueva mejor marca! 🎉' : 'mejor marca: ' + Math.max(prev, reto.score) + ' pts') + '</p>' +
+      '<p class="retos-stats">' + reto.correct + ' / ' + n + ' goed (' + pct + '%) · ' +
+        (record ? 'nieuwe beste score! 🎉' : 'beste score: ' + Math.max(prev, reto.score) + ' punten') + '</p>' +
       '<div class="retos-actions">' +
         '<button class="btn2 primary" id="retoAgain">Herhalen</button>' +
         (reto.wrong && reto.wrong.length ? '<button class="btn2" id="retoReview">' + RETO_TXT.repasar + ' (' + reto.wrong.length + ')</button>' : '') +
-        '<button class="btn2" id="retoHome">Otro reto</button>' +
+        '<button class="btn2" id="retoHome">Nog een uitdaging</button>' +
       '</div>' +
     '</div></div>';
   document.getElementById("retoAgain").addEventListener("click", () => retoStart(retoShuffle(reto.pool), reto.title));
   const rev = document.getElementById("retoReview");
-  if (rev) rev.addEventListener("click", () => { const w = reto.wrong.slice(); retoStart(retoShuffle(w), "Repaso · " + reto.title); });
+  if (rev) rev.addEventListener("click", () => { const w = reto.wrong.slice(); retoStart(retoShuffle(w), "Herhaling · " + reto.title); });
   document.getElementById("retoHome").addEventListener("click", renderRetoStart);
 }
 

@@ -4,7 +4,7 @@ const LOG_ITIN = {
  "intro": "Twaalf niveaus, van het syllogisme van Aristoteles tot het bewijzen van proposities uit de Ethica van Spinoza met een bewijsassistent. Het gaat langzaam: elk niveau zegt wat je aan het eind zult weten, wat je moet doen en in welke volgorde, hoe je kunt controleren of je naar het volgende kunt gaan en tot waar het geleerde reikt. De hulpmiddelen van een niveau worden op de proef gesteld in het volgende: soms blijven ze geldig en soms tonen ze hun grens.",
  "tarjeta": "Twaalf niveaus op volgorde, van het syllogisme tot bewijzen met Isabelle. Begin hier als je niet weet waar te beginnen.",
  "abrir": "Bekijk de leerroute",
- "nivel": "Nivel {n}",
+ "nivel": "Niveau {n}",
  "meta": "Aan het eind weet je:",
  "pasos": "Wat te doen, in deze volgorde",
  "control": "Controlepunt:",

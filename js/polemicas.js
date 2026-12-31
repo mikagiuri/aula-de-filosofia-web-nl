@@ -59,7 +59,7 @@ const POLEMICAS = [
   "ilu_b": [
    "platon"
   ],
-  "a": "Diógenes de Sinope",
+  "a": "Diogenes van Sinope",
   "b": "Plato",
   "fechas": "4e eeuw v.Chr. (vóór 347 v.Chr., de dood van Plato)",
   "lugar": "Athene: de straat en de Academie",
@@ -481,7 +481,7 @@ const POLEMICAS = [
   ],
   "ilu_b": [],
   "a": "Petrus Abaelardus",
-  "b": "Bernardo de Claraval",
+  "b": "Bernardus van Clairvaux",
   "fechas": "1140-1141 (concilie van Sens: waarschijnlijk 25 mei 1141; de traditionele datum was juni 1140)",
   "lugar": "Sens (Frankrijk) en, per brief, de curie van Rome",
   "pol_via": "cara",
@@ -520,7 +520,7 @@ const POLEMICAS = [
   ],
   "ilu_b": [],
   "a": "Thomas van Aquino",
-  "b": "Siger de Brabante",
+  "b": "Siger van Brabant",
   "fechas": "rond 1270",
   "lugar": "Universiteit van Parijs",
   "pol_via": "libros",

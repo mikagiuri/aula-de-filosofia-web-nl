@@ -26,7 +26,7 @@ function quizEsFil(){ return typeof SUBJECTS !== "undefined" && !!SUBJECTS.fil &
 /* Clasificador de temas: temas de cada materia (en orden) y tema de cada cuestionario.
    Al añadir un cuestionario a QUIZZES, añadir aquí su clave; si falta, sale en «Otros». */
 const QUIZ_TEMAS = {
-  fil: { T1: "Wat is filosofie?", T2: "De mens", T3: "Kennis en waarheid", M: "La realidad (Metafísica)", T4: "Logica en argumentatie", T5: "Ethiek", T6: "Het leven in de samenleving: politiek", T7: "Esthetica: wat is kunst?" },
+  fil: { T1: "Wat is filosofie?", T2: "De mens", T3: "Kennis en waarheid", M: "De werkelijkheid (Metafysica)", T4: "Logica en argumentatie", T5: "Ethiek", T6: "Het leven in de samenleving: politiek", T7: "Esthetica: wat is kunst?" },
   hf: { T1: "Historiciteit en universaliteit", T2: "De methoden van de filosofie", T3: "Van mythe tot logos", T4: "De presocraten", T5: "Sofisten, Socrates en Aspasia", T6: "Plato: Ideeën en De Staat", T7: "Klassieke antropologie", T8: "Klassieke ethiek", T9: "Klassieke politieke filosofie", T10: "Het hellenisme",
     T11: "Middeleeuwse filosofie en universalia", T12: "Geloof en rede", T13: "Renaissance en wetenschappelijke revolutie", T14: "Rationalisme en empirisme", T15: "Dualisme en materialisme", T16: "Samenleving en macht: het maatschappelijk verdrag", T17: "Utilitarisme en liberalisme",
     T18: "De Verlichting", T19: "Kant: kritiek en metafysica", T20: "Ethiek van geluk en plicht", T21: "De filosofen van de argwaan", T22: "Kritiek op het kapitalisme: van Marx tot Rawls", T23: "Nietzsche en de postmoderniteit", T24: "Analytische filosofie", T25: "Het existentialisme", T26: "Het feminisme", T27: "Uitdagingen van de 21e eeuw" },

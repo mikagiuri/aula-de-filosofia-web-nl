@@ -22,7 +22,7 @@ const AFE = {
   "leOdias": "je haat hem/haar",
   "fluctua": "je gemoed fluctueert",
   "suceso": "Gebeurtenis {n} van {m}",
-  "elige": "¿Qué afecto nace? Elige la puerta.",
+  "elige": "Welk affect ontstaat? Kies de deur.",
   "libre": "Vrij spel",
   "objetivo": "Doel: {m}",
   "libreMeta": "Tien willekeurige gebeurtenissen. Doel: eindigen met een zo hoog mogelijk handelingsvermogen.",

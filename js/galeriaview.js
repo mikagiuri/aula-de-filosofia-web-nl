@@ -125,7 +125,7 @@ function galInject(){
   if (_galCss) return;
   const s = document.createElement("style"); s.textContent = GAL_CSS; document.head.appendChild(s);
   _lb = document.createElement("div"); _lb.className = "gallb"; _lb.hidden = true;
-  _lb.setAttribute("role", "dialog"); _lb.setAttribute("aria-modal", "true"); _lb.setAttribute("aria-label", "Visor de la galería");
+  _lb.setAttribute("role", "dialog"); _lb.setAttribute("aria-modal", "true"); _lb.setAttribute("aria-label", "Galerijweergave");
   _lb.innerHTML = '<div class="box"><button class="nav prev" aria-label="Vorige">‹</button>' +
     '<img id="gallbimg" alt=""><div class="meta"><h4 id="gallbt"></h4><p id="gallbp"></p></div>' +
     '<button class="nav next" aria-label="Volgende">›</button><button class="close" aria-label="Sluiten">×</button></div>';

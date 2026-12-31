@@ -1401,7 +1401,7 @@ const INFOGRAFIAS = {
   "label": "Zintuigen en rede",
   "accent": "#35c0c9",
   "burstInk": "#04232a",
-  "title": "¿CÓMO<br><em>CONOCEMOS?</em>",
+  "title": "HOE<br><em>KENNEN WE?</em>",
   "kicker": "Filosofie · 1e Bach. · Thema 3",
   "subtitle": "De bronnen van kennis",
   "tagline": "Zintuigen of rede?",

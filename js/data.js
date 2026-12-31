@@ -6396,9 +6396,9 @@ const QUIZZES = {
     "q": "Welke filosoof stelt dat genot niet in overdaad zit, maar in matigheid?",
     "o": [
      "Epicurus",
-     "Aristipo de Cirene",
-     "Diógenes de Sinope",
-     "Séneca"
+     "Aristippus van Cyrene",
+     "Diogenes van Sinope",
+     "Seneca"
     ],
     "a": 0,
     "fb": "Epicurus corrigeert het hedonisme van Aristippus: het genot dat geluk geeft is het gematigde, niet het overmatige."

@@ -283,8 +283,8 @@ function esqTabs(e){
   if (typeof EsqGrid !== "undefined") t.splice(1, 0, ["cuad", "Raster"]);
   return '<div class="esq2-tabs" role="group" aria-label="Schemaweergave">' + t.map(function (x){
     return '<button class="fbtn" data-em="' + x[0] + '" aria-pressed="' + (esqMode === x[0]) + '">' + x[1] + "</button>"; }).join("") + "</div>" +
-    (e.v3 ? '<div class="esq2-tabs" role="group" aria-label="Versión del esquema">' +
-      [["completa", "Versión completa"], ["breve", "Versión breve"]].map(function (x){
+    (e.v3 ? '<div class="esq2-tabs" role="group" aria-label="Versie van het schema">' +
+      [["completa", "Volledige versie"], ["breve", "Korte versie"]].map(function (x){
         return '<button class="fbtn" data-ev="' + x[0] + '" aria-pressed="' + (esqVer === x[0]) + '">' + x[1] + "</button>"; }).join("") + "</div>" : "");
 }
 
@@ -295,7 +295,7 @@ function drawEsq(){
   if (!e || !st) return;
   esqInjectCss();
   const col = e.subject === "fil" ? "var(--fil)" : e.subject === "ipc" ? "var(--ipc)" : "var(--hf)";
-  if (head) head.innerHTML = '<span class="kick" style="color:' + col + '">' + e.tema + '</span><h2>' + e.title + '</h2>';
+  if (head) head.innerHTML = '<span class="kick" style="color:' + col + '">' + temaVisible(e.tema) + '</span><h2>' + e.title + '</h2>';
   let mode = e.v2 ? esqMode : "orig";
   if (mode === "cuad" && typeof EsqGrid === "undefined") mode = "diag";
   st.style.setProperty("--c", col);   /* color de la materia para las curvas de las relaciones entre ramas */

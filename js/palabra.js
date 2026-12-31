@@ -329,25 +329,25 @@ const PALABRA = {
   "partes": [
    {
     "id": "p1",
-    "n": "Exordio",
+    "n": "Exordium",
     "t": "“Bedankt voor het luisteren: ik weet dat het het laatste uur is en dat jullie allemaal naar huis willen. Ik zal kort zijn, want wat ik jullie kom vertellen, gaat jullie allemaal aan.”",
     "o": 1
    },
    {
     "id": "p2",
-    "n": "Exposición",
+    "n": "Uiteenzetting",
     "t": "“De directie stelt voor om de tien minuten pauze in de ochtend te schrappen om eerder vrij te zijn.”",
     "o": 2
    },
    {
     "id": "p3",
-    "n": "Argumentación",
+    "n": "Argumentatie",
     "t": "“Als we de pauze schrappen, komen we moe aan bij de laatste lessen; en de andere keren dat het geprobeerd is, gingen de cijfers in de middag omlaag. Tien minuten eerder vrij zijn weegt daar niet tegenop.”",
     "o": 3
    },
    {
     "id": "p4",
-    "n": "Epílogo",
+    "n": "Epiloog",
     "t": "“Daarom vraag ik jullie om nee te stemmen. Ik zeg het jullie als klasgenoot: de pauze is van ons en het is de moeite waard om die te verdedigen.”",
     "o": 4
    }

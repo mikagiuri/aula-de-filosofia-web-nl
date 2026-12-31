@@ -300,9 +300,9 @@ const LABMP = {
   "tTeclado": "Symbolen",
   "tVocabulario": "Relaties en definities van deze theorie",
   "atajos": "Je kunt ook typen: ~ (niet), & (en), | (of), -> (als… dan), <-> (als en slechts als), != (ongelijk aan), «{t}» (∀), «{h}» (∃) en «{n}» (¬). De variabelen zijn kleine letters: x, y, z…",
-  "palTodo": "todo",
-  "palHay": "hay",
-  "palNo": "no",
+  "palTodo": "alle",
+  "palHay": "bestaat",
+  "palNo": "niet",
   "hasEscrito": "Je hebt geschreven",
   "libresTodo": "Variabelen zonder “alle” of “er is” ({x}) gelden voor elk ding: het is alsof de formule begint met “alle”.",
   "modoSigue": "Volgt dit uit de aangevinkte premissen?",
@@ -1489,7 +1489,7 @@ const LABMP = {
    },
    {
     "s": "¬",
-    "t": "no"
+    "t": "niet"
    },
    {
     "s": "∧",

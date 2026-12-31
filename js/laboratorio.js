@@ -217,7 +217,7 @@ const LAB = {
   "xAnsPaso": "Stap {n}",
   "xAnsTodo": "Op het hele argument",
   "xAnsBien": "<strong>Goed gezien.</strong> ",
-  "xAnsRevisa": "<strong>Revísalo.</strong> ",
+  "xAnsRevisa": "<strong>Kijk het nog eens na.</strong> ",
   "xMenTit": "Om over na te denken",
   "xMen": "Socrates geeft de slaaf geen enkel antwoord: hij stelt alleen vragen. Is dat waar? Lees de vragen van stap 4 en 5 nog eens: laten ze echt kiezen, of bevatten ze het antwoord al? Het is een oud bezwaar tegen de anamnese: misschien leert de leraar meer dan het lijkt.",
   "menLado2": "zijde 2 · oppervlakte 4",

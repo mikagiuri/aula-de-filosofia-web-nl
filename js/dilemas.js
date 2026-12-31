@@ -70,7 +70,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo XVII",
+   "epoca": "17e eeuw",
    "texto": "“Ik zal dus veronderstellen dat niet een algoede God, bron van de waarheid, maar een zekere kwaadaardige geest, uiterst machtig en sluw, al zijn vernuft erop heeft gericht mij te bedriegen.”",
    "fuente": "Descartes, Meditaties over de eerste filosofie, I (1641). Het moderne geval van het “brein in een vat” werd in 1981 geformuleerd door Hilary Putnam.",
    "unidad": "fil-t3"
@@ -120,7 +120,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo XVII",
+   "epoca": "17e eeuw",
    "texto": "“Het menselijk verstand neigt er van nature toe om in de dingen meer orde en regelmaat te veronderstellen dan het aantreft.”",
    "fuente": "Francis Bacon, Novum Organum, aforisme 45 (1620).",
    "unidad": "fil-t3"
@@ -170,7 +170,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Antigüedad y siglo XVII",
+   "epoca": "Oudheid en 17e eeuw",
    "texto": "“Plutarchus vertelt dat de Atheners het schip van Theseus in stand hielden door de verrotte planken te vervangen door nieuwe, zodat het schip een voorbeeld werd voor de filosofen: sommigen zeiden dat het nog steeds hetzelfde was, anderen dat niet.”",
    "fuente": "Plutarchus, Leven van Theseus, 23. Locke herformuleert het probleem in het Essay over het menselijk verstand, II, 27 (1690).",
    "unidad": "fil-t2"
@@ -221,7 +221,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo XVIII (Ilustración)",
+   "epoca": "18e eeuw (Verlichting)",
    "texto": "“De mens kan alleen maar mens worden door opvoeding. Hij is niets anders dan wat de opvoeding van hem maakt.”",
    "fuente": "Kant, Over pedagogiek (1803). Het echte geval is dat van Victor van Aveyron, vanaf 1800 opgevoed door dokter Itard; Truffaut verfilmde het in De wilde jongen (1970).",
    "unidad": "fil-t2"
@@ -273,7 +273,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo XX",
+   "epoca": "20e eeuw",
    "texto": "“Wat kan er nog meer toe doen, behalve hoe ons leven van binnenuit voelt?” Het antwoord van Nozick: het doet ertoe om bepaalde dingen te doen, op een bepaalde manier te zijn en in contact te staan met een werkelijkheid die dieper is dan degene die we zelf maken.",
    "fuente": "Robert Nozick, Anarchie, staat en utopie (1974), tegen het hedonisme en het utilitarisme.",
    "unidad": "fil-t5"
@@ -331,7 +331,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo XX",
+   "epoca": "20e eeuw",
    "texto": "“Handel zo dat je de mensheid, zowel in je eigen persoon als in de persoon van ieder ander, altijd als doel behandelt en nooit alleen als middel.”",
    "fuente": "Kant, Fundering voor de metafysica van de zeden (1785). Philippa Foot formuleerde het dilemma in 1967; Judith Jarvis Thomson bedacht de brugvariant in 1976, en in 1985 gaf zij de naam aan het ‘tramprobleem’.",
    "unidad": "fil-t5"
@@ -383,7 +383,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglos IV-V y XVIII",
+   "epoca": "4e-5e en 18e eeuw",
    "texto": "“De leugen is een vals zeggen met de wil om te bedriegen. […] Wie meent dat er een leugen bestaat die geen zonde is, bedriegt zichzelf op de ergste manier.”",
    "fuente": "Augustinus van Hippo, Over de leugen (395). Kant herneemt de these in Over een vermeend recht om uit mensenliefde te liegen (1797).",
    "unidad": "fil-t5"
@@ -434,7 +434,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo IV a. C.",
+   "epoca": "4e eeuw v.Chr.",
    "texto": "“Als er twee van zulke ringen waren en de rechtvaardige er één omdeed en de onrechtvaardige de andere, zou niemand zo van ijzer zijn dat hij zich aan de rechtvaardigheid zou houden. […] Niemand is vrijwillig rechtvaardig, maar gedwongen.”",
    "fuente": "Plato, De Staat, II, 359d-360d.",
    "unidad": "fil-t5"
@@ -484,7 +484,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo XX",
+   "epoca": "20e eeuw",
    "texto": "“De principes van rechtvaardigheid worden gekozen achter een sluier van onwetendheid. Dit verzekert dat niemand bij de keuze wordt bevoordeeld of benadeeld door de uitkomst van het natuurlijke toeval of van sociale toevalligheden.”",
    "fuente": "John Rawls, Een theorie van rechtvaardigheid (1971), §3. Nozick antwoordt hierop in Anarchie, staat en utopie (1974).",
    "unidad": "fil-t6"
@@ -536,7 +536,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo IV a. C.",
+   "epoca": "4e eeuw v.Chr.",
    "texto": "“Stel je een schip voor waarvan de eigenaar groter en sterker is dan alle anderen, maar doof, bijziend en met weinig verstand van scheepvaart, en matrozen die om het roer vechten zonder ooit de kunst van het navigeren te hebben geleerd.”",
    "fuente": "Plato, De Staat, VI, 488a-489a (de allegorie van het schip). Aristoteles antwoordt in Politica, III, 11.",
    "unidad": "fil-t6"
@@ -586,7 +586,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo XX",
+   "epoca": "20e eeuw",
    "texto": "“Zelfs in de best geslaagde reproductie ontbreekt er iets: het hier en nu van het kunstwerk, zijn onherhaalbare bestaan op de plek waar het zich bevindt.”",
    "fuente": "Walter Benjamin, Het kunstwerk in het tijdperk van zijn technische reproduceerbaarheid (1936). Het beroemdste echte geval is dat van Han van Meegeren, die tussen 1937 en 1945 valse “Vermeers” verkocht.",
    "unidad": "fil-t7"
@@ -636,7 +636,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglos XVII y XX",
+   "epoca": "17e en 20e eeuw",
    "texto": "“[Een persoon is] een wezen dat denkt en begrijpt, begiftigd met rede en reflectie, in staat zichzelf te zien als zichzelf, hetzelfde denkende ding, op verschillende tijden en plaatsen.”",
    "fuente": "Locke, in boek II (hoofdstuk 27, § 9) van zijn Een essay over het menselijk verstand, 2e editie (1694). De teletransporter die een kopie achterlaat, werd bedacht door Derek Parfit in Reasons and Persons (1984), hoofdstuk 10.",
    "unidad": "fil-t2"
@@ -686,7 +686,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglos XVIII y XIX",
+   "epoca": "18e en 19e eeuw",
    "texto": "“Het is verkeerd, altijd, overal en voor iedereen, om iets te geloven op basis van onvoldoende bewijs.”",
    "fuente": "William K. Clifford, ‘The Ethics of Belief’ (1877). De oproep om je van je eigen verstand te bedienen is van Kant, Beantwoording van de vraag: Wat is Verlichting? (1784).",
    "unidad": "fil-t3"
@@ -737,7 +737,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo IV a. C. y siglo XVIII",
+   "epoca": "4e eeuw v.Chr. en 18e eeuw",
    "texto": "“ ‘Zijn’ is duidelijk geen reëel predicaat, dat wil zeggen, het concept van iets dat aan het concept van een ding kan worden toegevoegd.”",
    "fuente": "Kant, Kritiek van de zuivere rede (1781), A 598 / B 626, waar hij het voorbeeld van de honderd daalders geeft. Dat het zijnde op vele manieren wordt gezegd, had Aristoteles al beweerd in de Metafysica (IV, 2).",
    "unidad": "fil-metafisica"
@@ -788,7 +788,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo XVIII y siglo XX",
+   "epoca": "18e eeuw en 20e eeuw",
    "texto": "“Handel alleen volgens die maxime waarvan je tegelijkertijd kunt willen dat ze een algemene wet wordt.”",
    "fuente": "Kant, Fundering van de metafysica van de zeden (1785). Lawrence Kohlberg gebruikte een geval als dit, het Heinz-dilemma, vanaf zijn proefschrift (1958) om te bestuderen hoe we redeneren; Carol Gilligan reageerde hierop in Een andere stem (In a Different Voice, 1982).",
    "unidad": "fil-t5"

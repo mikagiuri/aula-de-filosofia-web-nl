@@ -1292,7 +1292,7 @@ const CITAS = [
  },
  {
   "c": "Filosofie is geen bezigheid om de menigte te behagen of iets dat op effectbejag is gericht; ze bestaat niet uit woorden, maar uit daden. [...] Ze geeft vorm aan de ziel en bouwt haar op, brengt orde in het leven, bestuurt de handelingen, laat zien wat men moet doen en wat men moet laten.",
-  "a": "Séneca",
+  "a": "Seneca",
   "o": "Brieven aan Lucilius 16, 3, eigen vertaling",
   "e": "oud",
   "id": "seneca",

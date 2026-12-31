@@ -23,7 +23,7 @@ const LOGM_TXT = {
   verdadero: "waar", falso: "onwaar", vacia: "Schrijf een formule.", sol: "Oplossing: {s}", ejercicio: "Zin {n} van {m}",
   validas: "Geldige regels", falacias: "Formele drogredenen (niet geldig)", forma: "Vorm", ejemplo: "Voorbeeld", porQue: "Waarom het fout gaat",
   verTabla: "Controleer het in de waarheidstabel", ejTit: "Regel of valkuil?", ejAyuda: "Lees elk argument en kies welke vorm het heeft. Er is geen cijfer: het gaat erom te begrijpen waarom.",
-  acierto: "Goed! Het is {r}.", fallo: "No: es {r}.", formaArg: "De vorm ervan: {f}"
+  acierto: "Goed! Het is {r}.", fallo: "Nee: het is {r}.", formaArg: "De vorm ervan: {f}"
 };
 const logmT = (k, v) => String(LOGM_TXT[k] || k).replace(/\{(\w+)\}/g, (_, x) => (v && v[x] != null ? v[x] : ""));
 
@@ -162,7 +162,7 @@ const LOGM_CQ_TXT = {
   cqTesti: "Laat zien: {x}", cqContra: "Gaat fout bij: {x}", cqNadie: "er is geen", cqSinS: "waar omdat er geen S is",
   cqPresets: "Voorbeeldwerelden:", cqP1: "Alle S zijn P", cqP2: "Geen S is P", cqP3: "Sommige wel en andere niet", cqP4: "Er is geen S",
   cqEjTit: "Welke formule is het?", cqEjAyuda: "Kies de formule die hetzelfde zegt als de zin. De hoofdletter is het predicaat en de kleine letter een concreet individu.",
-  cqBien: "Correct!", cqMal: "No.", cqEjemplo: "Uitgewerkt voorbeeld: het syllogisme van Socrates",
+  cqBien: "Correct!", cqMal: "Nee.", cqEjemplo: "Uitgewerkt voorbeeld: het syllogisme van Socrates",
   cqEjemploTxt: "Alle mensen zijn sterfelijk: ∀x (Hx → Mx). Socrates is een mens: Hs. Dus Socrates is sterfelijk: Ms. Uit de eerste premisse volgt Hs → Ms (wat voor alle x geldt, geldt voor Socrates: “universele instantiatie”), en uit Hs → Ms en Hs volgt Ms via modus ponens."
 };
 const LOGM_CQ4 = [
@@ -242,7 +242,7 @@ const LOGM_EXTRA_TXT = {
   convTit: "Conversie: kun je een propositie omkeren?",
   convIntro: "Omkeren is het verwisselen van subject en predicaat. Soms blijft de waarheid behouden en soms niet: omkeren wanneer dat niet kan is de drogreden van de ongeoorloofde conversie.",
   convProp: "Propositie", convConv: "Omgekeerd", convVale: "Geldig?", convEj: "Voorbeeld",
-  convSi: "Sí", convNo: "Nee: ongeoorloofde conversie", convAcc: "Alleen “Sommige P zijn S” (als er S bestaan)",
+  convSi: "Ja", convNo: "Nee: ongeoorloofde conversie", convAcc: "Alleen “Sommige P zijn S” (als er S bestaan)",
   genTit: "Van sommige naar alle: de overhaaste generalisatie",
   gen: "Uit ∃x (Sx ∧ Px), “sommige S zijn P”, volgt niet ∀x (Sx → Px), “alle S zijn P”. De logica toont dit met een tegenvoorbeeld: in de wereld “Sommige wel en andere niet” is de I waar en de A onwaar. Hoeveel gevallen er nodig zijn om voorzichtig te generaliseren, is niet langer een kwestie van deductieve logica, maar van inductie: geen enkel aantal gevallen garandeert het.",
   genVer: "Zie het in de kleine wereld",

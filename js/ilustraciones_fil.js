@@ -353,7 +353,7 @@ const ILUSTRACIONES = [
  },
  {
   "f": "media/ilustraciones/fil_hel_seneca.jpg",
-  "t": "Séneca",
+  "t": "Seneca",
   "pie": "Stoïcijn: met sereniteit aanvaarden wat niet van ons afhangt.",
   "tema": "fil-helenismo",
   "license": "CC0",
@@ -596,7 +596,7 @@ const ILUSTRACIONES = [
  },
  {
   "f": "media/ilustraciones/fil_pirron.jpg",
-  "t": "Pirrón de Elis",
+  "t": "Pyrrho van Elis",
   "pie": "De scepticus: het oordeel opschorten om rustig te leven.",
   "tema": "fil-helenismo",
   "license": "Public domain",
@@ -688,7 +688,7 @@ const ILUSTRACIONES = [
  },
  {
   "f": "media/retratos/museo2/diogenes-laercio.jpg",
-  "t": "Diógenes Laercio",
+  "t": "Diogenes Laërtius",
   "pie": "Hij schreef de Levens van de beroemdste filosofen, een van de belangrijkste bronnen over de antieke filosofie. Veel van wat wij over de eerste filosofen weten, hebben wij aan hem te danken.",
   "tema": "fil-t1",
   "license": "Publiek domein",
@@ -796,7 +796,7 @@ const ILUSTRACIONES = [
   "pie": "Attische vaas uit circa 440 v.Chr. met een episode uit de Odyssee. De gedichten van Homerus waren de grote encyclopedie van de Grieken voordat de filosofen rationele verklaringen zochten.",
   "tema": "fil-presocraticos",
   "license": "CC BY 2.0",
-  "artist": "Pintor de Perséfone (atribuido)"
+  "artist": "Persephone-schilder (toegeschreven)"
  },
  {
   "f": "media/retratos/museo2/sartre.jpg",

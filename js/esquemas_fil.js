@@ -1580,7 +1580,7 @@ const ESQUEMAS_FIL = {
     {
      "rel": "het genot van het moment",
      "t": "Hedonisme",
-     "a": "Aristipo de Cirene",
+     "a": "Aristippus van Cyrene",
      "d": "Het genot is het hoogste goed en het doel van het leven.",
      "c": [
       {
@@ -1623,7 +1623,7 @@ const ESQUEMAS_FIL = {
     {
      "rel": "het minimale nodig hebben",
      "t": "Cynisme",
-     "a": "Diógenes de Sinope",
+     "a": "Diogenes van Sinope",
      "d": "“Hoe minder ik nodig heb, hoe gelukkiger ik ben.”",
      "c": [
       {

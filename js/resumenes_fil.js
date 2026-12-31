@@ -1527,7 +1527,7 @@ const RESUMENES_FIL = [
      {
       "t": "Bio-ethiek",
       "d": "vier principes: autonomie, weldoen, niet-schaden en rechtvaardigheid",
-      "a": "Beauchamp y Childress"
+      "a": "Beauchamp en Childress"
      },
      {
       "t": "Dierenethiek",
@@ -1565,7 +1565,7 @@ const RESUMENES_FIL = [
      {
       "t": "Een voorloper",
       "d": "het hedonisme is eerder (leerling van Socrates, tijdgenoot van Plato), maar beantwoordt dezelfde vraag",
-      "a": "Aristipo de Cirene"
+      "a": "Aristippus van Cyrene"
      }
     ]
    },
@@ -1576,7 +1576,7 @@ const RESUMENES_FIL = [
      {
       "t": "Carpe diem",
       "d": "genieten van onmiddellijk genot: aangename lichamelijke sensaties zoals eten, rust of alledaagse genoegens",
-      "a": "Aristipo de Cirene"
+      "a": "Aristippus van Cyrene"
      }
     ]
    },
@@ -1619,12 +1619,12 @@ const RESUMENES_FIL = [
      {
       "t": "Autarkie",
       "d": "sober leven: met het minimum leven",
-      "a": "Diógenes de Sinope"
+      "a": "Diogenes van Sinope"
      },
      {
       "t": "Afwijzing van conventies",
       "d": "sociale normen in twijfel trekken en materiële goederen afwijzen",
-      "a": "Diógenes de Sinope"
+      "a": "Diogenes van Sinope"
      }
     ]
    }
@@ -1879,7 +1879,7 @@ const RESUMENES_FIL = [
      {
       "t": "Gemeenschappelijke kenmerken",
       "d": "eenpartijstelsel en leider, totale ideologie, terreur, propaganda en vernietiging van het privéleven",
-      "a": "Arendt, Friedrich y Brzezinski"
+      "a": "Arendt, Friedrich en Brzezinski"
      },
      {
       "t": "Valt het stalinisme eronder?",

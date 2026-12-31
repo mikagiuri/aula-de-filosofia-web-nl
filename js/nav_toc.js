@@ -12,7 +12,7 @@
   /* ---- botón «volver arriba» ---- */
   var btn = document.createElement("button");
   btn.className = "to-top"; btn.id = "totop"; btn.type = "button";
-  btn.setAttribute("aria-label", "Volver arriba"); btn.title = "Volver arriba";
+  btn.setAttribute("aria-label", "Terug naar boven"); btn.title = "Terug naar boven";
   btn.textContent = "↑";
   btn.hidden = true;
   btn.addEventListener("click", function(){
