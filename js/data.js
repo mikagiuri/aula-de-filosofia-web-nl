@@ -59,52 +59,62 @@ const DECKS = {
    [
     "😮",
     "De verwondering",
-    "De oorsprong van de filosofie: het vermogen om je te verbazen over wat vanzelfsprekend lijkt en je af te vragen “waarom?”."
+    "De oorsprong van de filosofie: het vermogen om je te verbazen over wat vanzelfsprekend lijkt en je af te vragen “waarom?”.",
+    "#yk8l"
    ],
    [
     "🌩️",
     "Van mythe naar logos",
-    "De overgang van het verklaren van de wereld door de wil van de goden (mythe) naar het verklaren ervan door natuurlijke oorzaken en redelijke argumenten (logos)."
+    "De overgang van het verklaren van de wereld door de wil van de goden (mythe) naar het verklaren ervan door natuurlijke oorzaken en redelijke argumenten (logos).",
+    "#ny76"
    ],
    [
     "🌱",
     "Physis",
-    "De natuur opgevat als een geordend geheel (een kosmos). Het eerste grote onderwerp van de filosofie."
+    "De natuur opgevat als een geordend geheel (een kosmos). Het eerste grote onderwerp van de filosofie.",
+    "#1iut"
    ],
    [
     "🔑",
     "Arché",
-    "Het principe of de oorsprong waaruit alle dingen voortkomen; dat wat de eerste filosofen zochten."
+    "Het principe of de oorsprong waaruit alle dingen voortkomen; dat wat de eerste filosofen zochten.",
+    "#l3wg"
    ],
    [
     "❤️",
     "Filosofie",
-    "“Liefde voor wijsheid” (philía + sophía): het zoeken naar kennis omwille van de kennis zelf, niet vanwege het onmiddellijke nut."
+    "“Liefde voor wijsheid” (philía + sophía): het zoeken naar kennis omwille van de kennis zelf, niet vanwege het onmiddellijke nut.",
+    "#9ej1"
    ],
    [
     "❓",
     "Radicale vraag",
-    "De filosofie gaat naar de wortel: ze stelt de fundamenten ter discussie die andere kennisgebieden als vanzelfsprekend beschouwen."
+    "De filosofie gaat naar de wortel: ze stelt de fundamenten ter discussie die andere kennisgebieden als vanzelfsprekend beschouwen.",
+    "#rgex"
    ],
    [
     "🧭",
     "Filosofische houding",
-    "Verwondering, twijfel en kritische geest: niets aanvaarden zonder redenen."
+    "Verwondering, twijfel en kritische geest: niets aanvaarden zonder redenen.",
+    "#3zje"
    ],
    [
     "🧩",
     "Rationele en kritische kennis",
-    "De filosofie argumenteert, wordt bediscussieerd en getoetst; de mythe wordt zonder discussie aanvaard."
+    "De filosofie argumenteert, wordt bediscussieerd en getoetst; de mythe wordt zonder discussie aanvaard.",
+    "#aort"
    ],
    [
     "🔬",
     "Filosofie en wetenschap",
-    "De wetenschap bestudeert concrete deelgebieden met een experimentele methode; de filosofie vraagt naar het geheel en naar de vooronderstellingen ervan."
+    "De wetenschap bestudeert concrete deelgebieden met een experimentele methode; de filosofie vraagt naar het geheel en naar de vooronderstellingen ervan.",
+    "#jc8s"
    ],
    [
     "🙏",
     "Filosofie en religie",
-    "Religie steunt op geloof en openbaring; filosofie alleen op de rede."
+    "Religie steunt op geloof en openbaring; filosofie alleen op de rede.",
+    "#t8nx"
    ]
   ]
  },
@@ -115,37 +125,44 @@ const DECKS = {
    [
     "🌌",
     "Metafysica (ontologie)",
-    "Vraagt naar wat werkelijk is en naar het zijn van de dingen."
+    "Vraagt naar wat werkelijk is en naar het zijn van de dingen.",
+    "#gbhi"
    ],
    [
     "🧠",
     "Epistemologie (gnoseologie)",
-    "Bestudeert kennis: wat we kunnen kennen en hoe."
+    "Bestudeert kennis: wat we kunnen kennen en hoe.",
+    "#gohh"
    ],
    [
     "⚖️",
     "Ethiek",
-    "Denkt na over het goede, de plicht en hoe we moeten handelen."
+    "Denkt na over het goede, de plicht en hoe we moeten handelen.",
+    "#g2sr"
    ],
    [
     "🏛️",
     "Politieke filosofie",
-    "Denkt na over rechtvaardigheid, macht en de inrichting van de samenleving."
+    "Denkt na over rechtvaardigheid, macht en de inrichting van de samenleving.",
+    "#5u7a"
    ],
    [
     "🎨",
     "Esthetica",
-    "Bestudeert schoonheid en kunst."
+    "Bestudeert schoonheid en kunst.",
+    "#txvx"
    ],
    [
     "🔗",
     "Logica",
-    "Bestudeert de correctheid van redeneringen."
+    "Bestudeert de correctheid van redeneringen.",
+    "#uu84"
    ],
    [
     "🧍",
     "Filosofische antropologie",
-    "Vraagt zich af wat de mens is."
+    "Vraagt zich af wat de mens is.",
+    "#fujn"
    ]
   ]
  },
@@ -156,57 +173,68 @@ const DECKS = {
    [
     "🧬",
     "Natuur",
-    "We zijn levende wezens, het resultaat van de evolutie: we delen onze biologie met de andere dieren."
+    "We zijn levende wezens, het resultaat van de evolutie: we delen onze biologie met de andere dieren.",
+    "#yx20"
    ],
    [
     "🎭",
     "Cultuur",
-    "Alles wat sociaal wordt aangeleerd en doorgegeven: taal, normen, techniek, kunst. Het maakt ons net zo menselijk als genen."
+    "Alles wat sociaal wordt aangeleerd en doorgegeven: taal, normen, techniek, kunst. Het maakt ons net zo menselijk als genen.",
+    "#olh9"
    ],
    [
     "🐒",
     "Evolutie",
-    "Soorten veranderen in de loop van de tijd door natuurlijke selectie (Darwin en Wallace)."
+    "Soorten veranderen in de loop van de tijd door natuurlijke selectie (Darwin en Wallace).",
+    "#e1uh"
    ],
    [
     "🌳",
     "Gemeenschappelijke voorouder",
-    "We stammen niet ‘van de aap’ af: mensen en chimpansees delen een gemeenschappelijke voorouder waaruit we allebei zijn geëvolueerd."
+    "We stammen niet ‘van de aap’ af: mensen en chimpansees delen een gemeenschappelijke voorouder waaruit we allebei zijn geëvolueerd.",
+    "#kzjq"
    ],
    [
     "🚶",
     "Hominisatie",
-    "Het evolutieproces dat tot de huidige mens heeft geleid: tweevoetigheid, hand, hersenen, taal."
+    "Het evolutieproces dat tot de huidige mens heeft geleid: tweevoetigheid, hand, hersenen, taal.",
+    "#q7d7"
    ],
    [
     "🔄",
     "Natuur en cultuur",
-    "We zijn niet ‘alleen genen’ en ook niet ‘alleen omgeving’: het biologische en het culturele zijn met elkaar verweven."
+    "We zijn niet ‘alleen genen’ en ook niet ‘alleen omgeving’: het biologische en het culturele zijn met elkaar verweven.",
+    "#fs55"
    ],
    [
     "🌍",
     "Etnocentrisme",
-    "Andere culturen beoordelen vanuit de eigen cultuur, die als de enige geldige wordt gezien."
+    "Andere culturen beoordelen vanuit de eigen cultuur, die als de enige geldige wordt gezien.",
+    "#b8y5"
    ],
    [
     "🤝",
     "Cultureel relativisme",
-    "Elke cultuur in haar eigen context begrijpen, zonder ze te rangschikken (hoewel dat een grens oproept: is alles dan toegestaan?)."
+    "Elke cultuur in haar eigen context begrijpen, zonder ze te rangschikken (hoewel dat een grens oproept: is alles dan toegestaan?).",
+    "#7h84"
    ],
    [
     "⚖️",
     "Dualisme",
-    "De mens bestaat uit twee verschillende werkelijkheden: lichaam (materieel) en geest of ziel (immaterieel). Plato en Descartes."
+    "De mens bestaat uit twee verschillende werkelijkheden: lichaam (materieel) en geest of ziel (immaterieel). Plato en Descartes.",
+    "#0plr"
    ],
    [
     "🧠",
     "Materialistisch monisme",
-    "Alleen het lichaam bestaat: de geest is activiteit van de hersenen. Er is geen afzonderlijke ‘ziel’ (Democritus, Hobbes, La Mettrie)."
+    "Alleen het lichaam bestaat: de geest is activiteit van de hersenen. Er is geen afzonderlijke ‘ziel’ (Democritus, Hobbes, La Mettrie).",
+    "#4ybx"
    ],
    [
     "🪞",
     "Persoonlijke identiteit",
-    "Wat maakt dat ik ‘ik’ ben en dat blijf ondanks veranderingen (het schip van Theseus)."
+    "Wat maakt dat ik ‘ik’ ben en dat blijf ondanks veranderingen (het schip van Theseus).",
+    "#8pe7"
    ]
   ]
  },
@@ -217,122 +245,146 @@ const DECKS = {
    [
     "🌌",
     "Metafysica",
-    "Onderdeel van de filosofie dat vraagt wat er werkelijk bestaat en hoe dat uiteindelijk is; Aristoteles noemde het “eerste filosofie”, de studie van het zijnde als zijnde."
+    "Onderdeel van de filosofie dat vraagt wat er werkelijk bestaat en hoe dat uiteindelijk is; Aristoteles noemde het “eerste filosofie”, de studie van het zijnde als zijnde.",
+    "#l2p1"
    ],
    [
     "🎭",
     "Schijn en werkelijkheid",
-    "Onderscheid tussen wat dingen lijken en wat ze werkelijk zijn. Voor Parmenides is verandering schijn; voor Plato zijn de Ideeën meer werkelijk dan de zintuiglijke dingen."
+    "Onderscheid tussen wat dingen lijken en wat ze werkelijk zijn. Voor Parmenides is verandering schijn; voor Plato zijn de Ideeën meer werkelijk dan de zintuiglijke dingen.",
+    "#tzot"
    ],
    [
     "🔢",
     "Monisme, dualisme en pluralisme",
-    "Ze beantwoorden de vraag hoeveel basiswerkelijkheden er zijn: één (Spinoza: één enkele substantie, “God of de Natuur”), twee (Descartes: de denkende substantie en de uitgebreide substantie) of vele (Empedocles, Leibniz)."
+    "Ze beantwoorden de vraag hoeveel basiswerkelijkheden er zijn: één (Spinoza: één enkele substantie, “God of de Natuur”), twee (Descartes: de denkende substantie en de uitgebreide substantie) of vele (Empedocles, Leibniz).",
+    "#c3g2"
    ],
    [
     "⚛️",
     "Idealisme en materialisme",
-    "Ze beantwoorden de vraag welk soort werkelijkheid fundamenteel is: de materie (Democritus, Hobbes en tegenwoordig het fysicalisme) of de geest (Berkeley: “zijn is waargenomen worden”)."
+    "Ze beantwoorden de vraag welk soort werkelijkheid fundamenteel is: de materie (Democritus, Hobbes en tegenwoordig het fysicalisme) of de geest (Berkeley: “zijn is waargenomen worden”).",
+    "#cjou"
    ],
    [
     "🐴",
     "Substantie en accident",
-    "Substantie: dat wat op zichzelf bestaat en zijn eigenschappen draagt (dit paard). Accident: eigenschap die alleen in een substantie bestaat en kan veranderen (zijn kleur)."
+    "Substantie: dat wat op zichzelf bestaat en zijn eigenschappen draagt (dit paard). Accident: eigenschap die alleen in een substantie bestaat en kan veranderen (zijn kleur).",
+    "#fs4v"
    ],
    [
     "🌳",
     "Act en potentie",
-    "Act: wat iets al is; potentie: wat iets kan worden (de eikel is in potentie een eik). Voor Aristoteles is veranderen het realiseren van een potentie."
+    "Act: wat iets al is; potentie: wat iets kan worden (de eikel is in potentie een eik). Voor Aristoteles is veranderen het realiseren van een potentie.",
+    "#vgf6"
    ],
    [
     "🐉",
     "Essentie en existentie",
-    "Essentie: wat een ding is; existentie: het feit dat het bestaat. Je kunt weten wat een draak is, ook al bestaat er geen enkele (Avicenna, Thomas van Aquino)."
+    "Essentie: wat een ding is; existentie: het feit dat het bestaat. Je kunt weten wat een draak is, ook al bestaat er geen enkele (Avicenna, Thomas van Aquino).",
+    "#n911"
    ],
    [
     "🧩",
     "Substantiedualisme",
-    "Voor Descartes is de geest een niet-fysieke werkelijkheid, verschillend van het lichaam. Het grote probleem is de interactie: hoe beweegt iets dat geen ruimte inneemt de arm?"
+    "Voor Descartes is de geest een niet-fysieke werkelijkheid, verschillend van het lichaam. Het grote probleem is de interactie: hoe beweegt iets dat geen ruimte inneemt de arm?",
+    "#pkma"
    ],
    [
     "🧠",
     "Identiteitstheorie",
-    "Mentale toestanden zijn hersentoestanden, net zoals bliksem een elektrische ontlading is (Place, Smart). Probleem: een octopus, met een ander zenuwstelsel, lijkt ook pijn te voelen."
+    "Mentale toestanden zijn hersentoestanden, net zoals bliksem een elektrische ontlading is (Place, Smart). Probleem: een octopus, met een ander zenuwstelsel, lijkt ook pijn te voelen.",
+    "#7x15"
    ],
    [
     "⚙️",
     "Functionalisme",
-    "Een mentale toestand wordt gedefinieerd door wat hij doet, door zijn functie, en niet door zijn materiaal: een geest zou kunnen werken op neuronen of, in principe, op silicium (Putnam)."
+    "Een mentale toestand wordt gedefinieerd door wat hij doet, door zijn functie, en niet door zijn materiaal: een geest zou kunnen werken op neuronen of, in principe, op silicium (Putnam).",
+    "#awyu"
    ],
    [
     "💬",
     "Turingtest",
-    "Turing (1950): als we, schriftelijk converserend, een machine niet van een persoon kunnen onderscheiden, hebben we geen reden om hem intelligentie te ontzeggen."
+    "Turing (1950): als we, schriftelijk converserend, een machine niet van een persoon kunnen onderscheiden, hebben we geen reden om hem intelligentie te ontzeggen.",
+    "#lphd"
    ],
    [
     "🀄",
     "Chinese kamer",
-    "Bezwaar van Searle (1980) tegen de Turingtest: symbolen volgens regels hanteren (syntaxis) is niet voldoende om hun betekenis te begrijpen (semantiek)."
+    "Bezwaar van Searle (1980) tegen de Turingtest: symbolen volgens regels hanteren (syntaxis) is niet voldoende om hun betekenis te begrijpen (semantiek).",
+    "#tqs2"
    ],
    [
     "🔴",
     "Het moeilijke probleem van het bewustzijn",
-    "Chalmers (1995): verklaren waarom de subjectieve ervaring bestaat, wat je voelt als je rood ziet."
+    "Chalmers (1995): verklaren waarom de subjectieve ervaring bestaat, wat je voelt als je rood ziet.",
+    "#kq0n"
    ],
    [
     "🌊",
     "Heraclitus en Parmenides",
-    "Heraclitus: verandering is de sleutel tot het werkelijke (het beeld van de rivier). Parmenides: het zijnde is één, eeuwig en onbeweeglijk, en verandering is schijn."
+    "Heraclitus: verandering is de sleutel tot het werkelijke (het beeld van de rivier). Parmenides: het zijnde is één, eeuwig en onbeweeglijk, en verandering is schijn.",
+    "#4syn"
    ],
    [
     "🐢",
     "Paradoxen van Zeno",
-    "Zeno van Elea verdedigde Parmenides met paradoxen zoals die van Achilles en de schildpad: de hardloper haalt de schildpad die met een voorsprong start nooit in."
+    "Zeno van Elea verdedigde Parmenides met paradoxen zoals die van Achilles en de schildpad: de hardloper haalt de schildpad die met een voorsprong start nooit in.",
+    "#twlj"
    ],
    [
     "🎲",
     "Determinisme",
-    "Alles wat gebeurt is het noodzakelijke resultaat van het voorgaande en van de natuurwetten: er is slechts één mogelijke toekomst (de “demon van Laplace”)."
+    "Alles wat gebeurt is het noodzakelijke resultaat van het voorgaande en van de natuurwetten: er is slechts één mogelijke toekomst (de “demon van Laplace”).",
+    "#2nef"
    ],
    [
     "🕊️",
     "Libertarisme",
-    "We zijn werkelijk vrij: het determinisme is onwaar, althans wat betreft onze beslissingen (Sartre). Het moet niet worden verward met de politieke ideologie met dezelfde naam."
+    "We zijn werkelijk vrij: het determinisme is onwaar, althans wat betreft onze beslissingen (Sartre). Het moet niet worden verward met de politieke ideologie met dezelfde naam.",
+    "#vxey"
    ],
    [
     "🤝",
     "Compatibilisme",
-    "Vrij zijn betekent niet handelen zonder oorzaken, maar handelen volgens je eigen verlangens en redenen, zonder dat iemand je dwingt (Hobbes, Hume)."
+    "Vrij zijn betekent niet handelen zonder oorzaken, maar handelen volgens je eigen verlangens en redenen, zonder dat iemand je dwingt (Hobbes, Hume).",
+    "#v26d"
    ],
    [
     "💭",
     "Ontologisch argument",
-    "Anselmus: God is datgene waarboven niets groters kan worden gedacht, dus moet hij ook in de werkelijkheid bestaan. Kant: het bestaan is geen eigenschap van het begrip."
+    "Anselmus: God is datgene waarboven niets groters kan worden gedacht, dus moet hij ook in de werkelijkheid bestaan. Kant: het bestaan is geen eigenschap van het begrip.",
+    "#00h2"
    ],
    [
     "🔗",
     "Kosmologisch argument",
-    "Vertrekt vanuit de wereld: de keten van oorzaken kan niet eindeloos doorgaan en vereist een eerste beweger, een eerste oorzaak, een noodzakelijk wezen (vijf wegen van Thomas van Aquino)."
+    "Vertrekt vanuit de wereld: de keten van oorzaken kan niet eindeloos doorgaan en vereist een eerste beweger, een eerste oorzaak, een noodzakelijk wezen (vijf wegen van Thomas van Aquino).",
+    "#xqxb"
    ],
    [
     "⌚",
     "Argument van het ontwerp",
-    "De orde van de natuur, zoals die van een klok, vereist een ontwerper (Paley). Hume bekritiseerde de analogie en Darwin verklaarde de orde door natuurlijke selectie."
+    "De orde van de natuur, zoals die van een klok, vereist een ontwerper (Paley). Hume bekritiseerde de analogie en Darwin verklaarde de orde door natuurlijke selectie.",
+    "#8sxh"
    ],
    [
     "⚖️",
     "Probleem van het kwaad",
-    "Als God almachtig is, alles weet en volkomen goed is, waarom bestaat dan het lijden van onschuldigen? De antwoorden van de gelovige heten theodicee."
+    "Als God almachtig is, alles weet en volkomen goed is, waarom bestaat dan het lijden van onschuldigen? De antwoorden van de gelovige heten theodicee.",
+    "#ciws"
    ],
    [
     "🎰",
     "Weddenschap van Pascal",
-    "Het bewijst niet dat God bestaat, maar dat het verstandig is te geloven: als hij bestaat, wint men een oneindig geluk; als hij niet bestaat, verliest men weinig."
+    "Het bewijst niet dat God bestaat, maar dat het verstandig is te geloven: als hij bestaat, wint men een oneindig geluk; als hij niet bestaat, verliest men weinig.",
+    "#lbhp"
    ],
    [
     "❔",
     "Agnosticisme en fideïsme",
-    "Agnosticisme: we kunnen niet weten of God bestaat (Huxley). Fideïsme: tot God komt men door het geloof en niet door de rede (meestal wordt Kierkegaard aangehaald)."
+    "Agnosticisme: we kunnen niet weten of God bestaat (Huxley). Fideïsme: tot God komt men door het geloof en niet door de rede (meestal wordt Kierkegaard aangehaald).",
+    "#vs0w"
    ]
   ]
  },
@@ -343,62 +395,74 @@ const DECKS = {
    [
     "🧠",
     "Rationalisme",
-    "De rede is de voornaamste bron van kennis; er bestaan aangeboren ideeën (Descartes)."
+    "De rede is de voornaamste bron van kennis; er bestaan aangeboren ideeën (Descartes).",
+    "#dz6o"
    ],
    [
     "👐",
     "Empirisme",
-    "Alle kennis komt voort uit de ervaring; de geest wordt geboren als een “tabula rasa” (Locke, Hume)."
+    "Alle kennis komt voort uit de ervaring; de geest wordt geboren als een “tabula rasa” (Locke, Hume).",
+    "#m2be"
    ],
    [
     "⚖️",
     "Kriticisme (Kant)",
-    "Synthese: we verwerven kennis met de gegevens van de ervaring (empirisme) en de structuren van de rede (rationalisme)."
+    "Synthese: we verwerven kennis met de gegevens van de ervaring (empirisme) en de structuren van de rede (rationalisme).",
+    "#lczi"
    ],
    [
     "📝",
     "Tabula rasa",
-    "“Onbeschreven blad”: volgens het empirisme heeft de geest bij de geboorte geen enkel idee; de ervaring vult de geest geleidelijk aan."
+    "“Onbeschreven blad”: volgens het empirisme heeft de geest bij de geboorte geen enkel idee; de ervaring vult de geest geleidelijk aan.",
+    "#g6jh"
    ],
    [
     "💡",
     "Aangeboren ideeën",
-    "Ideeën die de rede vanaf de geboorte zou bezitten (rationalisme); het empirisme ontkent ze."
+    "Ideeën die de rede vanaf de geboorte zou bezitten (rationalisme); het empirisme ontkent ze.",
+    "#y82x"
    ],
    [
     "✅",
     "Waarheid als correspondentie",
-    "Waar is wat overeenkomt met de werkelijkheid, met de feiten."
+    "Waar is wat overeenkomt met de werkelijkheid, met de feiten.",
+    "#1zdq"
    ],
    [
     "🕸️",
     "Waarheid als coherentie",
-    "Waar is wat zonder tegenstrijdigheid past bij wat we al weten."
+    "Waar is wat zonder tegenstrijdigheid past bij wat we al weten.",
+    "#gios"
    ],
    [
     "🗣️",
     "Post-truth",
-    "Situatie waarin emoties en persoonlijke overtuigingen zwaarder wegen dan de feiten bij het vormen van een mening."
+    "Situatie waarin emoties en persoonlijke overtuigingen zwaarder wegen dan de feiten bij het vormen van een mening.",
+    "#x1mj"
    ],
    [
     "📰",
     "Nepnieuws (fake news)",
-    "Valse informatie die als waar wordt verspreid, vaak om te manipuleren."
+    "Valse informatie die als waar wordt verspreid, vaak om te manipuleren.",
+    "#l9fe"
    ],
    [
     "🔬",
     "Wetenschap",
-    "Rigoureuze kennis die hypothesen formuleert en ze aan de ervaring toetst."
+    "Rigoureuze kennis die hypothesen formuleert en ze aan de ervaring toetst.",
+    "#dr89"
    ],
    [
     "🧪",
     "Hypothese",
-    "Voorlopig antwoord op een probleem, dat moet kunnen worden gecontroleerd."
+    "Voorlopig antwoord op een probleem, dat moet kunnen worden gecontroleerd.",
+    "#ag8l"
    ],
    [
     "❌",
     "Falsificatie (Popper)",
-    "Een theorie is wetenschappelijk als ze getoetst kan worden en in principe weerlegd kan worden."
+    "Een theorie is wetenschappelijk als ze getoetst kan worden en in principe weerlegd kan worden.",
+    "#6l5a"
    ]
   ]
  },
@@ -409,52 +473,62 @@ const DECKS = {
    [
     "🧠",
     "Rationeel",
-    "Ze zoekt verklaringen via de rede en argumenten, niet via geloof, gewoonte of autoriteit."
+    "Ze zoekt verklaringen via de rede en argumenten, niet via geloof, gewoonte of autoriteit.",
+    "#plbk"
    ],
    [
     "🔍",
     "Kritisch",
-    "Ze aanvaardt niets op grond van traditie of gewoonte: ze onderzoekt alles en eist overal redenen voor."
+    "Ze aanvaardt niets op grond van traditie of gewoonte: ze onderzoekt alles en eist overal redenen voor.",
+    "#eq7s"
    ],
    [
     "🌳",
     "Radicaal",
-    "Ze gaat naar de wortel (radix): ze stelt de fundamenten ter discussie die andere kennis als vanzelfsprekend beschouwt."
+    "Ze gaat naar de wortel (radix): ze stelt de fundamenten ter discussie die andere kennis als vanzelfsprekend beschouwt.",
+    "#i4xp"
    ],
    [
     "🌐",
     "Universeel",
-    "Men vraagt naar het geheel van de werkelijkheid, niet naar een specifiek deelgebied zoals de wetenschappen doen."
+    "Men vraagt naar het geheel van de werkelijkheid, niet naar een specifiek deelgebied zoals de wetenschappen doen.",
+    "#soay"
    ],
    [
     "🧩",
     "Systematisch",
-    "Streeft naar ordelijke en samenhangende kennis, waarin ideeën zonder tegenspraak met elkaar verbonden zijn."
+    "Streeft naar ordelijke en samenhangende kennis, waarin ideeën zonder tegenspraak met elkaar verbonden zijn.",
+    "#4s6w"
    ],
    [
     "🧭",
     "Praktisch",
-    "Ze is niet alleen theorie: ze geeft richting aan hoe te leven, te handelen en het samenleven te organiseren."
+    "Ze is niet alleen theorie: ze geeft richting aan hoe te leven, te handelen en het samenleven te organiseren.",
+    "#im3g"
    ],
    [
     "🕊️",
     "Autonoom",
-    "Denkt zelfstandig, zonder zich te onderwerpen aan dogma's of autoriteiten (Kant: “Durf te weten”)."
+    "Denkt zelfstandig, zonder zich te onderwerpen aan dogma's of autoriteiten (Kant: “Durf te weten”).",
+    "#yocn"
    ],
    [
     "♾️",
     "Open",
-    "De vragen hebben zelden een definitief antwoord: de dialoog blijft altijd open."
+    "De vragen hebben zelden een definitief antwoord: de dialoog blijft altijd open.",
+    "#y66h"
    ],
    [
     "😮",
     "Filosofische houding",
-    "Verwondering, twijfel en zucht naar kennis: de houding van wie niets als vanzelfsprekend beschouwt."
+    "Verwondering, twijfel en zucht naar kennis: de houding van wie niets als vanzelfsprekend beschouwt.",
+    "#3zje"
    ],
    [
     "🆚",
     "Tegenover de mythe",
-    "De mythe wordt zonder discussie aanvaard; de filosofie argumenteert, wordt bediscussieerd en wordt op de proef gesteld."
+    "De mythe wordt zonder discussie aanvaard; de filosofie argumenteert, wordt bediscussieerd en wordt op de proef gesteld.",
+    "#atz9"
    ]
   ]
  },
@@ -465,52 +539,62 @@ const DECKS = {
    [
     "⚖️",
     "Lichaam-geestprobleem",
-    "Wat is de relatie tussen het fysieke (lichaam en hersenen) en het mentale (gedachten, bewustzijn)?"
+    "Wat is de relatie tussen het fysieke (lichaam en hersenen) en het mentale (gedachten, bewustzijn)?",
+    "#d31p"
    ],
    [
     "👤",
     "Dualisme",
-    "Lichaam en geest zijn twee verschillende werkelijkheden: de ene materieel en de andere immaterieel (Plato, Descartes)."
+    "Lichaam en geest zijn twee verschillende werkelijkheden: de ene materieel en de andere immaterieel (Plato, Descartes).",
+    "#0plr"
    ],
    [
     "🧠",
     "Res cogitans / res extensa",
-    "Descartes: de geest is “denkende zaak” en het lichaam “uitgebreide zaak”; ze zouden zich verenigen in de pijnappelklier."
+    "Descartes: de geest is “denkende zaak” en het lichaam “uitgebreide zaak”; ze zouden zich verenigen in de pijnappelklier.",
+    "#odfi"
    ],
    [
     "🧬",
     "Materialistisch monisme",
-    "Alleen materie bestaat: de geest is activiteit van de hersenen, zonder een afzonderlijke ziel."
+    "Alleen materie bestaat: de geest is activiteit van de hersenen, zonder een afzonderlijke ziel.",
+    "#4ybx"
    ],
    [
     "💭",
     "Idealistisch monisme",
-    "Alleen het mentale of spirituele is werkelijk; de materie zou afhankelijk zijn van de geest."
+    "Alleen het mentale of spirituele is werkelijk; de materie zou afhankelijk zijn van de geest.",
+    "#wdqj"
    ],
    [
     "👻",
     "“Spook in de machine”",
-    "Kritiek van Ryle op het dualisme: er is geen immaterieel ‘ik’ dat het lichaam bestuurt."
+    "Kritiek van Ryle op het dualisme: er is geen immaterieel ‘ik’ dat het lichaam bestuurt.",
+    "#tmzo"
    ],
    [
     "🤖",
     "Behaviorisme",
-    "Het mentale wordt gereduceerd tot waarneembaar gedrag en tot disposities om zich te gedragen."
+    "Het mentale wordt gereduceerd tot waarneembaar gedrag en tot disposities om zich te gedragen.",
+    "#bm27"
    ],
    [
     "💻",
     "Functionalisme",
-    "De geest is als een programma: het gaat om de functie die het vervult, niet om het materiaal waaruit het gemaakt is."
+    "De geest is als een programma: het gaat om de functie die het vervult, niet om het materiaal waaruit het gemaakt is.",
+    "#awyu"
    ],
    [
     "🌊",
     "Emergentisme",
-    "Het bewustzijn ‘komt voort’ uit de complexiteit van de hersenen, zonder een aparte substantie te zijn."
+    "Het bewustzijn ‘komt voort’ uit de complexiteit van de hersenen, zonder een aparte substantie te zijn.",
+    "#jxby"
    ],
    [
     "🪆",
     "Ziel (Plato)",
-    "Immaterieel en onsterfelijk principe; het lichaam zou haar ‘gevangenis’ zijn (antropologisch dualisme)."
+    "Immaterieel en onsterfelijk principe; het lichaam zou haar ‘gevangenis’ zijn (antropologisch dualisme).",
+    "#85yh"
    ]
   ]
  },
@@ -521,52 +605,62 @@ const DECKS = {
    [
     "🏛️",
     "Plato",
-    "Dualisme: de onsterfelijke ziel zit gevangen in het lichaam, haar ‘gevangenis’."
+    "Dualisme: de onsterfelijke ziel zit gevangen in het lichaam, haar ‘gevangenis’.",
+    "#xwep"
    ],
    [
     "🦉",
     "Aristoteles",
-    "De mens is een ‘rationeel dier’ en een ‘politiek dier’ (zoon politikon): hij leeft in een gemeenschap."
+    "De mens is een ‘rationeel dier’ en een ‘politiek dier’ (zoon politikon): hij leeft in een gemeenschap.",
+    "#bjng"
    ],
    [
     "✝️",
     "Christendom",
-    "Persoon geschapen naar het beeld van God (imago Dei), met een onsterfelijke ziel en waardigheid."
+    "Persoon geschapen naar het beeld van God (imago Dei), met een onsterfelijke ziel en waardigheid.",
+    "#7uis"
    ],
    [
     "🧠",
     "Descartes",
-    "“Ik denk, dus ik besta”: het wezenlijke van de mens is een denkend ding te zijn (de rede)."
+    "“Ik denk, dus ik besta”: het wezenlijke van de mens is een denkend ding te zijn (de rede).",
+    "#i5s9"
    ],
    [
     "🔨",
     "Marx",
-    "Werk en sociale relaties bepalen ons: de mens is een “sociaal wezen”."
+    "Werk en sociale relaties bepalen ons: de mens is een “sociaal wezen”.",
+    "#svc9"
    ],
    [
     "⚡",
     "Nietzsche",
-    "Hij bekritiseert de “kuddemens” en stelt voor om eigen waarden te scheppen (de Übermensch)."
+    "Hij bekritiseert de “kuddemens” en stelt voor om eigen waarden te scheppen (de Übermensch).",
+    "#382w"
    ],
    [
     "🎭",
     "Sartre (existentialisme)",
-    "“De existentie gaat vooraf aan de essentie”: er is geen vaste natuur; we maken onszelf door te kiezen."
+    "“De existentie gaat vooraf aan de essentie”: er is geen vaste natuur; we maken onszelf door te kiezen.",
+    "#iqzm"
    ],
    [
     "🐒",
     "Evolutionair naturalisme",
-    "De mens is een dier als alle andere, product van de evolutie (Darwin)."
+    "De mens is een dier als alle andere, product van de evolutie (Darwin).",
+    "#zxz9"
    ],
    [
     "🔣",
     "Symbolisch dier (Cassirer)",
-    "We leven in een wereld van symbolen: taal, kunst, mythe, religie."
+    "We leven in een wereld van symbolen: taal, kunst, mythe, religie.",
+    "#6scl"
    ],
    [
     "♀️",
     "Beauvoir",
-    "“Je wordt niet als vrouw geboren, je wordt het”: ook het mens-zijn wordt cultureel geconstrueerd."
+    "“Je wordt niet als vrouw geboren, je wordt het”: ook het mens-zijn wordt cultureel geconstrueerd.",
+    "#k412"
    ]
   ]
  },
@@ -577,52 +671,62 @@ const DECKS = {
    [
     "🛑",
     "Dogmatisme",
-    "Vertrouwt erop dat de rede zekere en definitieve waarheden kan bereiken."
+    "Vertrouwt erop dat de rede zekere en definitieve waarheden kan bereiken.",
+    "#kuo9"
    ],
    [
     "🤔",
     "Scepticisme",
-    "Twijfelt eraan dat we zekere en ware kennis kunnen bereiken."
+    "Twijfelt eraan dat we zekere en ware kennis kunnen bereiken.",
+    "#kuqd"
    ],
    [
     "⚖️",
     "Kriticisme (Kant)",
-    "Noch totale zekerheid noch totale twijfel: we kennen, maar binnen de grenzen van de rede."
+    "Noch totale zekerheid noch totale twijfel: we kennen, maar binnen de grenzen van de rede.",
+    "#lczi"
    ],
    [
     "🔄",
     "Relativisme",
-    "Er zouden geen absolute waarheden zijn: alles zou afhangen van het subject, de cultuur of de context."
+    "Er zouden geen absolute waarheden zijn: alles zou afhangen van het subject, de cultuur of de context.",
+    "#qb2q"
    ],
    [
     "🌀",
     "Methodische twijfel (Descartes)",
-    "Aan alles twijfelen om een onbetwijfelbare waarheid te vinden: “ik denk, dus ik besta”."
+    "Aan alles twijfelen om een onbetwijfelbare waarheid te vinden: “ik denk, dus ik besta”.",
+    "#hnaa"
    ],
    [
     "✅",
     "Waarheid als correspondentie",
-    "Waar is wat overeenkomt met de feiten, met de werkelijkheid."
+    "Waar is wat overeenkomt met de feiten, met de werkelijkheid.",
+    "#1zdq"
    ],
    [
     "🕸️",
     "Waarheid als coherentie",
-    "Waar is wat zonder tegenstrijdigheid past bij wat we al weten."
+    "Waar is wat zonder tegenstrijdigheid past bij wat we al weten.",
+    "#gios"
    ],
    [
     "🛠️",
     "Pragmatische waarheid",
-    "Waar is wat werkt en in de praktijk goede resultaten oplevert (James, Dewey)."
+    "Waar is wat werkt en in de praktijk goede resultaten oplevert (James, Dewey).",
+    "#ejoi"
    ],
    [
     "🤝",
     "Waarheid als consensus",
-    "Waar is datgene waarover we het eens zouden worden in een rationele dialoog (Habermas)."
+    "Waar is datgene waarover we het eens zouden worden in een rationele dialoog (Habermas).",
+    "#d3gx"
    ],
    [
     "🎯",
     "Waarheid en zekerheid",
-    "Waarheid: relatie met de werkelijkheid. Zekerheid: subjectieve overtuiging. Ze vallen niet altijd samen."
+    "Waarheid: relatie met de werkelijkheid. Zekerheid: subjectieve overtuiging. Ze vallen niet altijd samen.",
+    "#2dw0"
    ]
   ]
  },
@@ -633,52 +737,62 @@ const DECKS = {
    [
     "🧩",
     "Argument",
-    "Geheel van redenen (premissen) die een conclusie ondersteunen."
+    "Geheel van redenen (premissen) die een conclusie ondersteunen.",
+    "#aabf"
    ],
    [
     "🧱",
     "Premisse",
-    "Elke bewering die binnen een argument als reden wordt aangevoerd."
+    "Elke bewering die binnen een argument als reden wordt aangevoerd.",
+    "#3erk"
    ],
    [
     "🎯",
     "Conclusie",
-    "Het idee dat het argument op basis van de premissen wil rechtvaardigen."
+    "Het idee dat het argument op basis van de premissen wil rechtvaardigen.",
+    "#ex3e"
    ],
    [
     "⬇️",
     "Deductie",
-    "Van het algemene naar het bijzondere: als de premissen waar zijn, is de conclusie noodzakelijk."
+    "Van het algemene naar het bijzondere: als de premissen waar zijn, is de conclusie noodzakelijk.",
+    "#5qt7"
    ],
    [
     "⬆️",
     "Inductie",
-    "Van bijzondere gevallen naar een algemene regel: de conclusie is waarschijnlijk, niet zeker."
+    "Van bijzondere gevallen naar een algemene regel: de conclusie is waarschijnlijk, niet zeker.",
+    "#jbbr"
    ],
    [
     "⚠️",
     "Drogreden",
-    "Redenering die geldig lijkt maar het niet is: overtuigt zonder te rechtvaardigen."
+    "Redenering die geldig lijkt maar het niet is: overtuigt zonder te rechtvaardigen.",
+    "#fmp6"
    ],
    [
     "💬",
     "Dialoog",
-    "Samen denken met argumenten om de waarheid te benaderen, niet om te “winnen”."
+    "Samen denken met argumenten om de waarheid te benaderen, niet om te “winnen”.",
+    "#y3uq"
    ],
    [
     "🐝",
     "Maieutiek (Socrates)",
-    "“Het baren” van ideeën door vragen: dat de ander het zelf ontdekt."
+    "“Het baren” van ideeën door vragen: dat de ander het zelf ontdekt.",
+    "#3r3c"
    ],
    [
     "🎭",
     "Socratische ironie",
-    "Onwetendheid veinzen en vragen stellen om de tegenstrijdigheden van de gesprekspartner te onthullen."
+    "Onwetendheid veinzen en vragen stellen om de tegenstrijdigheden van de gesprekspartner te onthullen.",
+    "#km58"
    ],
    [
     "📖",
     "Tekstcommentaar",
-    "Lees, identificeer de these en de argumenten van de auteur en beoordeel ze met eigen redenen."
+    "Lees, identificeer de these en de argumenten van de auteur en beoordeel ze met eigen redenen.",
+    "#rrnz"
    ]
   ]
  },
@@ -689,52 +803,62 @@ const DECKS = {
    [
     "🗣️",
     "Alledaags weten",
-    "Dat van het gezond verstand en de dagelijkse ervaring: praktisch maar weinig kritisch."
+    "Dat van het gezond verstand en de dagelijkse ervaring: praktisch maar weinig kritisch.",
+    "#2dwo"
    ],
    [
     "🌩️",
     "Mythe",
-    "Verklaart de wereld vanuit de wil van de goden; wordt overgedragen en zonder discussie aanvaard."
+    "Verklaart de wereld vanuit de wil van de goden; wordt overgedragen en zonder discussie aanvaard.",
+    "#gsvi"
    ],
    [
     "🙏",
     "Religie",
-    "Weten gebaseerd op geloof en openbaring; geeft zin en levensnormen."
+    "Weten gebaseerd op geloof en openbaring; geeft zin en levensnormen.",
+    "#mas2"
    ],
    [
     "🎨",
     "Kunst",
-    "Kennis door schoonheid en creatie; drukt uit wat het concept niet zegt."
+    "Kennis door schoonheid en creatie; drukt uit wat het concept niet zegt.",
+    "#5mjh"
    ],
    [
     "🔧",
     "Techniek",
-    "Knowhow: de werkelijkheid veranderen om praktische problemen op te lossen."
+    "Knowhow: de werkelijkheid veranderen om praktische problemen op te lossen.",
+    "#733u"
    ],
    [
     "🔬",
     "Wetenschap",
-    "Rigoureuze kennis van concrete deelgebieden door hypothesen en experimenten."
+    "Rigoureuze kennis van concrete deelgebieden door hypothesen en experimenten.",
+    "#dr89"
    ],
    [
     "🦉",
     "Filosofie",
-    "Rationeel, kritisch en radicaal weten over het geheel van de werkelijkheid."
+    "Rationeel, kritisch en radicaal weten over het geheel van de werkelijkheid.",
+    "#9ej1"
    ],
    [
     "📏",
     "Theoretisch vs praktisch",
-    "Theoretisch weten: hoe de dingen zijn. Praktisch weten: hoe te handelen."
+    "Theoretisch weten: hoe de dingen zijn. Praktisch weten: hoe te handelen.",
+    "#kpkq"
    ],
    [
     "🧠",
     "Episteme en doxa",
-    "Plato: episteme (gefundeerd weten) tegenover doxa (ongefundeerde mening)."
+    "Plato: episteme (gefundeerd weten) tegenover doxa (ongefundeerde mening).",
+    "#bwz4"
    ],
    [
     "🤝",
     "Filosofie en wetenschap",
-    "De wetenschap bestudeert delen met een experimentele methode; de filosofie vraagt naar het geheel en de zin."
+    "De wetenschap bestudeert delen met een experimentele methode; de filosofie vraagt naar het geheel en de zin.",
+    "#jc8s"
    ]
   ]
  },
@@ -745,52 +869,62 @@ const DECKS = {
    [
     "🧠",
     "Bewustzijn",
-    "Bewust zijn van jezelf en van de wereld: “beseffen dat men beseft”."
+    "Bewust zijn van jezelf en van de wereld: “beseffen dat men beseft”.",
+    "#2cun"
    ],
    [
     "🗨️",
     "Taal",
-    "Wat denken, communiceren en cultuur opbouwen mogelijk maakt; kenmerkend voor de mens."
+    "Wat denken, communiceren en cultuur opbouwen mogelijk maakt; kenmerkend voor de mens.",
+    "#tfja"
    ],
    [
     "👤",
     "Persoon",
-    "Rationeel, vrij en met waardigheid; een doel op zichzelf, geen middel (Kant)."
+    "Rationeel, vrij en met waardigheid; een doel op zichzelf, geen middel (Kant).",
+    "#yhg3"
    ],
    [
     "🪞",
     "Persoonlijke identiteit",
-    "Wat mij tot “ik” maakt en maakt dat ik dat blijf ondanks veranderingen."
+    "Wat mij tot “ik” maakt en maakt dat ik dat blijf ondanks veranderingen.",
+    "#8pe7"
    ],
    [
     "⛵",
     "Schip van Theseus",
-    "Als al mijn “stukken” veranderen, blijf ik dan dezelfde? Het identiteitsprobleem."
+    "Als al mijn “stukken” veranderen, blijf ik dan dezelfde? Het identiteitsprobleem.",
+    "#aab3"
    ],
    [
     "🧵",
     "Identiteit als geheugen (Locke)",
-    "Ik ben dezelfde zolang ik mijn verleden als mijn eigen herinner."
+    "Ik ben dezelfde zolang ik mijn verleden als mijn eigen herinner.",
+    "#1oqa"
    ],
    [
     "📖",
     "Narratieve identiteit",
-    "We zijn het verhaal dat we onszelf over onszelf vertellen."
+    "We zijn het verhaal dat we onszelf over onszelf vertellen.",
+    "#9u6f"
    ],
    [
     "🌌",
     "Zin van het bestaan",
-    "De vraag naar het “waarvoor” van het leven."
+    "De vraag naar het “waarvoor” van het leven.",
+    "#ndp4"
    ],
    [
     "🕳️",
     "Nihilisme",
-    "De opvatting dat het leven geen objectieve zin of waarde heeft."
+    "De opvatting dat het leven geen objectieve zin of waarde heeft.",
+    "#dld1"
    ],
    [
     "🪨",
     "Absurde (Camus)",
-    "De botsing tussen ons verlangen naar zin en een wereld die die niet biedt; toch leven."
+    "De botsing tussen ons verlangen naar zin en een wereld die die niet biedt; toch leven.",
+    "#5jsf"
    ]
   ]
  },
@@ -801,52 +935,62 @@ const DECKS = {
    [
     "🔬",
     "Wetenschap",
-    "Rigoureuze kennis die hypothesen formuleert en ze toetst aan de ervaring."
+    "Rigoureuze kennis die hypothesen formuleert en ze toetst aan de ervaring.",
+    "#dr89"
    ],
    [
     "🧪",
     "Hypothese",
-    "Voorlopig antwoord op een probleem, dat moet kunnen worden gecontroleerd."
+    "Voorlopig antwoord op een probleem, dat moet kunnen worden gecontroleerd.",
+    "#ag8l"
    ],
    [
     "🔁",
     "Wetenschappelijke methode",
-    "Observeren, hypothesen formuleren, experimenteren en de resultaten toetsen."
+    "Observeren, hypothesen formuleren, experimenteren en de resultaten toetsen.",
+    "#m72a"
    ],
    [
     "⬆️",
     "Inductie",
-    "Generaliseren op basis van waarnemingen; basis van de klassieke experimentele methode."
+    "Generaliseren op basis van waarnemingen; basis van de klassieke experimentele methode.",
+    "#jbbr"
    ],
    [
     "📐",
     "Wetenschappelijke wet",
-    "Constante regelmatigheid tussen fenomenen, vaak in wiskundige vorm uitgedrukt."
+    "Constante regelmatigheid tussen fenomenen, vaak in wiskundige vorm uitgedrukt.",
+    "#6h2q"
    ],
    [
     "🏗️",
     "Theorie",
-    "Geheel van wetten en hypothesen die een domein van de werkelijkheid verklaren."
+    "Geheel van wetten en hypothesen die een domein van de werkelijkheid verklaren.",
+    "#kux1"
    ],
    [
     "❌",
     "Falsificatie (Popper)",
-    "Een theorie is wetenschappelijk als ze getoetst kan worden en in principe weerlegd kan worden."
+    "Een theorie is wetenschappelijk als ze getoetst kan worden en in principe weerlegd kan worden.",
+    "#6l5a"
    ],
    [
     "🔄",
     "Paradigma (Kuhn)",
-    "Gedeeld kader van een wetenschappelijke gemeenschap; verandert in de “wetenschappelijke revoluties”."
+    "Gedeeld kader van een wetenschappelijke gemeenschap; verandert in de “wetenschappelijke revoluties”.",
+    "#xsqc"
    ],
    [
     "🔮",
     "Pseudowetenschap",
-    "Wat zich als wetenschap presenteert maar geen bewijs of weerlegging toelaat (bijv. astrologie)."
+    "Wat zich als wetenschap presenteert maar geen bewijs of weerlegging toelaat (bijv. astrologie).",
+    "#zsqr"
    ],
    [
     "⚖️",
     "Wetenschap en ethiek",
-    "Kunnen is geen moeten: niet alles wat technisch mogelijk is, is moreel aanvaardbaar."
+    "Kunnen is geen moeten: niet alles wat technisch mogelijk is, is moreel aanvaardbaar.",
+    "#eykm"
    ]
   ]
  },
@@ -857,52 +1001,62 @@ const DECKS = {
    [
     "🗣️",
     "Post-truth",
-    "Situatie waarin emoties en overtuigingen zwaarder wegen dan feiten bij het vormen van een mening."
+    "Situatie waarin emoties en overtuigingen zwaarder wegen dan feiten bij het vormen van een mening.",
+    "#x1mj"
    ],
    [
     "📰",
     "Nepnieuws (fake news)",
-    "Valse informatie die als waar wordt verspreid, vaak om te manipuleren."
+    "Valse informatie die als waar wordt verspreid, vaak om te manipuleren.",
+    "#l9fe"
    ],
    [
     "🧲",
     "Bevestigingsbias",
-    "Neiging om alleen te zoeken en te geloven wat bevestigt wat we al denken."
+    "Neiging om alleen te zoeken en te geloven wat bevestigt wat we al denken.",
+    "#fu5j"
    ],
    [
     "🫧",
     "Echokamer",
-    "Omgeving waarin we alleen meningen horen die gelijk zijn aan de onze en die elkaar versterken."
+    "Omgeving waarin we alleen meningen horen die gelijk zijn aan de onze en die elkaar versterken.",
+    "#0vzo"
    ],
    [
     "🎣",
     "Clickbait",
-    "Overdreven titel die op de klik uit is, niet op informeren."
+    "Overdreven titel die op de klik uit is, niet op informeren.",
+    "#otun"
    ],
    [
     "🤖",
     "Bots en desinformatie",
-    "Automatische accounts die nepnieuws versterken om massale steun te simuleren."
+    "Automatische accounts die nepnieuws versterken om massale steun te simuleren.",
+    "#1vsl"
    ],
    [
     "✅",
     "Verificatie (factchecken)",
-    "Een bewering toetsen aan betrouwbare bronnen voordat je haar gelooft of deelt."
+    "Een bewering toetsen aan betrouwbare bronnen voordat je haar gelooft of deelt.",
+    "#n7hp"
    ],
    [
     "🔎",
     "Betrouwbare bron",
-    "De bron die identificeerbaar, deskundig en controleerbaar is; wantrouw het anonieme."
+    "De bron die identificeerbaar, deskundig en controleerbaar is; wantrouw het anonieme.",
+    "#gerp"
    ],
    [
     "🧠",
     "Kritisch denken",
-    "Informatie met argumenten onderzoeken voordat je haar aanvaardt of verspreidt."
+    "Informatie met argumenten onderzoeken voordat je haar aanvaardt of verspreidt.",
+    "#6wth"
    ],
    [
     "🛑",
     "Voordat je deelt",
-    "Vraag jezelf: wie zegt het, met welk bewijs en met welke bedoeling?"
+    "Vraag jezelf: wie zegt het, met welk bewijs en met welke bedoeling?",
+    "#1idi"
    ]
   ]
  },
@@ -913,52 +1067,62 @@ const DECKS = {
    [
     "⚖️",
     "Ethiek en moraal",
-    "De moraal zijn de feitelijke normen van een gemeenschap; de ethiek is de filosofische reflectie op die moraal."
+    "De moraal zijn de feitelijke normen van een gemeenschap; de ethiek is de filosofische reflectie op die moraal.",
+    "#6ix7"
    ],
    [
     "🎯",
     "Materiële ethieken",
-    "Ze zeggen wat het goede of het doel is dat moet worden nagestreefd (bijv. het geluk)."
+    "Ze zeggen wat het goede of het doel is dat moet worden nagestreefd (bijv. het geluk).",
+    "#7mct"
    ],
    [
     "📐",
     "Formele ethieken",
-    "Ze leggen niet de inhoud vast, maar de vorm die de plicht moet hebben (Kant)."
+    "Ze leggen niet de inhoud vast, maar de vorm die de plicht moet hebben (Kant).",
+    "#i8rn"
    ],
    [
     "🌿",
     "Eudaimonisme",
-    "Aristoteles: het doel is het geluk (eudaimonía), bereikt door de deugd."
+    "Aristoteles: het doel is het geluk (eudaimonía), bereikt door de deugd.",
+    "#m3bv"
    ],
    [
     "😊",
     "Hedonisme",
-    "Epicurus: het goede is genot, opgevat als afwezigheid van pijn en onrust."
+    "Epicurus: het goede is genot, opgevat als afwezigheid van pijn en onrust.",
+    "#y17z"
    ],
    [
     "📊",
     "Utilitarisme",
-    "Mill: goed is wat het grootste geluk voor het grootste aantal voortbrengt."
+    "Mill: goed is wat het grootste geluk voor het grootste aantal voortbrengt.",
+    "#1xtb"
    ],
    [
     "🧭",
     "Deontologie",
-    "Kant: handelen uit plicht volgens de categorische imperatief, niet om de gevolgen."
+    "Kant: handelen uit plicht volgens de categorische imperatief, niet om de gevolgen.",
+    "#bcyu"
    ],
    [
     "💬",
     "Emotivisme",
-    "Hume: morele oordelen drukken gevoelens uit, niet de rede alleen."
+    "Hume: morele oordelen drukken gevoelens uit, niet de rede alleen.",
+    "#54pf"
    ],
    [
     "🕊️",
     "Autonomie en heteronomie",
-    "Autonomie: zichzelf de morele wet geven. Heteronomie: die van buitenaf ontvangen."
+    "Autonomie: zichzelf de morele wet geven. Heteronomie: die van buitenaf ontvangen.",
+    "#rhn8"
    ],
    [
     "⭐",
     "Deugd",
-    "Goede gewoonte, het midden tussen twee uitersten, geleid door de rede (Aristoteles)."
+    "Goede gewoonte, het midden tussen twee uitersten, geleid door de rede (Aristoteles).",
+    "#y5dj"
    ]
   ]
  },
@@ -969,57 +1133,68 @@ const DECKS = {
    [
     "🪜",
     "Kohlberg: drie niveaus",
-    "Het morele oordeel rijpt in drie niveaus (preconventioneel, conventioneel en postconventioneel); wat telt is niet het “ja” of het “nee”, maar de reden die wordt gegeven."
+    "Het morele oordeel rijpt in drie niveaus (preconventioneel, conventioneel en postconventioneel); wat telt is niet het “ja” of het “nee”, maar de reden die wordt gegeven.",
+    "#qskt"
    ],
    [
     "💊",
     "Het dilemma van Heinz",
-    "Moet hij het medicijn stelen dat zijn vrouw redt? Kohlberg beoordeelt niet het antwoord, maar het soort redenen waarmee het wordt gerechtvaardigd."
+    "Moet hij het medicijn stelen dat zijn vrouw redt? Kohlberg beoordeelt niet het antwoord, maar het soort redenen waarmee het wordt gerechtvaardigd.",
+    "#2qis"
    ],
    [
     "🗣️",
     "Gilligan: een andere stem",
-    "Tegenover Kohlberg beschrijft Gilligan een even volwassen morele stem die redeneert vanuit relaties, verantwoordelijkheid en zorg, niet alleen vanuit rechtvaardigheid."
+    "Tegenover Kohlberg beschrijft Gilligan een even volwassen morele stem die redeneert vanuit relaties, verantwoordelijkheid en zorg, niet alleen vanuit rechtvaardigheid.",
+    "#nb1t"
    ],
    [
     "🤲",
     "Zorgethiek",
-    "Nel Noddings en Joan Tronto: we gaan uit van kwetsbare en onderling afhankelijke personen; de moraal begint bij het voorzien in de behoeften van wie van ons afhankelijk is."
+    "Nel Noddings en Joan Tronto: we gaan uit van kwetsbare en onderling afhankelijke personen; de moraal begint bij het voorzien in de behoeften van wie van ons afhankelijk is.",
+    "#dmj3"
    ],
    [
     "🩺",
     "Bio-ethiek",
-    "Beauchamp en Childress: vier principes voor medische gevallen — autonomie, weldoen, niet-schaden en rechtvaardigheid."
+    "Beauchamp en Childress: vier principes voor medische gevallen — autonomie, weldoen, niet-schaden en rechtvaardigheid.",
+    "#r6vr"
    ],
    [
     "🐄",
     "Dierenethiek",
-    "Voor Bentham is de vraag niet of dieren kunnen redeneren, maar of ze kunnen lijden; “speciesisme” (term van Richard Ryder, 1970, die Singer populariseerde) is discriminatie op grond van soort."
+    "Voor Bentham is de vraag niet of dieren kunnen redeneren, maar of ze kunnen lijden; “speciesisme” (term van Richard Ryder, 1970, die Singer populariseerde) is discriminatie op grond van soort.",
+    "#3wap"
    ],
    [
     "🤖",
     "Ethiek van AI",
-    "Algoritmen kunnen biases overnemen uit hun data; het tramdilemma duikt weer op bij zelfrijdende auto's en de vraag wie verantwoordelijk is."
+    "Algoritmen kunnen biases overnemen uit hun data; het tramdilemma duikt weer op bij zelfrijdende auto's en de vraag wie verantwoordelijk is.",
+    "#fn05"
    ],
    [
     "⚖️",
     "Minima en maxima (Cortina)",
-    "Minima: wat op grond van rechtvaardigheid van iedereen eisbaar is. Maxima: de projecten voor een gelukkig leven die worden voorgesteld, maar niet opgelegd."
+    "Minima: wat op grond van rechtvaardigheid van iedereen eisbaar is. Maxima: de projecten voor een gelukkig leven die worden voorgesteld, maar niet opgelegd.",
+    "#5bbz"
    ],
    [
     "🏛️",
     "Burgerethiek",
-    "De gemeenschappelijke moraal van een pluriforme samenleving: gedeelde waarden (vrijheid, gelijkheid, solidariteit, respect, dialoog) en mensenrechten, zonder te verplichten hetzelfde te geloven."
+    "De gemeenschappelijke moraal van een pluriforme samenleving: gedeelde waarden (vrijheid, gelijkheid, solidariteit, respect, dialoog) en mensenrechten, zonder te verplichten hetzelfde te geloven.",
+    "#1lks"
    ],
    [
     "💬",
     "Dialogische ethiek",
-    "Volgens Apel en Habermas: een norm is rechtvaardig als alle betrokkenen haar zouden kunnen aanvaarden na een dialoog op voet van gelijkheid, zonder bedrog of dwang."
+    "Volgens Apel en Habermas: een norm is rechtvaardig als alle betrokkenen haar zouden kunnen aanvaarden na een dialoog op voet van gelijkheid, zonder bedrog of dwang.",
+    "#gl14"
    ],
    [
     "🙅",
     "Aporofobie",
-    "Term die Cortina in de jaren negentig bedacht (ABC Cultural, 1995) en verspreidde in haar boek uit 2017: afkeer van of angst voor de arme en de hulpeloze; vaak is wat op xenofobie lijkt in wezen afkeer van wie “niets bijdraagt”."
+    "Term die Cortina in de jaren negentig bedacht (ABC Cultural, 1995) en verspreidde in haar boek uit 2017: afkeer van of angst voor de arme en de hulpeloze; vaak is wat op xenofobie lijkt in wezen afkeer van wie “niets bijdraagt”.",
+    "#bg97"
    ]
   ]
  },
@@ -1030,47 +1205,56 @@ const DECKS = {
    [
     "🌸",
     "Schoonheid",
-    "Wat esthetisch genot oplevert; gezocht in proportie en harmonie of in de blik van het subject."
+    "Wat esthetisch genot oplevert; gezocht in proportie en harmonie of in de blik van het subject.",
+    "#zck2"
    ],
    [
     "👁️",
     "Esthetisch objectivisme",
-    "Schoonheid zit in het object: proportie, orde en harmonie (de klassieken)."
+    "Schoonheid zit in het object: proportie, orde en harmonie (de klassieken).",
+    "#i9o6"
    ],
    [
     "💭",
     "Esthetisch subjectivisme",
-    "Schoonheid zit in het subject: “over smaak valt niet te twisten”."
+    "Schoonheid zit in het subject: “over smaak valt niet te twisten”.",
+    "#wbfb"
    ],
    [
     "⚖️",
     "Smaakoordeel (Kant)",
-    "Belangeloos genot en zonder begrip, maar met aanspraak op universele geldigheid."
+    "Belangeloos genot en zonder begrip, maar met aanspraak op universele geldigheid.",
+    "#uzxc"
    ],
    [
     "🪞",
     "Mímesis",
-    "Kunst als imitatie van de werkelijkheid (Plato, Aristoteles)."
+    "Kunst als imitatie van de werkelijkheid (Plato, Aristoteles).",
+    "#a94i"
    ],
    [
     "❤️",
     "Expressie",
-    "Kunst communiceert en drukt emoties en stemmingen uit."
+    "Kunst communiceert en drukt emoties en stemmingen uit.",
+    "#yljg"
    ],
    [
     "🔷",
     "Formalisme",
-    "Waar het om gaat is de vorm: “kunst om de kunst”."
+    "Waar het om gaat is de vorm: “kunst om de kunst”.",
+    "#vyci"
    ],
    [
     "🏛️",
     "Institutionele theorie",
-    "Kunst is wat de “kunstwereld” (musea, critici) als zodanig erkent."
+    "Kunst is wat de “kunstwereld” (musea, critici) als zodanig erkent.",
+    "#wt0l"
    ],
    [
     "🖼️",
     "Functies van kunst",
-    "Esthetisch, cognitief, sociaal en kritisch."
+    "Esthetisch, cognitief, sociaal en kritisch.",
+    "#gjli"
    ]
   ]
  },
@@ -1081,52 +1265,62 @@ const DECKS = {
    [
     "🧩",
     "Argument",
-    "Verzameling uitspraken waarin sommige (de premissen) worden aangevoerd als redenen om een andere (de conclusie) te aanvaarden."
+    "Verzameling uitspraken waarin sommige (de premissen) worden aangevoerd als redenen om een andere (de conclusie) te aanvaarden.",
+    "#aabf"
    ],
    [
     "⬇️",
     "Deductie",
-    "Redenering waarbij, als de premissen waar zijn, de conclusie dat ook moet zijn: ze gaat van het algemene naar het bijzondere."
+    "Redenering waarbij, als de premissen waar zijn, de conclusie dat ook moet zijn: ze gaat van het algemene naar het bijzondere.",
+    "#5qt7"
    ],
    [
     "⬆️",
     "Inductie",
-    "Redenering die generaliseert op basis van waargenomen gevallen: de conclusie is waarschijnlijk, nooit zeker."
+    "Redenering die generaliseert op basis van waargenomen gevallen: de conclusie is waarschijnlijk, nooit zeker.",
+    "#jbbr"
    ],
    [
     "🔎",
     "Abductie",
-    "Redenering naar de beste verklaring: uit bepaalde feiten wordt de hypothese afgeleid die ze het best verklaart."
+    "Redenering naar de beste verklaring: uit bepaalde feiten wordt de hypothese afgeleid die ze het best verklaart.",
+    "#xh03"
    ],
    [
     "🧱",
     "Deugdelijk argument",
-    "Geldig argument en bovendien met ware premissen: de enige manier om te garanderen dat de conclusie waar is."
+    "Geldig argument en bovendien met ware premissen: de enige manier om te garanderen dat de conclusie waar is.",
+    "#c0t5"
    ],
    [
     "⚠️",
     "Drogreden",
-    "Onjuiste redenering die correct lijkt en daardoor kan overtuigen."
+    "Onjuiste redenering die correct lijkt en daardoor kan overtuigen.",
+    "#fmp6"
    ],
    [
     "🗣️",
     "Ad hominem",
-    "Drogreden die de persoon aanvalt die argumenteert in plaats van diens argument."
+    "Drogreden die de persoon aanvalt die argumenteert in plaats van diens argument.",
+    "#6h1l"
    ],
    [
     "🥊",
     "Stroman",
-    "Drogreden die het standpunt van de ander vervormt om het gemakkelijker te kunnen weerleggen."
+    "Drogreden die het standpunt van de ander vervormt om het gemakkelijker te kunnen weerleggen.",
+    "#36eh"
    ],
    [
     "🎢",
     "Hellend vlak",
-    "Drogreden die er zonder bewijs van uitgaat dat een eerste stap zal leiden tot een reeks rampzalige gevolgen."
+    "Drogreden die er zonder bewijs van uitgaat dat een eerste stap zal leiden tot een reeks rampzalige gevolgen.",
+    "#zwnl"
    ],
    [
     "🔁",
     "Cirkelredenering",
-    "Drogreden waarbij de conclusie al in de premissen wordt verondersteld: wat bewezen moest worden, wordt als bewezen aangenomen."
+    "Drogreden waarbij de conclusie al in de premissen wordt verondersteld: wat bewezen moest worden, wordt als bewezen aangenomen.",
+    "#vdok"
    ]
   ]
  },
@@ -1137,52 +1331,62 @@ const DECKS = {
    [
     "🧠",
     "Moreel intellectualisme",
-    "Socrates: wie weet wat het goede is, doet het; het kwaad komt voort uit onwetendheid."
+    "Socrates: wie weet wat het goede is, doet het; het kwaad komt voort uit onwetendheid.",
+    "#2aei"
    ],
    [
     "🌍",
     "Moreel relativisme",
-    "Sofisten: wat goed en rechtvaardig is, hangt af van elke persoon of elke samenleving; er zijn geen normen die voor iedereen gelden."
+    "Sofisten: wat goed en rechtvaardig is, hangt af van elke persoon of elke samenleving; er zijn geen normen die voor iedereen gelden.",
+    "#319h"
    ],
    [
     "🤝",
     "Moreel universalisme",
-    "Er zijn morele principes die gelden voor ieder mens, ongeacht zijn of haar cultuur."
+    "Er zijn morele principes die gelden voor ieder mens, ongeacht zijn of haar cultuur.",
+    "#jnol"
    ],
    [
     "❓",
     "Hypothetische imperatief",
-    "Kant: een gebod dat aan een doel is gebonden (“als je wilt slagen, studeer”); het verplicht niet wie dat doel niet wil."
+    "Kant: een gebod dat aan een doel is gebonden (“als je wilt slagen, studeer”); het verplicht niet wie dat doel niet wil.",
+    "#29bj"
    ],
    [
     "📏",
     "Categorische imperatief",
-    "Kant: een onvoorwaardelijk gebod. “Handel alleen volgens de maxime waarvan je kunt willen dat die een algemene wet wordt.”"
+    "Kant: een onvoorwaardelijk gebod. “Handel alleen volgens de maxime waarvan je kunt willen dat die een algemene wet wordt.”",
+    "#fzwd"
    ],
    [
     "🫶",
     "Zorgethiek",
-    "Gilligan: de moraal komt ook voort uit relaties, verantwoordelijkheid en aandacht voor wie kwetsbaar is, niet alleen uit abstracte normen."
+    "Gilligan: de moraal komt ook voort uit relaties, verantwoordelijkheid en aandacht voor wie kwetsbaar is, niet alleen uit abstracte normen.",
+    "#dmj3"
    ],
    [
     "💬",
     "Discoursethiek",
-    "Habermas en Cortina: een norm is rechtvaardig als alle betrokkenen haar na een vrije dialoog zouden kunnen aanvaarden."
+    "Habermas en Cortina: een norm is rechtvaardig als alle betrokkenen haar na een vrije dialoog zouden kunnen aanvaarden.",
+    "#l8am"
    ],
    [
     "🏛️",
     "Stoïcisme",
-    "Epictetus en Seneca: onderscheid maken tussen wat van ons afhangt en wat niet, en leven volgens de rede."
+    "Epictetus en Seneca: onderscheid maken tussen wat van ons afhangt en wat niet, en leven volgens de rede.",
+    "#dlps"
    ],
    [
     "🧭",
     "Praktische wijsheid",
-    "Aristoteles: de φρόνησις (phrónesis), de praktische wijsheid die het mogelijk maakt de deugd op elke concrete situatie toe te passen."
+    "Aristoteles: de φρόνησις (phrónesis), de praktische wijsheid die het mogelijk maakt de deugd op elke concrete situatie toe te passen.",
+    "#1d5s"
    ],
    [
     "⚖️",
     "Moreel dilemma",
-    "Situatie waarin twee plichten of waarden botsen en niet beide tegelijk kunnen worden nagekomen."
+    "Situatie waarin twee plichten of waarden botsen en niet beide tegelijk kunnen worden nagekomen.",
+    "#1va8"
    ]
   ]
  },
@@ -1193,52 +1397,62 @@ const DECKS = {
    [
     "💪",
     "Macht",
-    "Vermogen om het gedrag van anderen te beïnvloeden, zelfs tegen hun wil."
+    "Vermogen om het gedrag van anderen te beïnvloeden, zelfs tegen hun wil.",
+    "#6w57"
    ],
    [
     "🎖️",
     "Gezag",
-    "Macht die als legitiem wordt aanvaard: men gehoorzaamt omdat men haar erkent, niet alleen vanwege dwang."
+    "Macht die als legitiem wordt aanvaard: men gehoorzaamt omdat men haar erkent, niet alleen vanwege dwang.",
+    "#3ngs"
    ],
    [
     "✅",
     "Legitimiteit",
-    "Weber: macht wordt aanvaard op grond van traditie, het charisma van een leider of rationele wetten."
+    "Weber: macht wordt aanvaard op grond van traditie, het charisma van een leider of rationele wetten.",
+    "#jwvw"
    ],
    [
     "👑",
     "Soevereiniteit",
-    "Hoogste macht van een staat, zonder iets daarboven; in een democratie berust die bij het volk."
+    "Hoogste macht van een staat, zonder iets daarboven; in een democratie berust die bij het volk.",
+    "#5qvl"
    ],
    [
     "🪪",
     "Burgerschap",
-    "De status van iemand die tot een politieke gemeenschap behoort, met rechten en plichten en de mogelijkheid om daaraan deel te nemen."
+    "De status van iemand die tot een politieke gemeenschap behoort, met rechten en plichten en de mogelijkheid om daaraan deel te nemen.",
+    "#db0o"
    ],
    [
     "🏗️",
     "Scheiding der machten",
-    "Montesquieu: de wetgevende, de uitvoerende en de rechterlijke macht scheiden, zodat de macht de macht afremt."
+    "Montesquieu: de wetgevende, de uitvoerende en de rechterlijke macht scheiden, zodat de macht de macht afremt.",
+    "#jfq9"
    ],
    [
     "🗽",
     "Politiek liberalisme",
-    "Stroming die individuele vrijheid vooropstelt en de macht van de staat beperkt om haar te beschermen."
+    "Stroming die individuele vrijheid vooropstelt en de macht van de staat beperkt om haar te beschermen.",
+    "#yo8x"
    ],
    [
     "🔨",
     "Socialisme",
-    "Stroming die gelijkheid vooropstelt en ervoor pleit dat de samenleving de economie controleert om ongelijkheden te verminderen."
+    "Stroming die gelijkheid vooropstelt en ervoor pleit dat de samenleving de economie controleert om ongelijkheden te verminderen.",
+    "#u5ka"
    ],
    [
     "🏴",
     "Anarchisme",
-    "Stroming die de staat als niet legitiem beschouwt en een samenleving voorstelt die zonder dwingende macht is georganiseerd."
+    "Stroming die de staat als niet legitiem beschouwt en een samenleving voorstelt die zonder dwingende macht is georganiseerd.",
+    "#cj7f"
    ],
    [
     "✋",
     "Burgerlijke ongehoorzaamheid",
-    "Thoreau: een onrechtvaardige wet openlijk en vreedzaam overtreden, de straf aanvaarden, om die te veranderen."
+    "Thoreau: een onrechtvaardige wet openlijk en vreedzaam overtreden, de straf aanvaarden, om die te veranderen.",
+    "#qu67"
    ]
   ]
  },
@@ -1249,52 +1463,62 @@ const DECKS = {
    [
     "🎭",
     "Catharsis",
-    "Aristoteles: de zuivering van de emoties (medelijden en vrees) die de tragedie bij de toeschouwer teweegbrengt."
+    "Aristoteles: de zuivering van de emoties (medelijden en vrees) die de tragedie bij de toeschouwer teweegbrengt.",
+    "#x52h"
    ],
    [
     "🏔️",
     "Het sublieme",
-    "Burke en Kant: de emotie tegenover het immense of het verschrikkelijke (een storm, de zee), die ons overstijgt en tegelijk aantrekt."
+    "Burke en Kant: de emotie tegenover het immense of het verschrikkelijke (een storm, de zee), die ons overstijgt en tegelijk aantrekt.",
+    "#3ftj"
    ],
    [
     "✨",
     "Genie",
-    "Kant: het talent dat de regel aan de kunst geeft; het schept originele werken die als model dienen en niet met een recept te leren zijn."
+    "Kant: het talent dat de regel aan de kunst geeft; het schept originele werken die als model dienen en niet met een recept te leren zijn.",
+    "#sush"
    ],
    [
     "🎨",
     "Smaak",
-    "Het vermogen om het schone te beoordelen; Hume zocht een “standaard van de smaak” die door oefening en vergelijking wordt gevormd."
+    "Het vermogen om het schone te beoordelen; Hume zocht een “standaard van de smaak” die door oefening en vergelijking wordt gevormd.",
+    "#jplf"
    ],
    [
     "🖨️",
     "Technische reproduceerbaarheid",
-    "Benjamin: fotografie en film maken het mogelijk het werk eindeloos te kopiëren, en het werk verliest zijn “aura” van uniek stuk."
+    "Benjamin: fotografie en film maken het mogelijk het werk eindeloos te kopiëren, en het werk verliest zijn “aura” van uniek stuk.",
+    "#g2pw"
    ],
    [
     "🏭",
     "Cultuurindustrie",
-    "Adorno en Horkheimer: de in serie geproduceerde cultuur als koopwaar, die vermaakt maar niet uitnodigt tot nadenken."
+    "Adorno en Horkheimer: de in serie geproduceerde cultuur als koopwaar, die vermaakt maar niet uitnodigt tot nadenken.",
+    "#o330"
    ],
    [
     "🚀",
     "Avant-gardes",
-    "Stromingen uit het begin van de 20e eeuw (kubisme, dadaïsme, surrealisme) die met de artistieke traditie breken."
+    "Stromingen uit het begin van de 20e eeuw (kubisme, dadaïsme, surrealisme) die met de artistieke traditie breken.",
+    "#ilj6"
    ],
    [
     "🚽",
     "Ready-made",
-    "Duchamp: een alledaags voorwerp dat de kunstenaar kiest en als kunstwerk tentoonstelt, zoals de Fontein (1917)."
+    "Duchamp: een alledaags voorwerp dat de kunstenaar kiest en als kunstwerk tentoonstelt, zoals de Fontein (1917).",
+    "#ehly"
    ],
    [
     "💡",
     "Conceptuele kunst",
-    "Kunst waarbij het om het idee gaat, meer dan om het object of de technische vaardigheid."
+    "Kunst waarbij het om het idee gaat, meer dan om het object of de technische vaardigheid.",
+    "#dbzl"
    ],
    [
     "🍬",
     "Kitsch",
-    "Dat wat het artistieke op een overladen of sentimentele manier imiteert, om te behagen zonder iets te eisen."
+    "Dat wat het artistieke op een overladen of sentimentele manier imiteert, om te behagen zonder iets te eisen.",
+    "#lenj"
    ]
   ]
  },
@@ -1305,52 +1529,62 @@ const DECKS = {
    [
     "¬",
     "Negatie (NOT)",
-    "Keert de waarheidswaarde om: ¬W = O, ¬O = W. Logische poort NOT."
+    "Keert de waarheidswaarde om: ¬W = O, ¬O = W. Logische poort NOT.",
+    "#oo55"
    ],
    [
     "∧",
     "Conjunctie (AND)",
-    "“en”: alleen waar als beide delen waar zijn. Poort AND."
+    "“en”: alleen waar als beide delen waar zijn. Poort AND.",
+    "#mmax"
    ],
    [
     "∨",
     "Disjunctie (OR)",
-    "“of” (inclusief): waar als ten minste één deel waar is. Poort OR."
+    "“of” (inclusief): waar als ten minste één deel waar is. Poort OR.",
+    "#6ijc"
    ],
    [
     "→",
     "Conditioneel",
-    "“als… dan”: alleen onwaar als het antecedent waar is en het consequent onwaar."
+    "“als… dan”: alleen onwaar als het antecedent waar is en het consequent onwaar.",
+    "#5w5s"
    ],
    [
     "↔",
     "Biconditioneel",
-    "“dan en slechts dan als”: waar wanneer beide delen dezelfde waarheidswaarde hebben."
+    "“dan en slechts dan als”: waar wanneer beide delen dezelfde waarheidswaarde hebben.",
+    "#uw0v"
    ],
    [
     "📊",
     "Waarheidstabel",
-    "Geeft de waarheidswaarde van een formule weer voor elke combinatie van de delen."
+    "Geeft de waarheidswaarde van een formule weer voor elke combinatie van de delen.",
+    "#p980"
    ],
    [
     "✅",
     "Geldig argument",
-    "Er is geen rij met ware premissen en een onware conclusie."
+    "Er is geen rij met ware premissen en een onware conclusie.",
+    "#yd1i"
    ],
    [
     "🧮",
     "Tautologie",
-    "Formule die waar is in alle rijen van haar waarheidstabel."
+    "Formule die waar is in alle rijen van haar waarheidstabel.",
+    "#alqk"
    ],
    [
     "🔢",
     "Booleaanse algebra",
-    "Boole (1854): logica als algebra met 1 (waar) en 0 (onwaar)."
+    "Boole (1854): logica als algebra met 1 (waar) en 0 (onwaar).",
+    "#r2bh"
    ],
    [
     "🔌",
     "Logische poorten",
-    "Shannon (1938): schakelingen die AND, OR en NOT uitvoeren. De basis van de computer."
+    "Shannon (1938): schakelingen die AND, OR en NOT uitvoeren. De basis van de computer.",
+    "#6fhd"
    ]
   ]
  },
@@ -1361,52 +1595,62 @@ const DECKS = {
    [
     "🏛️",
     "Het politieke dier",
-    "Aristoteles: de mens is een zoon politikón; we leven en worden mens in de polis (de gemeenschap)."
+    "Aristoteles: de mens is een zoon politikón; we leven en worden mens in de polis (de gemeenschap).",
+    "#no4n"
    ],
    [
     "📜",
     "Het maatschappelijk verdrag",
-    "Voor de modernen is de staat niet natuurlijk, maar een pact om uit de “natuurtoestand” te komen."
+    "Voor de modernen is de staat niet natuurlijk, maar een pact om uit de “natuurtoestand” te komen.",
+    "#tk23"
    ],
    [
     "🐉",
     "Hobbes en de Leviathan",
-    "Bij de “oorlog van allen tegen allen” dragen we de macht over aan een absolute soeverein die vrede brengt."
+    "Bij de “oorlog van allen tegen allen” dragen we de macht over aan een absolute soeverein die vrede brengt.",
+    "#loic"
    ],
    [
     "⚖️",
     "Locke en de liberale staat",
-    "Beperkt pact: natuurlijke rechten (leven, vrijheid, eigendom), scheiding der machten en recht op opstand."
+    "Beperkt pact: natuurlijke rechten (leven, vrijheid, eigendom), scheiding der machten en recht op opstand.",
+    "#y63i"
    ],
    [
     "🙋",
     "Rousseau en de algemene wil",
-    "Het volk bestuurt zichzelf door de algemene wil: volkssoevereiniteit, de wortel van de democratie."
+    "Het volk bestuurt zichzelf door de algemene wil: volkssoevereiniteit, de wortel van de democratie.",
+    "#wky5"
    ],
    [
     "🎯",
     "Rechtvaardigheid (Rawls)",
-    "De “sluier van onwetendheid”: de regels kiezen zonder te weten welke plaats je zult innemen; alleen zo zijn ze rechtvaardig voor iedereen."
+    "De “sluier van onwetendheid”: de regels kiezen zonder te weten welke plaats je zult innemen; alleen zo zijn ze rechtvaardig voor iedereen.",
+    "#bfa4"
    ],
    [
     "👑",
     "Regeringsvormen",
-    "Naargelang wie regeert: één (monarchie), weinigen (aristocratie) of velen (democratie), elk met zijn ontaarding."
+    "Naargelang wie regeert: één (monarchie), weinigen (aristocratie) of velen (democratie), elk met zijn ontaarding.",
+    "#pzm5"
    ],
    [
     "🗳️",
     "De democratie",
-    "Volkssoevereiniteit, vrijheden, gelijkheid voor de wet en scheiding der machten; haar vijanden: nepnieuws en ongelijkheid."
+    "Volkssoevereiniteit, vrijheden, gelijkheid voor de wet en scheiding der machten; haar vijanden: nepnieuws en ongelijkheid.",
+    "#92wm"
    ],
    [
     "🕊️",
     "Mensenrechten",
-    "Minimumeisen van elke persoon (Verklaring van 1948): een grens die geen enkele macht mag overschrijden."
+    "Minimumeisen van elke persoon (Verklaring van 1948): een grens die geen enkele macht mag overschrijden.",
+    "#ynn9"
    ],
    [
     "🛡️",
     "Rechtsstaat",
-    "Ook de regering is onderworpen aan de wet; tegenover haar heft het totalitarisme (Arendt) de vrijheid op."
+    "Ook de regering is onderworpen aan de wet; tegenover haar heft het totalitarisme (Arendt) de vrijheid op.",
+    "#a4w0"
    ]
   ]
  },
@@ -1417,52 +1661,62 @@ const DECKS = {
    [
     "🌅",
     "Van mythe naar logos",
-    "De overgang van de wereld verklaren met goden (mythe) naar het zoeken van de oorzaken met de rede (logos): de filosofie ontstaat."
+    "De overgang van de wereld verklaren met goden (mythe) naar het zoeken van de oorzaken met de rede (logos): de filosofie ontstaat.",
+    "#ny76"
    ],
    [
     "💧",
     "De arché",
-    "De eerste filosofen zoeken de arché: het oerprincipe of de eerste werkelijkheid waaruit alles voortkomt."
+    "De eerste filosofen zoeken de arché: het oerprincipe of de eerste werkelijkheid waaruit alles voortkomt.",
+    "#levb"
    ],
    [
     "🌊",
     "Thales van Milete",
-    "Water is het principe van alles. De eerste filosoof: hij zoekt een natuurlijke, geen goddelijke oorzaak."
+    "Water is het principe van alles. De eerste filosoof: hij zoekt een natuurlijke, geen goddelijke oorzaak.",
+    "#mrt3"
    ],
    [
     "♾️",
     "Anaximander",
-    "De arché is het ápeiron: het onbepaalde en onbegrensde, waaruit de dingen ontstaan en waarnaar ze terugkeren."
+    "De arché is het ápeiron: het onbepaalde en onbegrensde, waaruit de dingen ontstaan en waarnaar ze terugkeren.",
+    "#durt"
    ],
    [
     "🌬️",
     "Anaximenes",
-    "Lucht is het principe: door condensatie en verdunning ontstaan alle dingen."
+    "Lucht is het principe: door condensatie en verdunning ontstaan alle dingen.",
+    "#dbee"
    ],
    [
     "🎭",
     "Xenophanes van Colophon",
-    "Hij bekritiseert de antropomorfe goden: “als paarden goden hadden, zouden het paarden zijn”. Op weg naar één god."
+    "Hij bekritiseert de antropomorfe goden: “als paarden goden hadden, zouden het paarden zijn”. Op weg naar één god.",
+    "#bdol"
    ],
    [
     "🔢",
     "Pythagoras van Samos",
-    "Het getal is de sleutel tot de werkelijkheid: alles is geordend volgens wiskundige verhoudingen."
+    "Het getal is de sleutel tot de werkelijkheid: alles is geordend volgens wiskundige verhoudingen.",
+    "#lvuj"
    ],
    [
     "🟢",
     "Parmenides van Elea",
-    "Het zijn is, het niet-zijn is niet: de werkelijkheid is één, eeuwig en onbeweeglijk; verandering is een illusie van de zintuigen."
+    "Het zijn is, het niet-zijn is niet: de werkelijkheid is één, eeuwig en onbeweeglijk; verandering is een illusie van de zintuigen.",
+    "#nsjv"
    ],
    [
     "🔥",
     "Heraclitus van Efeze",
-    "Alles stroomt (panta rhei): permanente verandering beheerst door de logos. “Je baadt nooit twee keer in dezelfde rivier.”"
+    "Alles stroomt (panta rhei): permanente verandering beheerst door de logos. “Je baadt nooit twee keer in dezelfde rivier.”",
+    "#0as5"
    ],
    [
     "🔬",
     "De “fysici”",
-    "Ze worden fysici genoemd omdat ze de physis (de natuur) bestuderen, op zoek naar het oerprincipe en de ordening ervan."
+    "Ze worden fysici genoemd omdat ze de physis (de natuur) bestuderen, op zoek naar het oerprincipe en de ordening ervan.",
+    "#tskt"
    ]
   ]
  },
@@ -1473,47 +1727,56 @@ const DECKS = {
    [
     "🎯",
     "De hellenistische vraag",
-    "Na Alexander, in een instabiele wereld, zoekt de filosofie vooral hoe ze geluk en sereniteit kan bereiken."
+    "Na Alexander, in een instabiele wereld, zoekt de filosofie vooral hoe ze geluk en sereniteit kan bereiken.",
+    "#41ld"
    ],
    [
     "🌿",
     "Epicuristen",
-    "Epicurus: geluk is het serene genot en de afwezigheid van pijn en onrust (ataraxia); alleen de natuurlijke en noodzakelijke verlangens bevredigen."
+    "Epicurus: geluk is het serene genot en de afwezigheid van pijn en onrust (ataraxia); alleen de natuurlijke en noodzakelijke verlangens bevredigen.",
+    "#p559"
    ],
    [
     "💊",
     "Het tetrafarmakon",
-    "Het “viervoudige geneesmiddel” van Epicurus: vrees de goden niet en de dood niet; het genot is gemakkelijk te bereiken en de pijn is draaglijk."
+    "Het “viervoudige geneesmiddel” van Epicurus: vrees de goden niet en de dood niet; het genot is gemakkelijk te bereiken en de pijn is draaglijk.",
+    "#k35d"
    ],
    [
     "🏛️",
     "Stoïcijnen",
-    "Zeno, Seneca: leven volgens de natuur en de rede; met sereniteit aanvaarden wat niet van ons afhangt (apatheia)."
+    "Zeno, Seneca: leven volgens de natuur en de rede; met sereniteit aanvaarden wat niet van ons afhangt (apatheia).",
+    "#2kyy"
    ],
    [
     "🪵",
     "Cynici",
-    "Diogenes: geluk is autarkie (zelfvoorzienend zijn), levend volgens de natuur en met minachting voor luxe en conventies."
+    "Diogenes: geluk is autarkie (zelfvoorzienend zijn), levend volgens de natuur en met minachting voor luxe en conventies.",
+    "#ldyr"
    ],
    [
     "❓",
     "Sceptici",
-    "Pyrrho: omdat we nergens zeker van kunnen zijn, moeten we ons oordeel opschorten (epochè); zo bereiken we de rust."
+    "Pyrrho: omdat we nergens zeker van kunnen zijn, moeten we ons oordeel opschorten (epochè); zo bereiken we de rust.",
+    "#itxn"
    ],
    [
     "😌",
     "Ataraxia",
-    "Het gemeenschappelijke doel: de afwezigheid van onrust, de sereniteit van de ziel. Elke school stelt een andere weg voor."
+    "Het gemeenschappelijke doel: de afwezigheid van onrust, de sereniteit van de ziel. Elke school stelt een andere weg voor.",
+    "#q3ao"
    ],
    [
     "🌍",
     "Kosmopolitisme",
-    "Men is niet langer alleen burger van een polis: de wijze voelt zich “wereldburger” (vooral stoïcijnen en cynici)."
+    "Men is niet langer alleen burger van een polis: de wijze voelt zich “wereldburger” (vooral stoïcijnen en cynici).",
+    "#0ibe"
    ],
    [
     "⚖️",
     "Wat van mij afhangt",
-    "Stoïcisme: onderscheid maken tussen wat in mijn macht ligt (mijn oordelen en daden) en wat niet, om niet te lijden onder wat ik niet kan veranderen."
+    "Stoïcisme: onderscheid maken tussen wat in mijn macht ligt (mijn oordelen en daden) en wat niet, om niet te lijden onder wat ik niet kan veranderen.",
+    "#yrvv"
    ]
   ]
  }
