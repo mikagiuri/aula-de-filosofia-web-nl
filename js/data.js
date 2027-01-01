@@ -2904,10 +2904,10 @@ const QUIZZES = {
    {
     "q": "Wat zegt het idee dat we “natuur en cultuur” zijn?",
     "o": [
-     "Dat alleen de genen ons bepalen.",
-     "Dat alleen de omgeving ons bepaalt.",
-     "Dat het biologische en het aangeleerde met elkaar verweven zijn en ons allebei vormen.",
-     "Dat cultuur geen invloed heeft op de mens."
+     "Dat alleen de genen ons bepalen, waar we ook wonen.",
+     "Dat alleen de omgeving waarin we opgroeien ons bepaalt.",
+     "Dat het biologische en het aangeleerde in ons verweven zijn.",
+     "Dat de cultuur de mens niet beïnvloedt, maar alleen versiert."
     ],
     "a": 2,
     "fb": "Noch “alleen genen” noch “alleen omgeving”: natuur en cultuur zijn met elkaar verweven."
@@ -2915,10 +2915,10 @@ const QUIZZES = {
    {
     "q": "“Mensen stammen af van de aap.” Is dat juist?",
     "o": [
-     "Ja, we stammen rechtstreeks af van de huidige chimpansee.",
-     "Nee: mensen en chimpansees delen een gemeenschappelijke voorouder waaruit we allebei zijn geëvolueerd.",
-     "Ja, maar alleen in Europa.",
-     "Nee, omdat soorten niet veranderen."
+     "Ja: we stammen af van de huidige chimpansee, die niet meer veranderde.",
+     "Nee: mensen en chimpansees hebben een gemeenschappelijke voorouder.",
+     "Ja, maar alleen de eerste mensen, niet die van vandaag.",
+     "Nee: soorten veranderen niet, ze zijn altijd hetzelfde geweest."
     ],
     "a": 1,
     "fb": "We stammen niet af van de huidige apen; we delen een gemeenschappelijke voorouder met hen."
@@ -2926,10 +2926,10 @@ const QUIZZES = {
    {
     "q": "Wie verklaarde de evolutie door natuurlijke selectie?",
     "o": [
-     "Plato.",
+     "Aristoteles, samen met Plato.",
      "Lamarck alleen.",
      "Darwin, samen met Wallace.",
-     "Descartes."
+     "Descartes, samen met Galileo."
     ],
     "a": 2,
     "fb": "Darwin en Wallace formuleerden de evolutie door natuurlijke selectie."
@@ -2937,10 +2937,10 @@ const QUIZZES = {
    {
     "q": "Het dualisme over de mens stelt dat…",
     "o": [
-     "alleen het lichaam bestaat.",
-     "de mens uit twee werkelijkheden bestaat: lichaam (materieel) en geest of ziel (immaterieel).",
-     "de ziel niet bestaat.",
-     "lichaam en geest hetzelfde zijn als de hersenen."
+     "alleen het lichaam bestaat en de ziel een verzinsel is.",
+     "we twee werkelijkheden zijn: een lichaam en een geest of ziel.",
+     "de ziel de vorm van het lichaam is en ermee sterft.",
+     "lichaam en geest hetzelfde zijn, op twee manieren bekeken."
     ],
     "a": 1,
     "fb": "Dualisme (Plato, Descartes): materieel lichaam + immateriële geest of ziel."
@@ -2948,10 +2948,10 @@ const QUIZZES = {
    {
     "q": "Wat verdedigt het materialistisch monisme?",
     "o": [
-     "Dat er een onsterfelijke ziel bestaat die losstaat van het lichaam.",
+     "Dat er een onsterfelijke ziel is die zonder het lichaam voortleeft.",
      "Dat alleen het lichaam bestaat en de geest een activiteit van de hersenen is.",
-     "Dat de werkelijkheid alleen geestelijk is.",
-     "Dat het lichaam een gevangenis van de ziel is."
+     "Dat de werkelijkheid alleen geestelijk is en het lichaam een schijn.",
+     "Dat het lichaam een gevangenis is waar de ziel uit wil."
     ],
     "a": 1,
     "fb": "Voor het materialistisch monisme bestaat alleen het lichaam: de geest is hersenactiviteit."
@@ -2959,10 +2959,10 @@ const QUIZZES = {
    {
     "q": "Wat is etnocentrisme?",
     "o": [
-     "Elke cultuur in haar context begrijpen.",
-     "Andere culturen beoordelen vanuit de eigen cultuur, alsof die de enige geldige is.",
-     "De eigen cultuur verwerpen.",
-     "De menselijke evolutie bestuderen."
+     "Elke cultuur in haar context begrijpen, zonder haar te beoordelen.",
+     "Andere culturen beoordelen met de maatstaf van de eigen cultuur.",
+     "De eigen cultuur afwijzen omdat je haar minderwaardig vindt.",
+     "Bestuderen hoe een etnische groep in de loop van de tijd is veranderd."
     ],
     "a": 1,
     "fb": "Etnocentrisme: de eigen cultuur als maatstaf nemen voor alle andere."
@@ -2970,10 +2970,10 @@ const QUIZZES = {
    {
     "q": "Het cultuurrelativisme stelt voor…",
     "o": [
-     "culturen rangschikken van beter naar slechter.",
-     "elke cultuur begrijpen in haar context, zonder haar als superieur of inferieur te beschouwen.",
-     "een universele cultuur opleggen.",
-     "ontkennen dat culturen bestaan."
+     "de culturen van beter naar slechter te ordenen, volgens hun techniek.",
+     "elke cultuur in haar context te begrijpen, zonder rangorde.",
+     "één universele cultuur over alle volken te verspreiden.",
+     "te ontkennen dat er verschillen tussen culturen zijn."
     ],
     "a": 1,
     "fb": "Cultuurrelativisme: elke cultuur begrijpen in haar context (hoewel het de grens stelt van “is alles toegestaan?”)."
@@ -2981,10 +2981,10 @@ const QUIZZES = {
    {
     "q": "Het “schip van Theseus”, waarvan alle planken worden vervangen, illustreert het probleem van…",
     "o": [
-     "de evolutie van de soorten.",
-     "de persoonlijke identiteit: wat maakt dat ik ondanks de veranderingen “ik” blijf.",
-     "het verschil tussen mythe en logos.",
-     "het bestaan van God."
+     "de evolutie: hoe soorten uit andere soorten ontstaan.",
+     "de identiteit: wat maakt dat ik mezelf blijf als alles verandert.",
+     "het verschil tussen de mythe, die vertelt, en de logos, die redenen geeft.",
+     "het bestaan van God als bouwer van de wereld."
     ],
     "a": 1,
     "fb": "Het is het klassieke probleem van de persoonlijke identiteit door verandering heen."
@@ -2993,12 +2993,144 @@ const QUIZZES = {
     "q": "Wat is het verschil tussen hominisatie en humanisering?",
     "o": [
      "Hominisatie is het biologische proces; humanisering is het culturele proces.",
-     "Ze zijn hetzelfde.",
-     "Humanisering is biologisch.",
-     "Er is geen verschil."
+     "Geen: het zijn twee namen voor hetzelfde biologische proces.",
+     "Hominisatie is het culturele proces; humanisering is het biologische proces.",
+     "Hominisatie overkomt elke persoon; humanisering overkomt de soort."
     ],
     "a": 0,
     "fb": "Hominisatie is biologisch en humanisering is cultureel."
+   },
+   {
+    "q": "Drie mensen leggen uit waar ze vandaan halen wat ze over de mens zeggen. De een: “God heeft het geopenbaard.” De ander: “Dit argument ondersteunt het.” De derde: “Het is door waarneming gecontroleerd.” Welke visies zijn dat, in volgorde?",
+    "o": [
+     "Religieus, wetenschappelijk en filosofisch.",
+     "Religieus, filosofisch en wetenschappelijk.",
+     "Filosofisch, religieus en wetenschappelijk.",
+     "Wetenschappelijk, filosofisch en religieus."
+    ],
+    "a": 1,
+    "fb": "De religieuze visie steunt op het geloof en een openbaring; de filosofische op de rede en argumenten; de wetenschappelijke op waarneming en experiment."
+   },
+   {
+    "q": "Je haalt een onvoldoende en denkt: “Het cijfer hangt niet meer van mij af; hoe ik reageer wel.” Welk idee van de stoïcijnen is dat?",
+    "o": [
+     "De eeuwige terugkeer.",
+     "De goddelijke genade.",
+     "De wil tot macht.",
+     "De innerlijke vrijheid."
+    ],
+    "a": 3,
+    "fb": "Voor de stoïcijnen telt alleen wat van onszelf afhangt: wat we denken en hoe we reageren. Dat kan niemand ons afnemen."
+   },
+   {
+    "q": "Wat verdedigt Luther met de uitdrukking sola fide?",
+    "o": [
+     "Dat het geloof ons redt, niet de goede werken of de Kerk.",
+     "Dat geloof en rede altijd bij dezelfde waarheid uitkomen.",
+     "Dat alleen de Kerk de Bijbel mag lezen en uitleggen.",
+     "Dat de mens zichzelf redt, zonder hulp van God."
+    ],
+    "a": 0,
+    "fb": "Sola fide betekent “alleen het geloof”. Voor Luther staat elke gelovige in zijn eentje voor God en leest hij zelf de Bijbel."
+   },
+   {
+    "q": "Volgens Pico della Mirandola staan wij mensen “in het midden”. Wat bedoelt hij?",
+    "o": [
+     "Dat we in het midden van het heelal leven en alles om ons heen draait.",
+     "Dat je uitersten moet vermijden, zoals Aristoteles leert.",
+     "Dat we kunnen opklimmen naar het goddelijke of afdalen naar het dierlijke.",
+     "Dat we half lichaam en half ziel zijn, in gelijke delen."
+    ],
+    "a": 2,
+    "fb": "Voor Pico worden we niet kant-en-klaar geboren: we kiezen wat we worden. Daarin ziet het humanisme de waardigheid van de mens."
+   },
+   {
+    "q": "Waarom denken we volgens Spinoza dat we vrij kiezen wat we willen?",
+    "o": [
+     "Omdat onze ziel buiten de wetten van de natuur valt.",
+     "Omdat we onze verlangens kennen, maar niet de oorzaken ervan.",
+     "Omdat de plicht vereist dat we aannemen dat we vrij zijn.",
+     "Omdat God ons vrij heeft geschapen om ons later te kunnen oordelen."
+    ],
+    "a": 1,
+    "fb": "Dit is het determinisme van Spinoza: we weten wat we willen, maar niet waarom we het willen, en daarom denken we dat we vrij zijn."
+   },
+   {
+    "q": "Wanneer is iemand vrij, volgens Spinoza?",
+    "o": [
+     "Als hij met de rede de oorzaken begrijpt van wat hij voelt.",
+     "Als hij op elk moment doet waar hij het meest zin in heeft.",
+     "Als hij kiest zonder dat enige oorzaak zijn beslissing beïnvloedt.",
+     "Als hij breekt met de waarden die hij van anderen heeft gekregen."
+    ],
+    "a": 0,
+    "fb": "Wie begrijpt waarom hij voelt wat hij voelt, ondergaat het niet langer en begint zelf te handelen. Voor Spinoza is kiezen zonder oorzaken onmogelijk."
+   },
+   {
+    "q": "Waarom is het positivisme van Comte niet hetzelfde als atheïsme?",
+    "o": [
+     "Omdat het de openbaring aanvaardt waar de wetenschap niet komt.",
+     "Omdat het met experimenten bewijst dat God bestaat.",
+     "Omdat het alleen de samenleving bestudeert, niet de natuur.",
+     "Omdat het de vraag naar God buiten beschouwing laat, zonder die te beantwoorden."
+    ],
+    "a": 3,
+    "fb": "Voor de positivist valt het antwoord op die vraag niet te controleren. De atheïst beantwoordt haar wel: hij zegt dat God niet bestaat."
+   },
+   {
+    "q": "Iemand zegt: “Er zijn altijd rijken en armen geweest; dat is natuurlijk en niet te veranderen.” Hoe zou Marx dit idee noemen?",
+    "o": [
+     "Vervreemding.",
+     "Ideologie.",
+     "Nihilisme.",
+     "Pantheïsme."
+    ],
+    "a": 1,
+    "fb": "De ideologie laat de onderdrukking zien als iets natuurlijks dat niet te veranderen is. Voor Marx komt dat voort uit hoe de samenleving is georganiseerd."
+   },
+   {
+    "q": "Wat betekent het dat het ik volgens Freud geen baas in eigen huis is?",
+    "o": [
+     "Dat de samenleving voor ons beslist waar en hoe we leven.",
+     "Dat het lichaam een machine is die de geest niet kan bewegen.",
+     "Dat we worden gedreven door verlangens die we niet opmerken.",
+     "Dat God onze gedachten beter kent dan wijzelf."
+    ],
+    "a": 2,
+    "fb": "Voor Freud is het grootste deel van de geest het onbewuste. Het bewustzijn en de rede zijn niet meer het middelpunt, zoals bij Descartes."
+   },
+   {
+    "q": "Freud noemt de religie een “illusie”. Wat bedoelt hij met dat woord?",
+    "o": [
+     "Dat het een vergissing is die de wetenschap al heeft weerlegd.",
+     "Dat de machtigen haar hebben bedacht om beter te heersen.",
+     "Dat het een droom is die bij alle volken terugkomt.",
+     "Dat ze voortkomt uit het verlangen om ons beschermd te voelen."
+    ],
+    "a": 3,
+    "fb": "Een illusie is niet hetzelfde als een vergissing: het woord zegt waar de overtuiging vandaan komt, niet of ze onwaar is."
+   },
+   {
+    "q": "Wat klopt er niet aan de zin “de soort muteerde omdat ze dat nodig had”?",
+    "o": [
+     "Mutaties gebeuren bij toeval, niet uit noodzaak.",
+     "Soorten veranderen niet: ze zijn altijd hetzelfde geweest.",
+     "Mutaties zijn altijd schadelijk, ze helpen nooit.",
+     "Eigenschappen erf je niet: je krijgt ze door gebruik."
+    ],
+    "a": 0,
+    "fb": "De mutatie is toeval. Wat geen toeval is, is de natuurlijke selectie: veranderingen die helpen om te leven en nakomelingen te krijgen, verspreiden zich meer."
+   },
+   {
+    "q": "“In de natuur wint de sterkste; daarom is het rechtvaardig dat de sterkste de baas is.” Welke fout zit hierin?",
+    "o": [
+     "Het verwart wat je erft met wat je leert.",
+     "Het beoordeelt andere culturen vanuit de eigen cultuur.",
+     "Het gaat van wat is over naar wat moet zijn.",
+     "Het gaat ervan uit dat dieren net als wij kunnen beslissen."
+    ],
+    "a": 2,
+    "fb": "Dat iets natuurlijk is, is niet genoeg om het goed te noemen. Dat heet meestal de naturalistische drogreden, en het sociaal darwinisme begaat die fout."
    }
   ]
  },
@@ -3009,10 +3141,10 @@ const QUIZZES = {
    {
     "q": "Het rationalisme stelt dat de voornaamste bron van kennis is…",
     "o": [
-     "de zintuiglijke ervaring.",
-     "de rede, en er zijn zelfs aangeboren ideeën.",
-     "de traditie.",
-     "de religieuze openbaring."
+     "de ervaring die de zintuigen ons geven.",
+     "de rede, die bovendien aangeboren ideeën heeft.",
+     "de traditie die we van de ouderen krijgen.",
+     "de openbaring die in de heilige teksten staat."
     ],
     "a": 1,
     "fb": "Rationalisme (Descartes): de rede is de voornaamste bron en er bestaan aangeboren ideeën."
@@ -3021,9 +3153,9 @@ const QUIZZES = {
     "q": "Volgens het empirisme is de geest bij de geboorte…",
     "o": [
      "een “tabula rasa” die de ervaring geleidelijk vult.",
-     "een opslagplaats van aangeboren ideeën.",
-     "niet in staat om iets te kennen.",
-     "identiek aan die van dieren."
+     "een voorraad aangeboren ideeën die je je langzaam moet herinneren.",
+     "niet in staat iets te kennen totdat zij leert redeneren.",
+     "gelijk aan die van dieren, die alleen instincten hebben."
     ],
     "a": 0,
     "fb": "Empirisme (Locke, Hume): tabula rasa; alle kennis komt voort uit de ervaring."
@@ -3031,10 +3163,10 @@ const QUIZZES = {
    {
     "q": "Wat stelde Kant (kriticisme) voor tegenover het rationalisme en het empirisme?",
     "o": [
-     "Beide volledig verwerpen.",
-     "Dat alleen de ervaring geldt.",
-     "Een synthese: we kennen door de gegevens van de ervaring en de structuren van de rede.",
-     "Dat alleen de zuivere rede geldt."
+     "Beide volledig verwerpen en terugkeren naar het geloof.",
+     "Dat alleen de ervaring telt: de rede voegt niets van zichzelf toe.",
+     "Een synthese: de ervaring geeft de gegevens en de rede ordent ze.",
+     "Dat alleen de zuivere rede telt, omdat de zintuigen ons altijd bedriegen."
     ],
     "a": 2,
     "fb": "Kant: de materie van de kennis komt uit de ervaring; de vorm wordt door het subject gegeven."
@@ -3042,10 +3174,10 @@ const QUIZZES = {
    {
     "q": "Wat zijn “aangeboren ideeën”?",
     "o": [
-     "Op school aangeleerde ideeën.",
-     "Ideeën die de rede vanaf de geboorte zou bezitten; het empirisme ontkent ze.",
-     "Altijd onware ideeën.",
-     "Ideeën die van de zintuigen komen."
+     "Ideeën die je in de eerste schooljaren leert.",
+     "Ideeën die de rede al bij de geboorte zou hebben.",
+     "Onjuiste ideeën die de ervaring uiteindelijk verbetert.",
+     "Ideeën die via de zintuigen bij ons komen."
     ],
     "a": 1,
     "fb": "Aangeboren ideeën: verdedigd door het rationalisme, ontkend door het empirisme."
@@ -3053,10 +3185,10 @@ const QUIZZES = {
    {
     "q": "Wat kenmerkt de “post-truth”?",
     "o": [
-     "Dat feiten zwaarder wegen dan emoties.",
-     "Dat emoties en persoonlijke overtuigingen zwaarder wegen dan feiten bij het vormen van een mening.",
-     "Dat de leugen niet meer bestaat.",
-     "Dat de wetenschap altijd gelijk heeft."
+     "Dat feiten zwaarder wegen dan emoties en overtuigingen.",
+     "Dat emoties en overtuigingen zwaarder wegen dan feiten.",
+     "Dat de leugen niet meer bestaat, omdat alles te controleren is.",
+     "Dat de wetenschap altijd gelijk heeft en niemand haar durft tegen te spreken."
     ],
     "a": 1,
     "fb": "Post-truth: emoties en overtuigingen wegen zwaarder dan objectieve feiten."
@@ -3064,10 +3196,10 @@ const QUIZZES = {
    {
     "q": "De waarheid als “correspondentie” zegt dat iets waar is…",
     "o": [
-     "wat past bij wat ik al weet.",
-     "wat overeenkomt met de werkelijkheid, met de feiten.",
-     "wat de meerderheid gelooft.",
-     "wat me een goed gevoel geeft."
+     "wat past bij wat ik al wist.",
+     "wat overeenkomt met de feiten.",
+     "wat de meeste mensen geloven.",
+     "wat nuttig blijkt als je het in praktijk brengt."
     ],
     "a": 1,
     "fb": "Waarheid als correspondentie: overeenstemming tussen wat wordt beweerd en de werkelijkheid."
@@ -3075,10 +3207,10 @@ const QUIZZES = {
    {
     "q": "In de wetenschap is een hypothese…",
     "o": [
-     "een reeds bewezen wet.",
-     "een voorlopig antwoord op een probleem, dat controleerbaar moet zijn.",
-     "een onbelangrijke mening.",
-     "een geopenbaarde waarheid."
+     "een al bewezen wet die niemand kan betwisten.",
+     "een voorlopig antwoord dat controleerbaar moet zijn.",
+     "een persoonlijke mening die je niet hoeft te controleren.",
+     "een waarheid die je aanvaardt omdat een autoriteit haar zegt."
     ],
     "a": 1,
     "fb": "Hypothese: voorlopig antwoord dat door ervaring op de proef wordt gesteld."
@@ -3086,10 +3218,10 @@ const QUIZZES = {
    {
     "q": "Volgens Popper is een theorie wetenschappelijk als…",
     "o": [
-     "niemand haar kan betwisten.",
-     "op de proef kan worden gesteld en in principe weerlegd (gefalsificeerd) kan worden.",
-     "veel wetenschappers geloven haar.",
-     "ze erg oud is."
+     "zo goed bewezen is dat niemand haar kan betwisten.",
+     "op de proef kan worden gesteld en weerlegd zou kunnen worden.",
+     "bijna alle wetenschappers van haar tijd haar aanvaarden.",
+     "alles verklaart wat er kan gebeuren."
     ],
     "a": 1,
     "fb": "Falsificatiecriterium (Popper): het wetenschappelijke moet op de proef kunnen worden gesteld en in principe weerlegd kunnen worden."
@@ -3098,9 +3230,9 @@ const QUIZZES = {
     "q": "Wat is de bevestigingsbias?",
     "o": [
      "De neiging om te zoeken naar en te geloven wat onze ideeën bevestigt.",
-     "Elk gegeven accepteren.",
-     "Aan alles twijfelen.",
-     "Vaak van mening veranderen."
+     "Elk gegeven aanvaarden, waar het ook vandaan komt.",
+     "Aan alles twijfelen, zelfs aan wat goed bewezen is.",
+     "Van mening veranderen telkens als er een nieuw tegengesteld gegeven is."
     ],
     "a": 0,
     "fb": "De bevestigingsbias versterkt wat we al geloven."
@@ -3230,10 +3362,10 @@ const QUIZZES = {
    {
     "q": "Het “lichaam-geestprobleem” vraagt naar…",
     "o": [
-     "hoe je voor het lichaam zorgt.",
+     "hoe je voor het lichaam zorgt zodat de geest beter werkt.",
      "de relatie tussen het fysieke (hersenen) en het mentale (bewustzijn).",
-     "de oorsprong van het universum.",
-     "het bestaan van God."
+     "welk deel van de hersenen elke beweging van het lichaam regelt.",
+     "of het lichaam van de mens afstamt van dat van andere dieren."
     ],
     "a": 1,
     "fb": "Het is de vraag hoe het materiële en het mentale zich tot elkaar verhouden."
@@ -3241,10 +3373,10 @@ const QUIZZES = {
    {
     "q": "Het dualisme stelt dat de mens… is",
     "o": [
-     "alleen lichaam.",
-     "twee verschillende realiteiten: lichaam (materieel) en geest/ziel (immaterieel).",
-     "alleen geest.",
-     "een machine."
+     "alleen lichaam: wat we geest noemen, is activiteit van de hersenen.",
+     "twee verschillende realiteiten: het lichaam en de geest of ziel.",
+     "alleen geest: het lichaam is een schijn die zij voortbrengt.",
+     "een machine, zonder iets erin dat denkt of voelt."
     ],
     "a": 1,
     "fb": "Dualisme (Plato, Descartes): lichaam en ziel/geest zijn verschillende realiteiten."
@@ -3252,10 +3384,10 @@ const QUIZZES = {
    {
     "q": "Voor Descartes is de geest…",
     "o": [
-     "een deel van het lichaam.",
-     "“res cogitans”, het ding dat denkt, verschillend van het lichaam (res extensa).",
-     "een illusie.",
-     "het brein zonder meer."
+     "gewoon een deel van het lichaam, zoals het hart of de longen.",
+     "een ding dat denkt (res cogitans), verschillend van het lichaam.",
+     "een illusie: als je ernaar zoekt, vind je alleen losse percepties.",
+     "de vorm van het lichaam, die sterft als het lichaam sterft."
     ],
     "a": 1,
     "fb": "Descartes onderscheidt de res cogitans (geest) van de res extensa (lichaam)."
@@ -3263,10 +3395,10 @@ const QUIZZES = {
    {
     "q": "Het materialistisch monisme stelt dat…",
     "o": [
-     "alleen de ziel bestaat.",
+     "alleen de ziel bestaat; het lichaam is een schijn ervan.",
      "alleen materie bestaat; de geest is activiteit van de hersenen.",
-     "geest en lichaam zijn gescheiden werelden.",
-     "niets bestaat."
+     "geest en lichaam twee gescheiden werelden zijn die elkaar niet raken.",
+     "de materie bestaat, maar de geest zonder haar kan voortleven."
     ],
     "a": 1,
     "fb": "Voor het materialisme is er geen afzonderlijke ziel: het mentale is hersenactiviteit."
@@ -3274,10 +3406,10 @@ const QUIZZES = {
    {
     "q": "De uitdrukking “het spook in de machine” (Ryle) bekritiseert…",
     "o": [
-     "het materialisme.",
+     "het moderne materialisme.",
      "het dualisme van lichaam en geest.",
-     "de wetenschap.",
-     "het empirisme."
+     "het vertrouwen in de wetenschap.",
+     "het empirisme van Locke."
     ],
     "a": 1,
     "fb": "Ryle drijft de spot met het dualisme: er is geen immaterieel “ik” dat het lichaam bestuurt."
@@ -3286,9 +3418,9 @@ const QUIZZES = {
     "q": "Voor Aristoteles is de mens…",
     "o": [
      "een rationeel en politiek dier (zoon politikon).",
-     "een ziel die in het lichaam is gevallen.",
-     "een denkende machine.",
-     "zuivere wil."
+     "een ziel die is gevallen in een lichaam dat haar gevangenis is.",
+     "een machine die denkt en haar instincten gehoorzaamt.",
+     "een wil die zijn eigen waarden schept."
     ],
     "a": 0,
     "fb": "Aristoteles: rationeel dier dat zich alleen in gemeenschap verwezenlijkt (politiek dier)."
@@ -3296,10 +3428,10 @@ const QUIZZES = {
    {
     "q": "“Het bestaan gaat vooraf aan het wezen” is de these van…",
     "o": [
-     "Plato.",
+     "het idealisme van Plato.",
      "het existentialisme van Sartre.",
-     "Descartes.",
-     "het christendom."
+     "het rationalisme van Descartes.",
+     "het christendom van Augustinus."
     ],
     "a": 1,
     "fb": "Sartre: er is geen vaste menselijke natuur; we maken onszelf door onze keuzes."
@@ -3307,10 +3439,10 @@ const QUIZZES = {
    {
     "q": "Voor Marx is wat de mens definieert…",
     "o": [
-     "de onsterfelijke ziel.",
-     "de arbeid en de sociale relaties (sociaal wezen).",
-     "de zuivere rede.",
-     "de instincten."
+     "de onsterfelijke ziel die God hem heeft gegeven.",
+     "de arbeid en de sociale relaties.",
+     "de zuivere rede, in alle tijden dezelfde.",
+     "de instincten die hij niet kan beheersen."
     ],
     "a": 1,
     "fb": "Marx: wij zijn sociale wezens die bepaald worden door arbeid en productieverhoudingen."
@@ -3318,7 +3450,7 @@ const QUIZZES = {
    {
     "q": "“Je wordt niet als vrouw geboren, je wordt het” is een uitspraak van…",
     "o": [
-     "Nietzsche.",
+     "Friedrich Nietzsche.",
      "Simone de Beauvoir.",
      "Kant.",
      "Aristoteles."
@@ -3329,10 +3461,10 @@ const QUIZZES = {
    {
     "q": "“Het schip van Theseus” illustreert het probleem van…",
     "o": [
-     "het bestaan van God.",
+     "het bestaan van God en zijn relatie met de wereld.",
      "de persoonlijke identiteit door verandering heen.",
-     "de oorsprong van de taal.",
-     "de vrijheid."
+     "de oorsprong van de taal bij de menselijke soort.",
+     "de vrijheid tegenover wetten die we niet hebben gekozen."
     ],
     "a": 1,
     "fb": "Als alle onderdelen vervangen worden, blijft het dan hetzelfde? Dat is het identiteitsprobleem."
@@ -9664,6 +9796,61 @@ const QUIZZES = {
     ],
     "a": 3,
     "fb": "Moed is het midden tussen lafheid (tekort) en roekeloosheid (overmaat)."
+   },
+   {
+    "q": "Welke vraag stelt Nietzsche over de moraal?",
+    "o": [
+     "Welke norm iedereen als universele wet zou kunnen willen.",
+     "Welke handeling de meeste mensen het meeste geluk geeft.",
+     "Waar waarden vandaan komen en wie er baat bij heeft.",
+     "Wat in elk geval het midden tussen twee uitersten is."
+    ],
+    "a": 2,
+    "fb": "Hij stelt geen andere norm voor: hij wantrouwt de overgeleverde moraal en onderzoekt haar oorsprong. Daarom heet hij een “meester van de argwaan”."
+   },
+   {
+    "q": "Wat betekent “slecht” in de herenmoraal die Nietzsche beschrijft?",
+    "o": [
+     "Wat een goddelijk gebod overtreedt.",
+     "Het lage, het zwakke, wat niet is zoals zij.",
+     "Wat een onschuldig persoon schaadt.",
+     "Wat niemand als universele wet zou kunnen willen."
+    ],
+    "a": 1,
+    "fb": "De heren noemen “goed” wat zij zelf zijn. “Slecht” is alleen het tegendeel en komt pas daarna, bijna terloops."
+   },
+   {
+    "q": "Iemand komt niet in een team en zegt: “Des te beter. Wie aan wedstrijden doet, deugt niet.” Welk idee van Nietzsche laat dit zien?",
+    "o": [
+     "De Übermensch, die zelf nieuwe waarden schept.",
+     "De herwaardering van alle waarden, die ja zegt tegen het leven.",
+     "De herenmoraal, die zichzelf bevestigt zonder naar iemand te kijken.",
+     "Het ressentiment, dat een moreel oordeel wordt."
+    ],
+    "a": 3,
+    "fb": "Hij zegt niet alleen dat de druiven zuur zijn, zoals de vos van Aesopus: hij noemt degenen slecht die hebben wat hij niet kan hebben."
+   },
+   {
+    "q": "Wat bedoelt Nietzsche met “God is dood”?",
+    "o": [
+     "Dat het geloof dat de waarden droeg zijn kracht heeft verloren.",
+     "Dat hij met argumenten heeft bewezen dat God niet bestaat.",
+     "Dat de Kerk van zijn tijd geen priesters meer heeft.",
+     "Dat we nu alles kunnen doen zonder aan iemand te denken."
+    ],
+    "a": 0,
+    "fb": "Het is geen bewijs over het bestaan van God. Het gaat over wat er met waarden gebeurt als het geloof verdwijnt dat ze droeg."
+   },
+   {
+    "q": "Wat is het nihilisme volgens Nietzsche?",
+    "o": [
+     "Het doel dat elk vrij mens moet bereiken.",
+     "De moraal van de heren uit de Oudheid.",
+     "Een crisis waar je doorheen moet om waarden te scheppen.",
+     "Een logische fout die je met goede argumenten verbetert."
+    ],
+    "a": 2,
+    "fb": "In het nihilisme lijkt niets iets waard te zijn. Voor Nietzsche is het een crisis, geen noodlot: de uitweg is waarden te scheppen die “ja” zeggen tegen het leven."
    }
   ]
  },

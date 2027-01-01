@@ -584,7 +584,7 @@ const GUIA = {
    "rows": [
     {
      "nombre": "Heb ik een account nodig?",
-     "texto": "Nee. De website is open en vraagt geen enkele gegevens."
+     "texto": "Nee. De website is open en vraagt je geen gegevens. Hij houdt alleen anoniem bij hoe hij wordt gebruikt: in “Bronnen en disclaimer” lees je wat hij telt en hoe je het uitzet."
     },
     {
      "nombre": "Waar wordt mijn voortgang opgeslagen?",
