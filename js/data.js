@@ -1823,8 +1823,8 @@ const QUIZZES = {
     "q": "Wat vroeg Susan Moller Okin in 1999 over het multiculturalisme?",
     "o": [
      "Of het te duur was voor de staten.",
-     "Of het slecht was voor de vrouwen, omdat het erkennen van een groep gebruiken kan beschermen die degenen die erbinnen leven onderdrukken.",
-     "Of het alleen op immigranten moest worden toegepast.",
+     "Of het slecht was voor de vrouwen van de erkende groepen.",
+     "Of het alleen moest gelden voor pas aangekomen immigranten.",
      "Of minderheidstalen moesten verdwijnen."
     ],
     "a": 1,
@@ -1844,9 +1844,9 @@ const QUIZZES = {
    {
     "q": "Wat onderscheidt een emotie van een stemming?",
     "o": [
-     "De emotie is kort, intens en heeft een object; de stemming duurt langer, is diffuus en we weten niet altijd waardoor die komt.",
+     "Een emotie heeft een object; een stemming duurt langer en is diffuus.",
      "Er is geen verschil: het zijn synoniemen.",
-     "De emotie duurt jaren en de stemming seconden.",
+     "Een emotie duurt jaren en is diffuus; een stemming maar een paar seconden.",
      "De stemming heeft altijd een duidelijk object."
     ],
     "a": 0,
@@ -1866,8 +1866,8 @@ const QUIZZES = {
    {
     "q": "Wat wierp Walter Cannon in 1927 tegen James tegen?",
     "o": [
-     "Dat emoties allemaal aangeleerd zijn.",
-     "Dat zeer vergelijkbare lichamelijke veranderingen gepaard gaan met verschillende emoties, zoals angst en woede.",
+     "Dat emoties worden aangeleerd: elke cultuur leert haar eigen emoties aan.",
+     "Dat verschillende emoties gepaard gaan met zeer vergelijkbare lichamelijke veranderingen.",
      "Dat alleen dieren emoties hebben.",
      "Dat emoties niet kunnen worden opgevoed."
     ],
@@ -1878,7 +1878,7 @@ const QUIZZES = {
     "q": "Wat verdedigde Paul Ekman nadat hij foto's van gezichten aan mensen uit veel culturen had laten zien?",
     "o": [
      "Dat elke cultuur totaal verschillende emoties heeft.",
-     "Dat er universele basisemoties zijn: vreugde, verdriet, angst, woede, afschuw en verrassing.",
+     "Dat er universele basisemoties zijn, zoals angst, woede of vreugde.",
      "Dat emoties door het brein worden opgebouwd met de concepten van elke taal.",
      "Dat gezichten geen emoties uitdrukken."
     ],
@@ -1888,7 +1888,7 @@ const QUIZZES = {
    {
     "q": "Als emoties waarderingen bevatten, zoals Martha Nussbaum beweert, wat volgt daaruit?",
     "o": [
-     "Dat ze zich nooit vergissen.",
+     "Dat ze zich nooit vergissen, omdat niemand kan kiezen wat hij op elk moment voelt.",
      "Dat ze juist of onjuist kunnen zijn, en kunnen worden gecorrigeerd en opgevoed.",
      "Dat ze niet afhangen van wat we denken.",
      "Dat alleen volwassenen ze hebben."
@@ -1916,8 +1916,8 @@ const QUIZZES = {
    {
     "q": "In het experiment van Loftus en Palmer (1974), wat veranderde er toen er werd gevraagd met “botsten” in plaats van “raakten”?",
     "o": [
-     "Niets: iedereen herinnerde zich hetzelfde.",
-     "Ze schatten een hogere snelheid in, en meer dan het dubbele ‘herinnerde’ zich gebroken glas dat niet in de video voorkwam.",
+     "Niets: iedereen herinnerde zich dezelfde snelheid en dezelfde schade.",
+     "Ze schatten een hogere snelheid en meer mensen ‘herinnerden’ zich gebroken glas.",
      "Ze vergaten de video volledig.",
      "Ze weigerden te antwoorden."
     ],
@@ -1927,8 +1927,8 @@ const QUIZZES = {
    {
     "q": "Wat onderzocht Frederic Bartlett met het verhaal ‘De oorlog van de geesten’?",
     "o": [
-     "Dat we herinneren via schema's: elke versie werd korter en leek meer op wat vertrouwd was.",
-     "Dat inheemse verhalen onmogelijk te onthouden zijn.",
+     "Dat we met schema’s onthouden: we brengen het verhaal dichter bij het bekende.",
+     "Dat verhalen uit andere culturen voor ons onmogelijk te onthouden zijn.",
      "Dat het geheugen met de tijd verbetert.",
      "Dat Engelse studenten niet lezen."
     ],
@@ -1939,9 +1939,9 @@ const QUIZZES = {
     "q": "Wat houdt het kritisch realisme in tegenover de fouten van waarneming en geheugen?",
     "o": [
      "Dat we niets kunnen kennen.",
-     "Dat onze toegang tot de werkelijkheid gedeeltelijk en corrigeerbaar is, en dat externe verificatie nodig is.",
+     "Dat we de werkelijkheid ten dele kennen en dat controle van buitenaf nodig is.",
      "Dat het voldoende is dat de getuige heel zeker is.",
-     "Dat alleen het geheugen betrouwbaar is, niet de waarneming."
+     "Dat de waarneming bedriegt, maar dat het geheugen de feiten bewaart zoals ze waren."
     ],
     "a": 1,
     "fb": "Andere getuigen, documenten en instrumenten: de zekerheid van de herinnering garandeert niet de nauwkeurigheid ervan."
@@ -1950,9 +1950,9 @@ const QUIZZES = {
     "q": "Waarom is de uitdrukking ‘alternatieve feiten’ een oxymoron?",
     "o": [
      "Omdat er alternatieve interpretaties van een feit kunnen bestaan, maar geen alternatieve feiten.",
-     "Omdat feiten niet bestaan.",
-     "Omdat een journalist het heeft verzonnen.",
-     "Omdat alle feiten onwaar zijn."
+     "Omdat feiten niet bestaan: er zijn alleen interpretaties, en die zijn allemaal evenveel waard.",
+     "Omdat een feit geen feit meer is wanneer de meeste mensen het niet geloven.",
+     "Omdat feiten bij de wetenschap horen en alternatieven bij de politiek."
     ],
     "a": 0,
     "fb": "Als elke groep ‘zijn’ feiten heeft, ontbreekt de gemeenschappelijke basis waarover men van mening kan verschillen."
@@ -1961,7 +1961,7 @@ const QUIZZES = {
     "q": "Wat waarschuwde Herbert Simon in 1971 over informatie?",
     "o": [
      "Dat een overvloed aan informatie leidt tot schaarste aan aandacht.",
-     "Dat er nooit genoeg informatie is.",
+     "Dat er nooit genoeg informatie is om goede beslissingen te nemen.",
      "Dat informatie altijd waar is.",
      "Dat internet de pers zou doen verdwijnen."
     ],
@@ -1971,8 +1971,8 @@ const QUIZZES = {
    {
     "q": "Volgens Harry Frankfurt, wat onderscheidt de charlatan van de leugenaar?",
     "o": [
-     "Dat de charlatan altijd onware dingen zegt.",
-     "Dat de waarheid de charlatan onverschillig laat; de leugenaar houdt er nog rekening mee om haar te verbergen.",
+     "Dat de charlatan altijd onware dingen zegt; de leugenaar alleen soms.",
+     "Dat de waarheid de charlatan koud laat; de leugenaar verbergt haar.",
      "Dat de leugenaar gevaarlijker is.",
      "Dat de charlatan niet in het openbaar spreekt."
     ],
@@ -1982,8 +1982,8 @@ const QUIZZES = {
    {
     "q": "Wat is het verschil tussen een filterbubbel en een echokamer?",
     "o": [
-     "De bubbel bouwen wij zelf; de echokamer, een algoritme.",
-     "De bubbel wordt ons door een algoritme opgelegd en we weten niet wat het buiten beschouwing laat; de echokamer richten wijzelf en onze groep op.",
+     "De bubbel bouwen wij zelf op; de echokamer wordt ons door een algoritme opgelegd.",
+     "De bubbel legt een algoritme ons op; de echokamer onze eigen groep.",
      "Ze zijn hetzelfde.",
      "De echokamer bestaat alleen op de radio."
     ],
@@ -2027,9 +2027,9 @@ const QUIZZES = {
     "q": "Wat beschrijft het Matilda-effect, dat in 1993 door Margaret W. Rossiter werd genoemd?",
     "o": [
      "Dat bijdragen van vrouwen over het hoofd worden gezien of aan mannelijke collega's worden toegeschreven.",
-     "Dat vrouwen meer prijzen ontvangen dan mannen.",
-     "Dat jonge wetenschappers meer publiceren.",
-     "Dat vrouwen liever geen onderzoek doen."
+     "Dat vrouwelijke wetenschappers minder prijzen krijgen omdat ze minder publiceren dan mannen.",
+     "Dat jonge wetenschappers vaker het werk van hun leermeesters citeren.",
+     "Dat meisjes minder vaak een bètastudie kiezen door gebrek aan rolmodellen."
     ],
     "a": 0,
     "fb": "Het is genoemd naar de suffragette Matilda Joslyn Gage, die het al in 1870 aan de kaak stelde met de uitvindingen."
@@ -2038,8 +2038,8 @@ const QUIZZES = {
     "q": "Wat toonde het experiment van Moss-Racusin (2012) met het cv van “John” en “Jennifer” aan?",
     "o": [
      "Dat beiden gelijk werden beoordeeld.",
-     "Dat “John” als competenter werd gezien en een hoger salaris kreeg aangeboden, terwijl het cv identiek was.",
-     "Dat alleen mannelijke professoren discrimineerden.",
+     "Dat “John” als bekwamer werd gezien, met hetzelfde cv.",
+     "Dat alleen de mannelijke docenten “Jennifer” lager beoordeelden.",
      "Dat “Jennifer” meer aanbiedingen kreeg."
     ],
     "a": 1,
@@ -2076,8 +2076,8 @@ const QUIZZES = {
    {
     "q": "Waarin verschilt machinaal leren van symbolische AI?",
     "o": [
-     "Machinaal leren schrijft de regels met de hand.",
-     "Symbolische AI schrijft de regels met de hand; machinaal leren stelt zijn parameters bij op basis van voorbeelden.",
+     "Machinaal leren gebruikt met de hand geschreven regels; symbolische AI leert van voorbeelden.",
+     "Symbolische AI gebruikt met de hand geschreven regels; machinaal leren leert van voorbeelden.",
      "Ze zijn hetzelfde onder twee namen.",
      "Symbolische AI speelt alleen schaak."
     ],
@@ -2087,10 +2087,10 @@ const QUIZZES = {
    {
     "q": "Wat is een zwakke of smalle AI?",
     "o": [
-     "Een AI die slecht werkt.",
-     "Een systeem dat een concrete taak oplost, soms beter dan welke persoon dan ook.",
-     "Een AI die tot elke menselijke intellectuele taak in staat is.",
-     "Een kleine robot."
+     "Een AI die veel fouten maakt omdat ze met weinig data is getraind.",
+     "Een systeem dat één concrete taak oplost, soms beter dan wie ook.",
+     "Een AI die elke menselijke intellectuele taak aankan, maar dan langzamer.",
+     "Een programma dat alleen opdrachten uitvoert en nooit van data leert."
     ],
     "a": 1,
     "fb": "Volgens de meeste specialisten is alle bestaande AI smal."
@@ -2098,10 +2098,10 @@ const QUIZZES = {
    {
     "q": "Wat noemde Vernor Vinge “technologische singulariteit” (1993)?",
     "o": [
-     "Het punt waarop, na een explosie van intelligentie, onze voorspellingen niet meer zouden werken.",
-     "De eerste personal computer.",
-     "Een unieke programmeerfout.",
-     "Het verbod op AI."
+     "Het punt waarop een intelligentie-explosie elke voorspelling onmogelijk zou maken.",
+     "De dag waarop computers in alle huizen ter wereld kwamen.",
+     "De programmeerfout die alle systemen tegelijk zou laten uitvallen.",
+     "Het moment waarop alle landen eindelijk zouden afspreken om AI te verbieden."
     ],
     "a": 0,
     "fb": "Het ging uit van de redenering van I. J. Good (1965); Kurzweil gaf er een datum aan: rond 2045."
@@ -2109,10 +2109,10 @@ const QUIZZES = {
    {
     "q": "Wat wil het voorbeeld van Nick Bostrom van de AI die paperclips maakt illustreren?",
     "o": [
-     "Dat machines mensen haten.",
-     "Dat het gevaar een zeer capabele AI zou zijn waarvan de doelen niet met de onze overeenkomen.",
-     "Dat paperclips gevaarlijk zijn.",
-     "Dat AI nooit iets zal kunnen maken."
+     "Dat een intelligente machine uiteindelijk de mensen zou haten die haar maakten.",
+     "Dat het gevaar een zeer bekwame AI zou zijn met andere doelen dan de onze.",
+     "Dat de fabrieken van de toekomst dingen zullen maken die niemand nodig heeft.",
+     "Dat een AI een handmatige taak nooit goed zal doen zonder menselijke hulp."
     ],
     "a": 1,
     "fb": "Het is het probleem van controle of afstemming (Superintelligentie, 2014)."
@@ -2126,8 +2126,8 @@ const QUIZZES = {
    {
     "q": "Wat is een cognitieve bias?",
     "o": [
-     "Een incidentele vergissing.",
-     "Een systematische afwijking van het oordeel die we bijna allemaal in dezelfde richting en onder dezelfde omstandigheden maken.",
+     "Een toevallige vergissing, die ieder op zijn eigen manier maakt.",
+     "Een systematische afwijking van het oordeel die bijna iedereen heeft.",
      "Een slecht opgebouwd argument.",
      "Een psychische aandoening."
     ],
@@ -2159,10 +2159,10 @@ const QUIZZES = {
    {
     "q": "Waarin verschillen een bias en een drogreden?",
     "o": [
-     "Een drogreden is een fout in een argument; een bias is een neiging van de geest die al actief is voordat er een argument is.",
+     "Een drogreden is een fout in het argument; een bias een neiging van de geest.",
      "Ze zijn hetzelfde.",
      "De bias zit in de tekst en de drogreden in degene die hem leest.",
-     "Een drogreden is altijd onbewust en een bias is opzettelijk."
+     "Een drogreden is altijd onbewust; een bias is opzettelijk bedrog."
     ],
     "a": 0,
     "fb": "Kort gezegd: de drogreden zit in de tekst; de bias in degene die hem schrijft of leest."
@@ -2170,10 +2170,10 @@ const QUIZZES = {
    {
     "q": "Wat liet Peter Wason (1960) zien met de reeks 2-4-6?",
     "o": [
-     "Dat bijna iedereen reeksen testte die hun hypothese bevestigden, en bijna niemand een reeks die haar kon weerleggen.",
+     "Dat bijna niemand een reeks zocht die zijn hypothese zou weerleggen.",
      "Dat niemand met sprongen van twee kan optellen.",
      "Dat de regel “even getallen” was.",
-     "Dat wiskunde geen biases heeft."
+     "Dat er in de wiskunde geen biases zijn: iedereen vond de regel."
     ],
     "a": 0,
     "fb": "Dat is de bevestigingsbias. De regel was “elke stijgende reeks”."
@@ -2181,10 +2181,10 @@ const QUIZZES = {
    {
     "q": "Wat stelt Gerd Gigerenzer over heuristieken?",
     "o": [
-     "Dat ze altijd irrationeel zijn.",
-     "Dat veel heuristieken rationeel zijn in hun omgeving: snelle, zuinige regels die even vaak of vaker kloppen dan een ingewikkelde berekening.",
-     "Dat je ze volledig moet elimineren.",
-     "Dat alleen kinderen ze gebruiken."
+     "Dat ze altijd irrationeel zijn en alleen tot fouten leiden.",
+     "Dat veel ervan, gebruikt in hun omgeving, rationeel zijn en kloppen.",
+     "Dat we ze moeten uitbannen en vervangen door exacte berekeningen.",
+     "Dat kinderen ze gebruiken en dat je ze als volwassene loslaat."
     ],
     "a": 1,
     "fb": "Het probleem ontstaat wanneer de shortcut wordt gebruikt buiten het terrein waarvoor hij dient."
@@ -2198,8 +2198,8 @@ const QUIZZES = {
    {
     "q": "Wat antwoordt Rosalind Hursthouse op het bezwaar dat de deugdethiek niet zegt wat je moet doen?",
     "o": [
-     "Dat elke deugd en elke ondeugd al een richtlijn geeft, en dat de andere theorieën ook oordeelsvermogen nodig hebben om te worden toegepast.",
-     "Dat de deugdethiek niet hoeft te zeggen wat je moet doen.",
+     "Dat elke deugd al een richtlijn geeft: wees eerlijk, wees niet wreed.",
+     "Dat de deugdethiek helemaal niet hoeft te zeggen wat je moet doen.",
      "Dat het volstaat om de imperatief van Kant te volgen.",
      "Dat je de meerderheid moet gehoorzamen."
     ],
@@ -2209,10 +2209,10 @@ const QUIZZES = {
    {
     "q": "Wat stelt de situationistische tegenwerping tegen de deugdethiek?",
     "o": [
-     "Dat deugden per cultuur verschillen.",
+     "Dat deugden per cultuur verschillen en dat er geen enkele voor iedereen geldt.",
      "Dat een stabiel karakter misschien niet bestaat en dat de situatie ons drijft.",
-     "Dat de deugd geen richtlijnen geeft.",
-     "Dat deugden met elkaar botsen."
+     "Dat de deugd geen duidelijke richtlijnen geeft om in moeilijke gevallen te beslissen.",
+     "Dat deugden met elkaar botsen en dat je er maar één moet kiezen."
     ],
     "a": 1,
     "fb": "Ze steunt op experimenten zoals het experiment met de munt van Isen en Levin (1972) of dat van Milgram."
@@ -2220,8 +2220,8 @@ const QUIZZES = {
    {
     "q": "Hoe reageert Martha Nussbaum op de tegenwerping van de culturele relativiteit van deugden?",
     "o": [
-     "Dat alle culturen dezelfde gewoonten hebben.",
-     "Dat, ook al veranderen de namen, alle culturen met dezelfde ervaringen te maken krijgen, en dat de deugd de juiste manier is om met elke ervaring om te gaan.",
+     "Dat alle culturen in wezen dezelfde gewoonten hebben.",
+     "Dat de ervaringen gemeenschappelijk zijn, en dat deugd betekent er goed mee omgaan.",
      "Dat alleen de Griekse deugden gelden.",
      "Dat de deugd niet bestaat."
     ],
@@ -2231,8 +2231,8 @@ const QUIZZES = {
    {
     "q": "Wat stelden Alice Isen en Paula Levin vast in een experiment uit 1972?",
     "o": [
-     "Dat wie net een muntje in een telefooncel had gevonden veel vaker hielp om gevallen papieren op te rapen.",
-     "Dat deugdzame mensen altijd helpen, wat er ook gebeurt.",
+     "Dat mensen die een munt vonden een onbekende veel vaker hielpen.",
+     "Dat deugdzame mensen altijd helpen, wat er verder ook gebeurt.",
      "Dat niemand een onbekende helpt.",
      "Dat geld mensen egoïstischer maakt."
     ],
@@ -2287,7 +2287,7 @@ const QUIZZES = {
     "q": "Een winkelier rekent een kind de eerlijke prijs aan alleen omdat hij er belang bij heeft eerlijk bekend te staan. Hoe handelt hij volgens Kant?",
     "o": [
      "Uit plicht, en zijn handeling heeft morele waarde.",
-     "In overeenstemming met de plicht, maar zijn handeling heeft geen morele waarde.",
+     "Overeenkomstig de plicht, maar zijn handeling heeft geen morele waarde.",
      "Tegen de plicht.",
      "Uit neiging, en daarom heeft zijn handeling meer morele waarde."
     ],
@@ -2297,8 +2297,8 @@ const QUIZZES = {
    {
     "q": "Wat laat de zaak van de rechter van McCloskey (1957) zien?",
     "o": [
-     "Dat men de onschuldige moet veroordelen om levens te redden.",
-     "Dat de normen van de plicht grenzen stellen aan wat we kunnen doen, geen doelen die gemaximaliseerd moeten worden.",
+     "Dat een rechter de onschuldige moet veroordelen als dat veel meer levens redt.",
+     "Dat de normen van de plicht grenzen zijn, geen doelen om te maximaliseren.",
      "Dat rechters de menigte moeten gehoorzamen.",
      "Dat rechtvaardigheid niet bestaat."
     ],
@@ -2321,7 +2321,7 @@ const QUIZZES = {
     "o": [
      "In de gevolgen ervan, die van buitenaf zichtbaar zijn.",
      "In de maxime waarmee ze wordt gedaan: die is van buitenaf niet zichtbaar.",
-     "In de mening van anderen.",
+     "In de mening van anderen, die haar goedkeuren of afkeuren.",
      "In dat het goed uitpakt."
     ],
     "a": 1,
@@ -2330,8 +2330,8 @@ const QUIZZES = {
    {
     "q": "Wat is er nodig opdat een probleem tot de toegepaste ethiek behoort?",
     "o": [
-     "Dat het in de krant komt.",
-     "Een redelijk meningsverschil tussen goed geïnformeerde personen te goeder trouw, dat niet wordt opgelost door naar de wet te kijken.",
+     "Dat deskundigen erover discussiëren en dat het vaak in het nieuws komt.",
+     "Dat er redelijk meningsverschil is en de wet bekijken niet volstaat.",
      "Dat het illegaal is.",
      "Dat het alleen wetenschappers aangaat."
     ],
@@ -2355,7 +2355,7 @@ const QUIZZES = {
      "Handel zo dat het menselijk leven op aarde kan blijven bestaan.",
      "Altijd handelen volgens het eigenbelang.",
      "De wet zonder uitzondering gehoorzamen.",
-     "De economische groei maximaliseren."
+     "De groei maximaliseren om meer rijkdom na te laten aan wie na ons komt."
     ],
     "a": 0,
     "fb": "De moderne techniek kan schade toebrengen aan wie nog niet geboren is."
@@ -2374,8 +2374,8 @@ const QUIZZES = {
    {
     "q": "Wat concludeert Peter Singer (1972) uit het geval van het kind dat verdrinkt in een vijver?",
     "o": [
-     "Dat we alleen plichten hebben tegenover wie dichtbij is.",
-     "Dat we ook een deel van ons geld zouden moeten geven om kinderen ver weg te redden, omdat afstand moreel niets verandert.",
+     "Dat we alleen plichten hebben tegenover wie we kunnen zien en aanraken.",
+     "Dat we ook kinderen die ver weg zijn zouden moeten helpen.",
      "Dat kleding belangrijker is dan een leven.",
      "Dat armoede geen moreel probleem is."
     ],
@@ -2402,10 +2402,10 @@ const QUIZZES = {
    {
     "q": "Wat benoemt het vaderland?",
     "o": [
-     "Een institutie van de staat.",
+     "Het geheel van instellingen die een bevolking besturen.",
      "De affectieve band met een gemeenschap, het gevoel ergens bij te horen.",
-     "Een grondgebied op de kaart.",
-     "Een fundamentele wet."
+     "Een gebied op de kaart, met grenzen die andere staten erkennen.",
+     "De grondwet die de rechten van iedereen erkent."
     ],
     "a": 1,
     "fb": "Het is het emotionele vlak, anders dan het juridische, het territoriale en het culturele."
@@ -2425,7 +2425,7 @@ const QUIZZES = {
     "q": "Wat laat het geval van de Baskische cultuur aan weerszijden van de Frans-Spaanse grens zien?",
     "o": [
      "Dat culturele en politieke grenzen niet per se samen hoeven te vallen.",
-     "Dat elke natie al een eigen staat heeft.",
+     "Dat elke natie uiteindelijk een eigen staat krijgt, met eigen grenzen.",
      "Dat grenzen altijd de talen volgen.",
      "Dat de Baskische cultuur niet bestaat in Frankrijk."
     ],
@@ -2446,10 +2446,10 @@ const QUIZZES = {
    {
     "q": "Wat betekent “meerderheid met rechten van minderheden”?",
     "o": [
-     "Dat de minderheid regeert.",
+     "Dat kleine groepen om de beurt met de grote regeren.",
      "Dat de winnaar regeert, maar zonder de verliezer te onderdrukken.",
-     "Dat de meerderheid alles kan beslissen.",
-     "Dat er niet wordt gestemd."
+     "Dat de meerderheid alles mag beslissen als ze de verkiezingen wint.",
+     "Dat er niets wordt beslist voordat iedereen het eens is."
     ],
     "a": 1,
     "fb": "Het is een van de kenmerken die een liberale democratie onderscheiden."
@@ -2480,12 +2480,12 @@ const QUIZZES = {
     "q": "Wat verkondigt artikel 1 van de Universele Verklaring van de Rechten van de Mens?",
     "o": [
      "Dat alle mensen vrij en gelijk in waardigheid en rechten worden geboren.",
-     "Het recht op werk.",
-     "Het verbod op oorlog.",
-     "De soevereiniteit van elke staat."
+     "Dat iedereen recht heeft op werk en op een rechtvaardig loon.",
+     "Dat de staten voorgoed afzien van oorlog voeren.",
+     "Dat elke staat soeverein is om te beslissen welke rechten hij erkent."
     ],
     "a": 0,
-    "fb": "Artikel 2 verbiedt discriminatie."
+    "fb": "Zo begint artikel 1: alle mensen worden vrij en gelijk in waardigheid en rechten geboren. Werk en een rechtvaardig loon staan in artikel 23."
    },
    {
     "q": "Wat bevatten de artikelen 22 tot en met 27 van de Verklaring?",
@@ -2502,20 +2502,20 @@ const QUIZZES = {
     "q": "Waarom is de Verklaring van 1948 op zichzelf niet juridisch bindend voor de staten?",
     "o": [
      "Omdat het een resolutie van de Algemene Vergadering is, geen verdrag.",
-     "Omdat niemand erover heeft gestemd.",
-     "Omdat ze in 1966 is vervallen.",
-     "Omdat ze alleen in Europa geldig is."
+     "Omdat verschillende landen tegenstemden en ze niet werd aangenomen.",
+     "Omdat ze haar geldigheid verloor toen de verdragen van 1966 werden aangenomen.",
+     "Omdat ze alleen geldt in de Europese landen die haar hebben opgesteld."
     ],
     "a": 0,
-    "fb": "De Verklaring inspireert en de pacten verplichten."
+    "fb": "De resoluties van de Vergadering bevelen aan; verdragen binden de staten die ze ratificeren. Daarom werden de verdragen van 1966 aangenomen."
    },
    {
     "q": "Wat werd in 1966 aangenomen zodat de rechten bindend zouden zijn voor de staten die ze ratificeren?",
     "o": [
-     "Een nieuwe Universele Verklaring.",
-     "Twee verdragen: een over burgerrechten en politieke rechten en een over economische, sociale en culturele rechten.",
-     "Een wereldgrondwet.",
-     "Een Europees hof."
+     "Een nieuwe Universele Verklaring die die van 1948 verving en ongeldig maakte.",
+     "Twee verdragen: één burgerlijk en politiek; het andere economisch, sociaal en cultureel.",
+     "Een wereldgrondwet die boven die van elk land staat.",
+     "Een rechtbank die oordeelt over staten die de Verklaring niet naleven."
     ],
     "a": 1,
     "fb": "De pacten zijn wel degelijk verdragen."
@@ -2535,7 +2535,7 @@ const QUIZZES = {
     "q": "Wat bevestigde de Conferentie van Wenen in 1993?",
     "o": [
      "Dat de rechten universeel zijn, ook al moeten ze worden toegepast met aandacht voor elke context.",
-     "Dat elke staat zijn eigen rechten kiest.",
+     "Dat elke staat mag kiezen welke rechten hij respecteert, naargelang zijn cultuur en religie.",
      "Dat de Verklaring van 1948 werd opgeheven.",
      "Dat alleen burgerrechten gelden."
     ],
@@ -2545,8 +2545,8 @@ const QUIZZES = {
    {
     "q": "Welke filosofische vraag schuilt onder het debat over de universaliteit van de rechten?",
     "o": [
-     "Waarop de rechten berusten en of iets iedereen kan verplichten zonder een gedeelde grondslag.",
-     "Hoeveel artikelen een verklaring moet hebben.",
+     "Waarop de rechten gebaseerd zijn om iedereen te kunnen binden.",
+     "Hoeveel artikelen een verklaring moet hebben om volledig te zijn.",
      "Welke taal de officiële taal van de VN is.",
      "Wie de Tweede Wereldoorlog heeft gewonnen."
     ],
@@ -2558,7 +2558,7 @@ const QUIZZES = {
     "o": [
      "De zogenaamde Aziatische waarden en de soevereiniteit van elke staat tegenover een gemeenschappelijke lijst.",
      "De lezing van de rechten volgens de islamitische wet.",
-     "De universaliteit van de rechten zonder nuances.",
+     "De universaliteit van de rechten, zonder nuances en boven elke cultuur verheven.",
      "De afschaffing van de doodstraf."
     ],
     "a": 0,
@@ -2567,10 +2567,10 @@ const QUIZZES = {
    {
     "q": "Wat zijn sociale bewegingen?",
     "o": [
-     "Politieke partijen met parlementaire vertegenwoordiging.",
-     "Organisaties van mensen van buiten de instituties om wetten en gewoonten te veranderen.",
-     "Overheidsdepartementen.",
-     "Bedrijven zonder winstoogmerk."
+     "Politieke partijen met zetels in het parlement die nieuwe wetten voorstellen.",
+     "Mensen die zich buiten de instellingen verenigen om wetten en gewoonten te veranderen.",
+     "Overheidsdiensten die naar de klachten van de burgers luisteren.",
+     "Bedrijven zonder winstoogmerk die diensten verlenen aan mensen in nood."
     ],
     "a": 1,
     "fb": "Suffragisme, burgerrechten, ecologisme, feminisme, arbeidersbeweging."
@@ -2578,10 +2578,10 @@ const QUIZZES = {
    {
     "q": "Welke kenmerken heeft burgerlijke ongehoorzaamheid?",
     "o": [
-     "Ze is geheim, gewelddadig en streeft eigen voordeel na.",
+     "Ze is geheim, gewelddadig en zoekt het eigen voordeel van wie ongehoorzaam is.",
      "Ze is openbaar, geweldloos en weloverwogen, en wie haar beoefent aanvaardt de sanctie.",
-     "Alleen regeringen passen haar toe.",
-     "Ze bestaat erin niet te stemmen."
+     "Het is de weigering van een regering om ondertekende verdragen na te leven.",
+     "Ze bestaat erin niet te stemmen en niet aan de politiek deel te nemen."
     ],
     "a": 1,
     "fb": "Het probeert het geweten van de meerderheid aan te spreken om een wet te veranderen die als onrechtvaardig wordt beschouwd."
@@ -2600,8 +2600,8 @@ const QUIZZES = {
    {
     "q": "Wat onderscheidt burgerlijke ongehoorzaamheid van een gewoon misdrijf?",
     "o": [
-     "Dat het niet eigen gewin of verhulling nastreeft, maar een norm wil veranderen door een beroep te doen op gedeelde principes.",
-     "Dat het geen gevolgen heeft.",
+     "Dat ze geen eigen voordeel zoekt, maar een norm wil veranderen.",
+     "Dat ze geen gevolgen heeft: de wet straft wie protesteert niet.",
      "Dat het altijd slaagt.",
      "Dat alleen jongeren het doen."
     ],
@@ -2629,7 +2629,7 @@ const QUIZZES = {
     "q": "Waar houdt de esthetica zich mee bezig?",
     "o": [
      "Met het maken van kunstwerken.",
-     "Met het onderwijzen van schildertechnieken.",
+     "Met het aanleren van de technieken van schilderkunst, beeldhouwkunst en muziek.",
      "Met nadenken over schoonheid, kunst en de esthetische ervaring.",
      "Met het taxeren van de prijs van kunstwerken."
     ],
@@ -2651,9 +2651,9 @@ const QUIZZES = {
     "q": "Wat onderscheidt het schone van het louter aangename?",
     "o": [
      "Het schone bevredigt een begeerte; het aangename niet.",
-     "Het schone wordt omwille van zichzelf beschouwd en stilt geen verlangen; het aangename bevredigt een begeerte.",
+     "Het schone bevalt zonder een verlangen te stillen; het aangename stilt een behoefte.",
      "Er is geen enkel verschil.",
-     "Het aangename is altijd waardevoller."
+     "Het aangename is meer waard, omdat het iedereen bevalt; het schone maar enkelen."
     ],
     "a": 1,
     "fb": "Een ijsje is aangenaam (het stilt een verlangen); het schone bevalt zonder er een te stillen."
@@ -2672,7 +2672,7 @@ const QUIZZES = {
    {
     "q": "Voor Kant is het esthetische oordeel “belangeloos”. Wat betekent dat?",
     "o": [
-     "Dat het kunstwerk ons helemaal niets kan schelen.",
+     "Dat het werk ons niets kan schelen: we bekijken het omdat het moet.",
      "Dat we het ding beschouwen zonder het te willen bezitten of te gebruiken.",
      "Dat het saai is.",
      "Dat het geen enkele emotie oproept."
@@ -2686,7 +2686,7 @@ const QUIZZES = {
      "Schoonheid wordt met regels bewezen, zoals een stelling.",
      "Ik wil dat anderen het mooi vinden, maar ik kan het niet met regels bewijzen.",
      "Alleen mijn persoonlijke smaak telt.",
-     "Schoonheid hangt alleen af van de mode."
+     "Schoonheid hangt af van de mode: elke tijd legt iedereen zijn smaak op."
     ],
     "a": 1,
     "fb": "We streven naar overeenstemming, maar schoonheid wordt niet met begrippen of regels bewezen."
@@ -2705,10 +2705,10 @@ const QUIZZES = {
    {
     "q": "Volgens de institutionele theorie (Danto, Dickie) is iets kunst omdat…",
     "o": [
-     "Het imiteert de werkelijkheid goed.",
-     "Het is mooi en goed gemaakt.",
+     "Het bootst de werkelijkheid zo goed na dat het echt lijkt.",
+     "Het is mooi, goed gemaakt en heeft de maker jaren van vakmanschap gekost.",
      "De “kunstwereld” (musea, kritiek, geschiedenis) erkent het als kunst.",
-     "Het drukt de emotie van de auteur uit."
+     "Het drukt oprecht de emotie uit die de maker voelde."
     ],
     "a": 2,
     "fb": "Het verklaart werken zoals de ready-made; het risico: “kunst = wat de experts zeggen”."
@@ -2716,8 +2716,8 @@ const QUIZZES = {
    {
     "q": "Waarom wantrouwt Plato de kunst?",
     "o": [
-     "Omdat het te duur is.",
-     "Omdat het, door de zintuiglijke wereld te imiteren (die al een kopie is van de Ideeën), een kopie van een kopie is en van de waarheid wegvoert.",
+     "Omdat het een dure luxe is waar alleen de rijken van genieten.",
+     "Omdat het een kopie van een kopie is en ons van de waarheid wegvoert.",
      "Omdat niemand het mooi vindt.",
      "Omdat het alleen aan de goden toebehoort."
     ],
@@ -2727,10 +2727,10 @@ const QUIZZES = {
    {
     "q": "Wat is de katharsis bij Aristoteles?",
     "o": [
-     "De veroordeling van de dichters.",
-     "De perfecte kopie van de werkelijkheid.",
-     "De zuivering of ontlading van emoties (medelijden en vrees) die de tragedie teweegbrengt.",
-     "De prijs van een werk."
+     "De veroordeling van de dichters, die de stad moeten verlaten.",
+     "De perfecte kopie van de werkelijkheid, die de kijker bedriegt.",
+     "De ontlading van medelijden en vrees die de tragedie teweegbrengt.",
+     "Het rustig beschouwen van een werk, zonder iets te voelen."
     ],
     "a": 2,
     "fb": "Door het zien van pijn en angst op het toneel, ontlaadt de toeschouwer deze en wordt gezuiverd."
@@ -2738,10 +2738,10 @@ const QUIZZES = {
    {
     "q": "De these van Hegel over het “einde” of de “dood” van de kunst wil zeggen dat…",
     "o": [
-     "De kunst zal helemaal verdwijnen.",
-     "De kunst is niet langer de belangrijkste weg om de waarheid uit te drukken (dat zijn religie en filosofie).",
-     "De moderne kunst is slecht.",
-     "Er zullen geen kunstenaars meer zijn."
+     "De kunst zal helemaal verdwijnen en niemand zal nog werken maken.",
+     "De kunst is niet langer de belangrijkste weg om de waarheid uit te drukken.",
+     "Moderne kunst is slechter dan oude, omdat ze de schoonheid verloren heeft.",
+     "Kunst heeft alleen zin wanneer ze de doden herdenkt."
     ],
     "a": 1,
     "fb": "Niet dat ze verdwijnt, maar dat ze haar centrale rol verliest."
@@ -2749,8 +2749,8 @@ const QUIZZES = {
    {
     "q": "Volgens Walter Benjamin, wanneer een werk in massa kan worden gereproduceerd (foto, film, digitaal)…",
     "o": [
-     "Het wint zijn “aura”.",
-     "Het verliest zijn “aura” (zijn unieke karakter) maar wordt toegankelijk voor de massa's.",
+     "Het krijgt een nieuw “aura”, omdat elke kopie uniek is.",
+     "Het verliest zijn “aura” maar bereikt veel meer mensen.",
      "Het wordt altijd duurder.",
      "Het is niet langer een beeld."
     ],
@@ -2760,9 +2760,9 @@ const QUIZZES = {
    {
     "q": "De “ready-made” van Duchamp (een gesigneerd en tentoongesteld urinoir) liet zien dat…",
     "o": [
-     "Kunst vereist veel techniek.",
+     "Kunst vereist een techniek die alleen de grote meesters bezitten.",
      "Kunst wordt gedefinieerd door schoonheid.",
-     "Kunst wordt niet langer gedefinieerd door vaardigheid, schoonheid of imitatie: ze wordt een vraag en een gebaar.",
+     "Kunst wordt niet langer bepaald door schoonheid of vaardigheid.",
      "Imitatie is de essentie van kunst."
     ],
     "a": 2,
@@ -2771,10 +2771,10 @@ const QUIZZES = {
    {
     "q": "In het debat ethiek/esthetiek stelt het “autonomisme” (“kunst om de kunst”) dat…",
     "o": [
-     "De moraal van een werk bepaalt de artistieke waarde ervan.",
+     "De moraal van een werk bepaalt wat de ware artistieke waarde ervan is.",
      "Kunst heeft eigen regels, onafhankelijk van de moraal.",
-     "Alle kunst moet propaganda zijn.",
-     "Kunst heeft geen enkele waarde."
+     "Kunst moet de politieke ideeën van de maker overbrengen.",
+     "Kunst is waardevol voor zover ze de burgers opvoedt."
     ],
     "a": 1,
     "fb": "Tegenover het moralisme, dat de artistieke waarde wél van de moraal laat afhangen."
@@ -2801,7 +2801,7 @@ const QUIZZES = {
     "o": [
      "De rede vervangen door de verhalen van de dichters.",
      "De wereld verklaren door de willekeurige wil van de goden.",
-     "Overgaan van het verklaren van de wereld door de goden naar het verklaren ervan door natuurlijke oorzaken en redenen.",
+     "De wereld niet langer met goden maar met redenen verklaren.",
      "Afzien van het stellen van vragen."
     ],
     "a": 2,
@@ -2821,7 +2821,7 @@ const QUIZZES = {
    {
     "q": "Wat is bij de eerste filosofen de physis?",
     "o": [
-     "De wet van de stad.",
+     "De wet die de burgers voor hun stad afspreken.",
      "De natuur als geordend geheel (een kosmos).",
      "Een scheppende god.",
      "De mening van de meerderheid."
@@ -2833,9 +2833,9 @@ const QUIZZES = {
     "q": "Wat zochten de eerste filosofen met de \"arché\"?",
     "o": [
      "Het beginsel of de oorsprong waaruit alle dingen voortkomen.",
-     "De eerste geschreven wet.",
-     "De naam van de eerste god.",
-     "Het einde van de wereld."
+     "De eerste geschreven wet die de Griekse steden hadden.",
+     "De naam van de god die de wereld uit het niets schiep.",
+     "De datum waarop de wereld die we kennen zal eindigen."
     ],
     "a": 0,
     "fb": "Arché: tegelijk oorsprong, blijvend substraat en oorzaak van de veranderingen van de dingen."
@@ -2867,7 +2867,7 @@ const QUIZZES = {
     "o": [
      "De filosofie gebruikt experimenten en de wetenschappen niet.",
      "De filosofie bestudeert concrete deelgebieden en de wetenschappen het geheel.",
-     "De filosofie vraagt naar het geheel en naar de vooronderstellingen die de wetenschappen als vanzelfsprekend aannemen.",
+     "De filosofie denkt na over het geheel en over wat de wetenschappen vooronderstellen.",
      "Er is geen enkel verschil."
     ],
     "a": 2,
@@ -2877,9 +2877,9 @@ const QUIZZES = {
     "q": "Wat is de verwondering voor het ontstaan van de filosofie?",
     "o": [
      "Het vermogen om je te verbazen over wat vanzelfsprekend lijkt en te vragen waarom.",
-     "De angst voor de goden.",
-     "Het gebrek aan interesse.",
-     "De blinde gehoorzaamheid."
+     "De angst voor de goden, die mensen liet gehoorzamen zonder vragen te stellen.",
+     "De bewondering voor de wijzen, die alles al hebben uitgelegd.",
+     "De verrassing die uitvindingen en nieuwe machines geven."
     ],
     "a": 0,
     "fb": "Plato en Aristoteles wijzen de verwondering aan als oorsprong van het filosoferen."
@@ -2888,9 +2888,9 @@ const QUIZZES = {
     "q": "Wat onderscheidt een filosofische vraag van een wetenschappelijke?",
     "o": [
      "Een filosofische vraag wordt niet door één enkel gegeven afgesloten en laat argumenten voor en tegen toe.",
-     "Een filosofische vraag wordt opgelost met een experiment.",
-     "Er is geen verschil.",
-     "De wetenschappelijke laat geen redenen toe."
+     "Een filosofische vraag los je op met een experiment; een wetenschappelijke alleen door te redeneren.",
+     "De filosofische is een kwestie van smaak; de wetenschappelijke, van mening.",
+     "De wetenschappelijke laat geen redenen toe; de filosofische vraagt alleen geloof."
     ],
     "a": 0,
     "fb": "Filosofische vragen zoeken naar laatste grondslagen en laten rationeel debat toe."
@@ -3207,7 +3207,7 @@ const QUIZZES = {
    {
     "q": "In de wetenschap is een hypothese…",
     "o": [
-     "een al bewezen wet die niemand kan betwisten.",
+     "een al bewezen wet die door niemand kan worden betwist.",
      "een voorlopig antwoord dat controleerbaar moet zijn.",
      "een persoonlijke mening die je niet hoeft te controleren.",
      "een waarheid die je aanvaardt omdat een autoriteit haar zegt."
@@ -3218,10 +3218,10 @@ const QUIZZES = {
    {
     "q": "Volgens Popper is een theorie wetenschappelijk als…",
     "o": [
-     "zo goed bewezen is dat niemand haar kan betwisten.",
-     "op de proef kan worden gesteld en weerlegd zou kunnen worden.",
+     "ze zo goed bewezen is dat niemand haar nog zou kunnen betwisten.",
+     "ze op de proef kan worden gesteld en weerlegd zou kunnen worden.",
      "bijna alle wetenschappers van haar tijd haar aanvaarden.",
-     "alles verklaart wat er kan gebeuren."
+     "ze alles verklaart wat er kan gebeuren."
     ],
     "a": 1,
     "fb": "Falsificatiecriterium (Popper): het wetenschappelijke moet op de proef kunnen worden gesteld en in principe weerlegd kunnen worden."
@@ -3246,10 +3246,10 @@ const QUIZZES = {
    {
     "q": "Wat is een argument?",
     "o": [
-     "Een niet-onderbouwde mening.",
+     "Een mening die krachtig wordt verdedigd, maar zonder redenen te geven.",
      "Een verzameling redenen (premissen) die een conclusie ondersteunen.",
-     "Een retorische vraag.",
-     "Een willekeurig voorbeeld."
+     "Een vraag die je stelt zonder een antwoord te verwachten.",
+     "Een voorbeeld dat helpt een uitleg beter te onthouden."
     ],
     "a": 1,
     "fb": "Argumenteren is redenen (premissen) geven voor een conclusie."
@@ -3290,10 +3290,10 @@ const QUIZZES = {
    {
     "q": "Een drogreden is…",
     "o": [
-     "een waar argument.",
+     "een geldig argument dat bij een onwaar idee uitkomt.",
      "een redenering die geldig lijkt maar dat niet is.",
-     "een exacte wetenschap.",
-     "een open vraag."
+     "een leugen die wordt verteld om kwaad te doen.",
+     "een open vraag waarop nog geen antwoord is."
     ],
     "a": 1,
     "fb": "Een drogreden overtuigt zonder werkelijk te rechtvaardigen."
@@ -3301,10 +3301,10 @@ const QUIZZES = {
    {
     "q": "De “maieutiek” van Socrates bestaat uit…",
     "o": [
-     "de waarheid aan de leerling opleggen.",
+     "de waarheid aan de leerling uitleggen zodat hij die uit het hoofd leert.",
      "vragen stellen zodat de ander zelf de waarheid ontdekt.",
-     "antwoorden uit het hoofd leren.",
-     "lange betogen schrijven."
+     "de antwoorden van de meester herhalen tot je ze goed kent.",
+     "het publiek overtuigen met een lange en ontroerende toespraak."
     ],
     "a": 1,
     "fb": "Maieutiek: ideeën “ter wereld brengen” door middel van dialoog en vragen."
@@ -3312,10 +3312,10 @@ const QUIZZES = {
    {
     "q": "Wat onderscheidt de logos van de mythe?",
     "o": [
-     "De logos wordt zonder discussie aanvaard.",
+     "De logos komt uit de traditie; de mythe wordt door ieder zelf bedacht.",
      "De logos argumenteert en wordt getoetst; de mythe wordt zonder discussie aanvaard.",
-     "De mythe gebruikt de rede.",
-     "Er is geen enkel verschil."
+     "De mythe geeft redenen en bewijzen; de logos vertelt verhalen over goden en helden.",
+     "Alleen de vorm: de mythe is in verzen en de logos in proza."
     ],
     "a": 1,
     "fb": "Van mythe naar logos: verklaren met redenen en niet door de wil van de goden."
@@ -3345,10 +3345,10 @@ const QUIZZES = {
    {
     "q": "Waarin verschillen filosofie en wetenschap?",
     "o": [
-     "Filosofie doet experimenten en wetenschap niet.",
-     "Wetenschap bestudeert deelgebieden met de experimentele methode; filosofie vraagt naar het geheel en de zin.",
-     "Ze zijn hetzelfde.",
-     "Wetenschap gebruikt de rede niet."
+     "De filosofie doet experimenten; de wetenschap redeneert alleen over begrippen.",
+     "De wetenschap bestudeert deelgebieden; de filosofie het geheel en de zin.",
+     "De wetenschap zoekt de waarheid; de filosofie alleen het nut.",
+     "De wetenschap geeft meningen; de filosofie bewezen waarheden."
     ],
     "a": 1,
     "fb": "Wetenschap onderzoekt concrete domeinen; filosofie, radicaal en universeel, vraagt naar het geheel."
@@ -3478,8 +3478,8 @@ const QUIZZES = {
    {
     "q": "Een wetenschappelijke hypothese is…",
     "o": [
-     "een reeds bewezen wet.",
-     "een voorlopig antwoord op een probleem, dat controleerbaar moet zijn.",
+     "een al bewezen wet die door niemand kan worden betwist.",
+     "een voorlopig antwoord dat controleerbaar moet zijn.",
      "een religieus geloof.",
      "een onbelangrijke mening."
     ],
@@ -3489,10 +3489,10 @@ const QUIZZES = {
    {
     "q": "Volgens Popper is een theorie wetenschappelijk als…",
     "o": [
-     "niemand betwist haar.",
-     "kan getoetst worden en in principe weerlegd worden (falsificatie).",
-     "ze erg oud is.",
-     "veel mensen geloven haar."
+     "ze zo goed bewezen is dat niemand haar nog zou kunnen betwisten.",
+     "ze op de proef kan worden gesteld en weerlegd zou kunnen worden.",
+     "ze erg oud is en niemand haar heeft veranderd.",
+     "de meeste wetenschappers haar steunen."
     ],
     "a": 1,
     "fb": "Falsificatiecriterium: het wetenschappelijke moet getoetst kunnen worden en in principe weerlegd kunnen worden."
@@ -3547,7 +3547,7 @@ const QUIZZES = {
      "de feiten zwaarder wegen dan de emoties.",
      "de emoties en overtuigingen zwaarder wegen dan de feiten bij het vormen van een mening.",
      "de leugen verdwijnt.",
-     "de wetenschap altijd gelijk heeft."
+     "de wetenschap altijd gelijk heeft en niemand haar resultaten durft te betwisten."
     ],
     "a": 1,
     "fb": "Bij de post-truth wegen emotie en overtuiging zwaarder dan het objectieve feit."
@@ -3556,7 +3556,7 @@ const QUIZZES = {
     "q": "De “bevestigingsbias” bestaat erin…",
     "o": [
      "alleen zoeken naar en geloven wat bevestigt wat we al denken.",
-     "elk gegeven zonder filter accepteren.",
+     "elk gegeven zonder filter aannemen, waar het ook vandaan komt.",
      "aan absoluut alles twijfelen.",
      "voortdurend van mening veranderen."
     ],
@@ -3564,12 +3564,12 @@ const QUIZZES = {
     "fb": "We zijn geneigd te letten op wat ons gelijk geeft en te negeren wat dat tegenspreekt."
    },
    {
-    "q": "Een “echokamer” (of bubbel) is…",
+    "q": "Een “echokamer” is…",
     "o": [
-     "een geluiddichte kamer.",
-     "een omgeving waar we alleen meningen horen die gelijk zijn aan de onze.",
-     "een soort luidspreker.",
-     "een wetenschappelijk netwerk."
+     "een ruimte waar journalisten het nieuws controleren.",
+     "een gemeenschap waar we alleen meningen zoals de onze horen.",
+     "een netwerk waar alle meningen gelijkwaardig worden besproken.",
+     "een netwerk van wetenschappers die dezelfde proeven herhalen."
     ],
     "a": 1,
     "fb": "In de echokamer worden dezelfde ideeën versterkt en komen tegengestelde ideeën niet binnen."
@@ -3579,7 +3579,7 @@ const QUIZZES = {
     "o": [
      "het snel delen als het opvallend is.",
      "het verifiëren met betrouwbare bronnen voordat je het gelooft of verspreidt.",
-     "het geloven als het veel likes heeft.",
+     "het geloven als veel mensen het delen en het heel veel “likes” heeft gekregen.",
      "informatie altijd negeren."
     ],
     "a": 1,
@@ -3605,10 +3605,10 @@ const QUIZZES = {
    {
     "q": "De tak die onderzoekt wat kennis is, waar deze vandaan komt en wat waarheid is, heet…",
     "o": [
-     "antropologie.",
-     "epistemologie of kennisleer (gnoseologie).",
-     "politieke filosofie.",
-     "esthetica."
+     "filosofische of culturele antropologie.",
+     "epistemologie of gnoseologie.",
+     "politieke filosofie of staatstheorie.",
+     "esthetica of kunstfilosofie."
     ],
     "a": 1,
     "fb": "Epistemologie of gnoseologie: de kennisleer."
@@ -3618,7 +3618,7 @@ const QUIZZES = {
     "o": [
      "Met schoonheid en kunst.",
      "Met goed en kwaad, en met hoe we moeten handelen.",
-     "Met de geldigheid van redeneringen.",
+     "Met de geldigheid van redeneringen en met drogredenen.",
      "Met wat er bestaat."
     ],
     "a": 1,
@@ -3638,7 +3638,7 @@ const QUIZZES = {
    {
     "q": "Wat bestudeert de esthetica?",
     "o": [
-     "Wetenschappelijke kennis.",
+     "De wetenschappelijke kennis: haar methoden en haar grenzen.",
      "Schoonheid en kunst, en onze oordelen over het schone.",
      "Moreel gedrag.",
      "De structuur van argumenten."
@@ -3693,8 +3693,8 @@ const QUIZZES = {
    {
     "q": "Waarin verschillen de ethiek en de politieke filosofie?",
     "o": [
-     "In niets, ze zijn hetzelfde.",
-     "De ethiek richt zich op het handelen en het goede; de politieke filosofie op het leven in gemeenschap (rechtvaardigheid, macht).",
+     "In niets: beide zeggen welke wetten een goede regering zou moeten aannemen.",
+     "De ethiek denkt na over hoe te handelen; de politiek over hoe samen te leven.",
      "De ethiek bestudeert schoonheid.",
      "De politieke filosofie bestudeert redeneringen."
     ],
@@ -3704,10 +3704,10 @@ const QUIZZES = {
    {
     "q": "De ontologie is het deel van de metafysica dat bestudeert…",
     "o": [
-     "de kunst.",
+     "de kunst: wat schoonheid is en wat een werk waardevol maakt.",
      "het zijnde als zijnde: wat “zijn” betekent en wat er bestaat.",
-     "de morele normen.",
-     "de drogredenen."
+     "de morele normen: wat we moeten doen en waarom ze verplichten.",
+     "de drogredenen: waarom sommige argumenten geldig lijken."
     ],
     "a": 1,
     "fb": "Ontologie: de studie van het zijnde en van wat er bestaat."
@@ -3715,10 +3715,10 @@ const QUIZZES = {
    {
     "q": "Waarom is de filosofie in deelgebieden verdeeld?",
     "o": [
-     "Omdat elke filosoof zijn eigen deelgebied bedenkt.",
+     "Omdat elke filosoof een eigen tak bedenkt om de vorige filosofen niet te herhalen.",
      "Omdat haar onderwerp heel breed is en elk deelgebied zich richt op een bepaald soort vragen.",
-     "Omdat de wetenschap dat vereist.",
-     "Omdat het zo makkelijker is om te slagen."
+     "Omdat de wetenschap haar onderwerpen heeft afgenomen en er losse stukken overbleven.",
+     "Omdat elke tak antwoord geeft op de vragen van een andere periode in de geschiedenis."
     ],
     "a": 1,
     "fb": "Omdat haar onderwerp zo breed is, is de filosofie ingedeeld in deelgebieden naar gelang het soort vragen."
@@ -3733,9 +3733,9 @@ const QUIZZES = {
     "q": "Wat is het verschil tussen ethiek en moraal?",
     "o": [
      "Ze zijn exacte synoniemen.",
-     "De moraal bestaat uit de geleefde normen van een gemeenschap; de ethiek denkt daar filosofisch over na.",
-     "De ethiek is religieus en de moraal wetenschappelijk.",
-     "De moraal is collectief en de ethiek individueel."
+     "De moraal bestaat uit geleefde normen; de ethiek denkt erover na.",
+     "De ethiek bestaat uit religieuze normen; de moraal uit normen die van de wetenschap komen.",
+     "De moraal bestudeert gewoonten; de ethiek verplicht ze na te leven."
     ],
     "a": 1,
     "fb": "De moraal is het geheel van feitelijke normen en waarden; de ethiek is de rationele reflectie over wat we moeten doen en waarom."
@@ -3743,8 +3743,8 @@ const QUIZZES = {
    {
     "q": "Een FORMELE ethiek, zoals die van Kant, wordt gekenmerkt door…",
     "o": [
-     "Zeggen wat het concrete goed is dat we moeten nastreven.",
-     "De vorm van de plicht geven (dat de norm universaliseerbaar is) zonder een inhoud vast te leggen.",
+     "Zeggen welk concreet goed je moet nastreven, zoals geluk.",
+     "De vorm van de plicht geven (dat ze universaliseerbaar is) zonder inhoud vast te leggen.",
      "De moraal baseren op genot.",
      "De gevolgen van elke handeling meten."
     ],
@@ -3754,10 +3754,10 @@ const QUIZZES = {
    {
     "q": "Volgens Aristoteles wordt geluk (eudaimonía) bereikt…",
     "o": [
-     "Door onmiddellijke genietingen te verzamelen.",
-     "Door de plicht te vervullen omwille van de plicht.",
+     "Door het genot van elk moment te zoeken, zonder aan morgen te denken.",
+     "Door de plicht te doen omwille van de plicht, ook al maakt dat ons ongelukkig.",
      "Door de deugd te ontwikkelen, als het juiste midden, gedurende het hele leven.",
-     "Door elke emotie te vermijden."
+     "Door alle emoties uit te doven, zodat niets ons raakt."
     ],
     "a": 2,
     "fb": "Eudaimonía is het goede leven dat bereikt wordt door deugd, opgevat als het juiste midden geleid door de rede."
@@ -3776,7 +3776,7 @@ const QUIZZES = {
    {
     "q": "De categorische imperatief van Kant gebiedt…",
     "o": [
-     "Altijd het grootste genot nastreven.",
+     "Altijd de handeling zoeken die de meeste mensen het meeste geluk geeft.",
      "De mensheid altijd als doel behandelen, nooit alleen als middel.",
      "De autoriteit gehoorzamen.",
      "Handelen naar wat je op elk moment voelt."
@@ -3787,7 +3787,7 @@ const QUIZZES = {
    {
     "q": "Humes morele emotivisme houdt in dat…",
     "o": [
-     "De moraal wordt afgeleid uit de zuivere rede.",
+     "De moraal wordt afgeleid uit de zuivere rede, zonder rekening te houden met gevoelens.",
      "Morele oordelen drukken gevoelens van goedkeuring of afkeuring uit.",
      "Het goede is objectief en meetbaar.",
      "De moraal kan alleen door religie worden gefundeerd."
@@ -3977,8 +3977,8 @@ const QUIZZES = {
     "o": [
      "Dat hij geïnteresseerd is in politieke partijen.",
      "Dat hij alleen uit verplichting in een samenleving leeft.",
-     "Dat hij zich als persoon verwezenlijkt door in een gemeenschap (de polis) te leven.",
-     "Dat politiek een moderne uitvinding is."
+     "Dat hij pas echt een persoon wordt door in een gemeenschap (de polis) te leven.",
+     "Dat politiek een uitvinding is die alleen degenen dient die de macht hebben."
     ],
     "a": 2,
     "fb": "Zoon politikón: het gemeenschapsleven (de polis) is natuurlijk en maakt ons tot personen."
@@ -3986,7 +3986,7 @@ const QUIZZES = {
    {
     "q": "Waar haalt de staat volgens de contractualisten zijn macht vandaan?",
     "o": [
-     "Uit de natuur, zoals bij Aristoteles.",
+     "Uit de menselijke natuur, die sociaal is, zoals bij Aristoteles.",
      "Uit een pact of sociaal contract tussen individuen.",
      "Alleen uit militaire macht.",
      "Uit religieuze traditie."
@@ -3997,10 +3997,10 @@ const QUIZZES = {
    {
     "q": "Wat verdedigt Hobbes?",
     "o": [
-     "Een absolute soeverein die de vrede garandeert en de “oorlog van allen tegen allen” voorkomt.",
-     "De scheiding der machten en het recht op opstand.",
-     "Directe volkssoevereiniteit.",
-     "De afschaffing van de staat."
+     "Een absolute vorst die de “oorlog van allen tegen allen” voorkomt.",
+     "De scheiding der machten en het recht om tegen de koning op te staan.",
+     "Het directe bestuur van alle burgers in een vergadering.",
+     "Het leven zonder staat, omdat de mens goed is."
     ],
     "a": 0,
     "fb": "Uit angst voor onveiligheid dragen allen de macht over aan de Leviathan."
@@ -4008,10 +4008,10 @@ const QUIZZES = {
    {
     "q": "Wat voegt Locke toe ten opzichte van Hobbes?",
     "o": [
-     "Een nog absolutere macht.",
+     "Een nog absolutere macht, zonder scheiding of rechten die haar beperken.",
      "Natuurrechten, scheiding der machten en beperkingen aan de macht (liberale staat).",
-     "De algemene wil.",
-     "De regering van filosofen."
+     "De algemene wil, die iedereen verplicht het algemeen belang te zoeken.",
+     "De regering van de filosofen, want zij zijn het die het goede kennen."
     ],
     "a": 1,
     "fb": "Locke: beperkt pact en met instemming; wortel van het liberalisme."
@@ -4021,7 +4021,7 @@ const QUIZZES = {
     "o": [
      "De wetten voor de burgers verbergen.",
      "Rechtvaardige regels kiezen zonder te weten welke plaats je in de samenleving zult innemen.",
-     "Ongelijkheid verdedigen als iets natuurlijks.",
+     "Verdedigen dat ongelijkheid natuurlijk is en dat niemand in staat is haar te verhelpen.",
      "De democratie afschaffen."
     ],
     "a": 1,
@@ -4041,8 +4041,8 @@ const QUIZZES = {
    {
     "q": "Wat is een “rechtsstaat”?",
     "o": [
-     "Die waarin ook de regering aan de wet is onderworpen en de rechten waarborgt.",
-     "Die waarin degene met het meeste geld de macht heeft.",
+     "Een staat waarin ook de regering aan de wet onderworpen is.",
+     "Een staat waarin de regering de wet maakt en verandert als het haar uitkomt.",
      "Een staat zonder wetten.",
      "Een staat die door militairen wordt geregeerd."
     ],
@@ -4058,10 +4058,10 @@ const QUIZZES = {
    {
     "q": "Wat drukt de overgang “van de mythe naar de logos” uit?",
     "o": [
-     "Dat er geen verhalen meer worden verteld.",
-     "Dat de religie volledig verdwijnt.",
-     "Dat men overgaat van het verklaren van de wereld met goden naar het zoeken naar oorzaken met de rede.",
-     "Dat de filosofie in Rome ontstaat."
+     "Dat men geen verhalen meer vertelt en boeken begint te schrijven.",
+     "Dat de religie volledig verdwijnt en de wetenschap haar plaats inneemt.",
+     "Dat men de wereld niet langer met goden maar met de rede gaat verklaren.",
+     "Dat de dichters in de stad de plaats van de priesters innemen."
     ],
     "a": 2,
     "fb": "De logos (de rede) vervangt de mythe als manier om de natuur te verklaren: de filosofie ontstaat."
@@ -4070,9 +4070,9 @@ const QUIZZES = {
     "q": "Wat zochten de presocraten met de “arché”?",
     "o": [
      "Het principe of de eerste werkelijkheid waaruit alles voortkomt.",
-     "De naam van de goden.",
-     "De regels van de politiek.",
-     "De manier om gelukkig te zijn."
+     "De naam van de god die de wereld voor het eerst ordende.",
+     "De regels die alle goed bestuurde steden zouden moeten volgen.",
+     "De manier van leven die mensen gelukkig maakt."
     ],
     "a": 0,
     "fb": "De arché is het oorspronkelijke principe van de physis (de natuur)."
@@ -4102,10 +4102,10 @@ const QUIZZES = {
    {
     "q": "Wat bekritiseert Xenophanes van Colophon?",
     "o": [
-     "Het gebruik van de rede.",
-     "Het bestaan van water.",
+     "Het gebruik van de rede om natuurverschijnselen te verklaren.",
+     "Het idee dat alles uit water voortkomt, zoals Thales zei.",
      "Antropomorfe goden, gemaakt naar het beeld van de mens.",
-     "De meetkunde."
+     "De studie van de getallen door de pythagoreeërs."
     ],
     "a": 2,
     "fb": "“Als paarden goden hadden, zouden het paarden zijn”: kritiek op goden naar ons beeld."
@@ -4114,9 +4114,9 @@ const QUIZZES = {
     "q": "Volgens Parmenides van Elea is verandering…",
     "o": [
      "Het is een illusie van de zintuigen: het zijnde is één en onbeweeglijk.",
-     "Het is de enige werkelijkheid.",
-     "Het getal verklaart het.",
-     "Het hangt af van de lucht."
+     "Is de enige werkelijkheid: niemand stapt tweemaal in dezelfde rivier.",
+     "Wordt verklaard door de getallen en hun verhoudingen.",
+     "Gebeurt wanneer atomen samenkomen en uiteengaan."
     ],
     "a": 0,
     "fb": "Volgens Parmenides “het zijnde is en het niet-zijnde is niet”: de werkelijkheid is één, eeuwig en onbeweeglijk."
@@ -4124,10 +4124,10 @@ const QUIZZES = {
    {
     "q": "Waarom worden de presocraten “fysici” genoemd?",
     "o": [
-     "Omdat ze laboratoriumexperimenten deden.",
-     "Omdat ze atleten waren.",
-     "Omdat ze in verzen schreven.",
-     "Omdat ze de physis (de natuur) bestuderen en op zoek zijn naar het oerprincipe ervan."
+     "Omdat ze laboratoriumexperimenten deden om hun theorieën te testen.",
+     "Omdat ze als goede Grieken evenveel zorg hadden voor lichaam als ziel.",
+     "Omdat ze geloofden dat alleen bestaat wat je met je handen kunt aanraken.",
+     "Omdat ze de physis (de natuur) bestuderen en haar principe zoeken."
     ],
     "a": 3,
     "fb": "Physis = natuur: ze zoeken de arché en de ordening ervan met de rede."
@@ -4141,10 +4141,10 @@ const QUIZZES = {
    {
     "q": "Wat houdt de hellenistische scholen vooral bezig?",
     "o": [
-     "De structuur van het atoom.",
-     "De inrichting van de ideale staat.",
+     "Van welke materie de wereld is gemaakt en hoe ze geordend raakte.",
+     "Hoe je een ideale staat inricht die door de wijsten wordt geregeerd.",
      "Hoe je geluk en sereniteit kunt bereiken in een onstabiele wereld.",
-     "De oorsprong van het universum."
+     "Hoe je met de rede bewijst dat God de wereld geschapen heeft."
     ],
     "a": 2,
     "fb": "Na Alexander richt de filosofie zich op hoe je goed en zonder onrust kunt leven."
@@ -4153,9 +4153,9 @@ const QUIZZES = {
     "q": "Voor Epicurus bestaat geluk uit…",
     "o": [
      "Het serene genot en de afwezigheid van pijn en onrust (ataraxia).",
-     "Macht en rijkdom.",
-     "Het opschorten van elk oordeel.",
-     "Het lot vervullen."
+     "De macht en de rijkdom waarmee je alle verlangens kunt vervullen.",
+     "Elk oordeel opschorten, omdat niets met zekerheid te weten is.",
+     "De rol vervullen die het lot aan ieder heeft gegeven."
     ],
     "a": 0,
     "fb": "Epicurisme: gematigd genot, alleen de natuurlijke en noodzakelijke verlangens bevredigen."
@@ -4163,9 +4163,9 @@ const QUIZZES = {
    {
     "q": "Wat verdedigen de stoïcijnen (Zeno, Seneca)?",
     "o": [
-     "Het grootst mogelijke genot nastreven.",
-     "Aan alles twijfelen.",
-     "Afzien van het leven in de samenleving.",
+     "Het serene genot zoeken en zich met vrienden in een tuin terugtrekken.",
+     "Aan alles twijfelen en nooit iets beweren, om rustig te leven.",
+     "De sociale normen opgeven en op straat leven, zoals Diogenes.",
      "Leven volgens de rede en met sereniteit aanvaarden wat niet van ons afhangt."
     ],
     "a": 3,
@@ -4175,8 +4175,8 @@ const QUIZZES = {
     "q": "De “autarkie” van de cynici (Diogenes) is…",
     "o": [
      "De heerschappij van één persoon.",
-     "Zelfvoorzienend zijn, leven volgens de natuur zonder luxe of conventies.",
-     "De opschorting van het oordeel.",
+     "Zelfvoorzienend zijn, zonder luxe of conventies.",
+     "Het oordeel opschorten over alles wat twijfelachtig is.",
      "De angst voor de goden."
     ],
     "a": 1,
@@ -4185,9 +4185,9 @@ const QUIZZES = {
    {
     "q": "Wat stellen de sceptici (Pyrrho) voor?",
     "o": [
-     "Dat we de hele waarheid al kennen.",
+     "Met sereniteit het lot aanvaarden dat de rede van de wereld bepaalt.",
      "Leven volgens de algemene wil.",
-     "Het oordeel opschorten (epojé), want we kunnen nergens zeker van zijn, om de gemoedsrust te bereiken.",
+     "Het oordeel opschorten (epochè) om rust te bereiken.",
      "Het getal aanbidden."
     ],
     "a": 2,
@@ -7683,7 +7683,7 @@ const QUIZZES = {
      "De derde donderdag van november"
     ],
     "a": 3,
-    "fb": "De UNESCO riep in 2008 de Wereldfilosofiedag uit, die op de derde donderdag van november wordt gevierd, omdat ze de filosofie beschouwt als een “school van vrijheid en solidariteit”."
+    "fb": "De UNESCO riep in 2005 de Wereldfilosofiedag uit, die op de derde donderdag van november wordt gevierd, omdat ze de filosofie beschouwt als een “school van vrijheid en solidariteit”."
    },
    {
     "q": "Dat het mythische denken “indeterministisch of willekeurig” is, betekent dat…",
@@ -8020,7 +8020,7 @@ const QUIZZES = {
     "q": "Welke kritiek had Kant op de metafysica in de Kritiek van de zuivere rede (1781)?",
     "o": [
      "Dat alleen de rede, zonder enige ervaring, God met zekerheid kan kennen",
-     "Dat we alleen kennen wat zich in de ervaring kan voordoen, zodat er over de ziel, de wereld als geheel of God geen wetenschappelijke kennis mogelijk is",
+     "Dat wetenschappelijke kennis alleen mogelijk is van wat zich in de ervaring kan voordoen",
      "Dat metafysische uitspraken geen betekenis hebben omdat ze noch door de ervaring worden bevestigd noch logische waarheden zijn",
      "Dat de metafysica nutteloos is omdat de natuurkunde al haar vragen al heeft beantwoord"
     ],
@@ -8033,7 +8033,7 @@ const QUIZZES = {
      "Omdat de zintuigen laten zien dat alles voortdurend verandert",
      "Omdat de zintuiglijke dingen onvolmaakte kopieën zijn van de Ideeën",
      "Omdat de orde van de wereld een voortdurende spanning is tussen tegenstellingen",
-     "Omdat veranderen betekent overgaan van het niet-zijn naar het zijn, en het niet-zijn kan zelfs niet gedacht worden"
+     "Omdat verandering een niet-zijn vooronderstelt, en het niet-zijn niet denkbaar is"
     ],
     "a": 3,
     "fb": "Voor Parmenides is wat is, is, en wat niet is, is niet. Omdat veranderen en bewegen een “niet-zijn” veronderstellen, is het zijn één, eeuwig, onbeweeglijk en onveranderlijk. Als rede en zintuigen botsen, heeft de rede het laatste woord."
@@ -8154,7 +8154,7 @@ const QUIZZES = {
      "Uitleggen hoe de hersenen berekeningen maken.",
      "Een machine bouwen die de turingtest doorstaat.",
      "Aantonen dat de geest een niet-fysieke substantie is.",
-     "Uitleggen waarom er subjectieve ervaring bestaat, hoe het voelt om rood te zien."
+     "Verklaren waarom er subjectieve ervaring bestaat"
     ],
     "a": 3,
     "fb": "Zelfs als een machine alle tests zou doorstaan, blijft de vraag waarom er subjectieve ervaring bestaat: hoe het voelt om rood te zien. Chalmers noemde het zo in 1995."
@@ -8173,7 +8173,7 @@ const QUIZZES = {
    {
     "q": "Wat is het verschil tussen Newton en Leibniz in hun opvatting over tijd?",
     "o": [
-     "Voor Newton is de tijd absoluut en verloopt hij voor alles gelijk; voor Leibniz is hij relatief: de volgorde waarin de dingen gebeuren.",
+     "Voor Newton is de tijd absoluut; voor Leibniz is ze de volgorde van de gebeurtenissen",
      "Voor Newton bestaat alleen het heden; voor Leibniz ook het verleden en de toekomst.",
      "Voor Newton hangt de tijd af van de waarnemer; voor Leibniz is het een universele klok.",
      "Ze verschillen niet: beiden dachten dat de tijd een illusie is."
@@ -8186,7 +8186,7 @@ const QUIZZES = {
     "o": [
      "Dat we vrij zijn zolang we zonder dwang handelen.",
      "Dat de toekomst alleen van onze beslissingen afhangt.",
-     "Dat alles wat gebeurt het noodzakelijke resultaat is van wat eraan voorafgaat en van de natuurwetten.",
+     "Dat alles wat gebeurt het noodzakelijke resultaat is van het voorgaande",
      "Dat er gebeurtenissen zijn die niet noodzakelijk uit de vorige volgen."
     ],
     "a": 2,
@@ -8196,7 +8196,7 @@ const QUIZZES = {
     "q": "Als de kwantumfysica processen beschrijft die alleen in termen van waarschijnlijkheid kunnen worden voorspeld, is dan bewezen dat wij vrij zijn?",
     "o": [
      "Nee, omdat de kwantumfysica het harde determinisme bewijst",
-     "Nee: dat iets door toeval gebeurt, maakt het nog niet vrij; een beslissing die afhing van een loting tussen deeltjes zou niet méér van jou zijn.",
+     "Nee: dat iets toevallig gebeurt, maakt het nog geen vrije beslissing",
      "Ja: als er toeval is, zijn onze beslissingen vrij.",
      "Ja, omdat indeterminisme en libertarisme hetzelfde betekenen."
     ],
@@ -8220,7 +8220,7 @@ const QUIZZES = {
      "Van de orde in de natuur, zoals die van een klok.",
      "Van de keten van oorzaken die we in de wereld waarnemen.",
      "Van wat raadzaam is te geloven om een oneindig geluk te verkrijgen.",
-     "Alleen van het concept van God: datgene waarboven niets groters gedacht kan worden."
+     "Alleen van het begrip God: het grootste wat gedacht kan worden"
     ],
     "a": 3,
     "fb": "Het ontologisch argument vertrekt alleen vanuit het concept: als dat wezen alleen in het denken zou bestaan, zouden we iets groters kunnen denken. Gaunilón repliceerde met het volmaaktste eiland, en Kant wierp tegen dat het bestaan geen eigenschap is die aan een concept wordt toegevoegd."
@@ -8250,9 +8250,9 @@ const QUIZZES = {
    {
     "q": "Wat werpt het probleem van het kwaad op?",
     "o": [
-     "Dat het raadzaam is in God te geloven ook al kan dat niet bewezen worden.",
+     "Dat het verstandig is in God te geloven, ook al valt zijn bestaan niet te bewijzen",
      "Dat uit een geordende wereld een ontwerper wordt afgeleid.",
-     "Dat, als God almachtig is, alles weet en volmaakt goed is, niet te begrijpen is waarom het lijden van onschuldigen bestaat.",
+     "Dat niet te begrijpen is hoe een goede en almachtige God het kwaad toelaat",
      "Dat het kwaad de prijs is van de menselijke vrijheid."
     ],
     "a": 2,
@@ -8262,9 +8262,9 @@ const QUIZZES = {
     "q": "Wat beoogt de weddenschap van Pascal?",
     "o": [
      "Bewijzen dat God bestaat op basis van zijn concept.",
-     "Aantonen dat we niet kunnen weten of God bestaat.",
+     "Aantonen dat we niet met zekerheid kunnen weten of God bestaat",
      "De orde in de natuur verklaren.",
-     "Laten zien dat het raadzaam is te geloven: als God bestaat, verkrijg je een oneindig geluk, en als hij niet bestaat, verlies je weinig."
+     "Laten zien dat geloven verstandig is: je wint veel en verliest weinig"
     ],
     "a": 3,
     "fb": "Pascal wil niet bewijzen dat God bestaat, maar dat het raadzaam is te geloven. Zijn critici wijzen erop dat de berekening zou opgaan voor elke god die oneindige beloningen belooft, en vragen zich af of je uit eigenbelang kunt geloven."
@@ -8274,7 +8274,7 @@ const QUIZZES = {
     "o": [
      "Het agnosticisme beweert dat God bestaat; het fideïsme, dat hij niet bestaat.",
      "Het fideïsme stelt dat we het niet kunnen weten; het agnosticisme, dat men tot God komt door het geloof.",
-     "Het agnosticisme stelt dat we niet kunnen weten of God bestaat; het fideïsme, dat men tot God komt door het geloof en niet door de rede.",
+     "Het agnosticisme zegt dat we niet kunnen weten of er een God is; het fideïsme dat je er door het geloof komt",
      "Ze zijn hetzelfde: beide ontkennen dat God bestaat."
     ],
     "a": 2,
@@ -8559,10 +8559,10 @@ const QUIZZES = {
    {
     "q": "Wat is het verschil tussen “Socrates ∈ mensen” en “mensen ⊆ sterfelijken”?",
     "o": [
-     "Geen: beide zeggen “is”.",
-     "De eerste is het behoren van een individu tot een klasse; de tweede is de inclusie van een klasse in een andere.",
-     "De eerste is inclusie en de tweede is lidmaatschap.",
-     "Beide zijn lidmaatschap."
+     "Geen: in beide zinnen staat dat het ene gelijk is aan het andere.",
+     "De eerste is lidmaatschap van een klasse; de tweede, inclusie in een andere klasse.",
+     "De eerste is inclusie van een klasse; de tweede, lidmaatschap van een individu.",
+     "De eerste gaat over een eigennaam; de tweede over twee individuen."
     ],
     "a": 1,
     "fb": "Inclusie is transitief (mensen ⊆ sterfelijken ⊆ levende wezens); lidmaatschap niet: Socrates is een lid van de klasse mensen, maar geen soort."
@@ -8603,8 +8603,8 @@ const QUIZZES = {
    {
     "q": "Welk nadeel van de eulerdiagrammen loste Venn op?",
     "o": [
-     "Euler kon niet meer dan twee klassen tekenen.",
-     "Bij Euler moet je weten hoe de klassen zijn geplaatst; als je dat niet weet, zijn er meerdere tekeningen nodig.",
+     "Euler kon niet meer dan twee klassen in één diagram tekenen.",
+     "Bij Euler moet je vooraf weten hoe de klassen liggen.",
      "Euler gebruikte vierkanten in plaats van cirkels.",
      "Die van Euler waren niet geschikt voor het syllogisme."
     ],
@@ -8625,10 +8625,10 @@ const QUIZZES = {
    {
     "q": "Het syllogisme Darapti (alle M zijn P; alle M zijn S; dus sommige S zijn P) …",
     "o": [
-     "Is geldig in elke logica.",
-     "Is in geen enkele logica geldig.",
-     "Is geldig voor Aristoteles, maar niet voor de huidige logica als er geen enkele M is.",
-     "Is alleen geldig als er geen enkele M is."
+     "Is geldig in elke logica, omdat de premissen universeel zijn.",
+     "Is nooit geldig, omdat de conclusie particulier is.",
+     "Is geldig voor Aristoteles; in de huidige logica alleen als er minstens één M is.",
+     "Is geldig in de huidige logica, maar was dat niet voor Aristoteles."
     ],
     "a": 2,
     "fb": "De twee universele premissen zetten geen ✕ in het venndiagram. Er moet worden toegevoegd dat er minstens één M bestaat, zodat de conclusie verschijnt."
@@ -9883,9 +9883,9 @@ const QUIZZES = {
    {
     "q": "Waaruit bestond het bezwaar van Carol Gilligan tegen Kohlberg?",
     "o": [
-     "Dat Kohlberg volwassenheid alleen met de maatstaf van rechtvaardigheid mat en de stem van de zorg buiten beschouwing liet",
+     "Dat hij volwassenheid alleen aan rechtvaardigheid afmat en de zorg vergat",
      "Dat de stadia niet in volgorde worden doorlopen",
-     "Dat het dilemma van Heinz te gemakkelijk was",
+     "Dat het Heinz-dilemma te makkelijk was om volwassenheid te meten",
      "Dat moraliteit niet wetenschappelijk bestudeerd kan worden"
     ],
     "a": 0,
@@ -9928,8 +9928,8 @@ const QUIZZES = {
     "q": "Een klasgenote zegt: ‘de minimaalethiek van Cortina is een zwakke moraal, van weinig inspanning, om met weinig genoegen te nemen’. Wat heeft ze verkeerd begrepen?",
     "o": [
      "Dat de minima in werkelijkheid optioneel zijn",
-     "Dat ‘minima’ verwijst naar de omvang (wat door iedereen gedeeld wordt), niet naar een laag niveau van eisen",
-     "Dat elke persoon de minima voor zichzelf voorstelt",
+     "Dat “minimum” het gemeenschappelijke is, niet een lage eis",
+     "Dat iedereen de minima voor zichzelf en op eigen houtje voorstelt",
      "Dat de minima en de maxima hetzelfde zijn"
     ],
     "a": 1,
@@ -9940,7 +9940,7 @@ const QUIZZES = {
     "o": [
      "De moraal van een religie die aan de hele samenleving wordt opgelegd",
      "Een code die iedereen verplicht dezelfde opvatting van geluk te delen",
-     "De gemeenschappelijke moraal van een plurale samenleving: gedeelde waarden en rechten, zonder overtuigingen op te leggen",
+     "De gemeenschappelijke moraal van een pluriforme samenleving, zonder overtuigingen op te leggen",
      "Het afzien van elke waarde om niemand te storen"
     ],
     "a": 2,
@@ -9950,7 +9950,7 @@ const QUIZZES = {
     "q": "Volgens de dialogische ethiek (Apel en Habermas), wanneer is een norm rechtvaardig?",
     "o": [
      "Wanneer de meerderheid haar oplegt, ook al aanvaarden sommige betrokkenen haar niet",
-     "Wanneer alle betrokkenen haar zouden kunnen aanvaarden na een dialoog op voet van gelijkheid, zonder bedrog of dwang",
+     "Als alle betrokkenen haar na een gelijkwaardige dialoog zouden kunnen aanvaarden",
      "Wanneer zij het grootste genot voor het grootste aantal oplevert",
      "Wanneer elke persoon voor zichzelf beslist wat hij of zij goed vindt"
     ],
