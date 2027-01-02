@@ -5029,6 +5029,7 @@ const BIOGRAFIAS = {
    "fil-t2-ampliacion",
    "fil-metafisica",
    "fil-t5",
+   "fil-t6",
    "fil-t2-explicar-beauvoir",
    "fil-grandes-preguntas",
    "fil-marxismos"
